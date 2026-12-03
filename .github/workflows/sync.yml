@@ -16,6 +16,7 @@ jobs:
   sync:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-26.04
+    timeout-minutes: 20
     outputs:
       baseline: ${{ steps.bundle.outputs.baseline }}
       publication_eligible: ${{ steps.bundle.outputs.publication_eligible }}
@@ -33,7 +34,12 @@ jobs:
       - run: uv python install 3.12
       - run: uv sync --locked --dev --python 3.12
       - id: observe
-        name: Observe public evidence without API keys
+        name: Observe public evidence without TypeSafe API keys
+        env:
+          # Unauthenticated GitHub API quota is shared by every job on the runner's
+          # address. This job's token is read-only (contents: read) and the client
+          # sends it only to api.github.com, never to redirects or other hosts.
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           status=0
           PYTHONPATH=src uv run python -m jev_docs sync --strict --diagnostics "$RUNNER_TEMP/sync-attempt.json" || status=$?
@@ -92,6 +98,7 @@ jobs:
     needs: sync
     if: always() && !cancelled() && needs.sync.outputs.publication_eligible == 'true' && needs.sync.outputs.artifact_id != ''
     runs-on: ubuntu-26.04
+    timeout-minutes: 10
     permissions:
       contents: write
     steps:
@@ -139,6 +146,7 @@ jobs:
     needs: [sync, publish]
     if: always() && needs.sync.outputs.health_failure == 'true'
     runs-on: ubuntu-26.04
+    timeout-minutes: 5
     permissions: {}
     steps:
       - name: Report expired SDK health after publication

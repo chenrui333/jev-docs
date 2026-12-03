@@ -169,7 +169,12 @@ credentials, query parameters or transport exception chains.
 
 `GITHUB_TOKEN` is optional and sent only to the exact HTTPS `api.github.com`
 origin (default port 443). It is not sent to registries, raw source hosts or
-redirected requests, including same-origin redirects. Responses are bounded to
+redirected requests, including same-origin redirects. The scheduled workflow
+passes its read-only job token to the observation step only: unauthenticated API
+quota is shared by every job on a hosted runner's address, and exhausting it
+aborted otherwise healthy observations. Jobs carry explicit timeouts because the
+20-second HTTP timeout bounds each socket operation, not a whole response.
+Responses are bounded to
 16 MiB before JSON decoding; `HTTPClient(max_response_bytes=...)` permits a
 positive test/application-specific bound. Injected opener responses implement
 `read(limit)` so fixtures exercise the same bounded-read contract.
