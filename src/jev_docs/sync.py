@@ -843,6 +843,15 @@ def metadata_json(response: Response, service: str) -> Any:
         ) from None
 
 
+def require_content(response: Response) -> Response:
+    """A successful response without content is a failed fetch, not vanished guidance."""
+    if not response.body.strip():
+        raise FetchError(
+            f"empty response body from {source_label(response.url)}", code="empty_body"
+        )
+    return response
+
+
 def schema_error(response: Response, service: str, expected: str) -> FetchError:
     return FetchError(
         f"{service} metadata schema invalid at {source_label(response.url)}; "
@@ -1628,9 +1637,13 @@ def evaluation_tool_snapshot(client, artifacts, previous):
         )
         artifacts[sid] = artifact
         sources.append({"source_id": sid, "url": url, "sha256": artifact.sha256})
+        try:
+            text = response.body.decode()
+        except UnicodeError:
+            raise RuntimeError("evaluation tool source is not UTF-8 text") from None
         if path == "README.md":
-            readme = response.body.decode()
-        elif parse_simple_toml_value(response.body.decode(), "version") != version:
+            readme = text
+        elif parse_simple_toml_value(text, "version") != version:
             raise RuntimeError("evaluation tool release/config mismatch")
     purpose = excerpt(readme, r"Useful for comparing TypeSafe")
     compatibility = excerpt(readme, r"drop-in replacement", 420)
@@ -3382,6 +3395,7 @@ def _synchronize(
                 if exc.status != 404:
                     raise
                 response = client.get(url)
+            require_content(response)
             artifact = Artifact(
                 sid,
                 "documentation",
@@ -3397,7 +3411,7 @@ def _synchronize(
         skill_commits, skill_commit_response = github_json(client, skill_path)
         skill_commit = skill_commits[0]["sha"]
         skill_url = f"https://raw.githubusercontent.com/typesafe-ai/skills/{skill_commit}/skills/typesafe-ai/SKILL.md"
-        skill_response = client.get(skill_url)
+        skill_response = require_content(client.get(skill_url))
         skill_artifact = Artifact(
             "skill:typesafe-ai",
             "github-source",

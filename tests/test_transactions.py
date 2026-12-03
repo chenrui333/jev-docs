@@ -396,3 +396,36 @@ def test_distinct_pages_colliding_on_one_identity_still_fail_closed(tmp_path):
     with pytest.raises(RuntimeError, match="duplicate documentation page"):
         synchronize(tmp_path, upstream, strict=True)
     assert snapshot(tmp_path) == promoted
+
+
+@pytest.mark.parametrize(
+    "repository,suffix,body",
+    [
+        ("docs.typesafe.ai", "/page.md", b""),
+        ("docs.typesafe.ai", "/page.md", b" \n\t\r\n"),
+        ("typesafe-ai/skills", "/SKILL.md", b""),
+        ("system-one-adapter-python", "/README.md", b"\xff\xfe"),
+        ("system-one-adapter-python", "/pyproject.toml", b"\xff\xfe"),
+    ],
+    ids=["empty-page", "blank-page", "empty-skill", "binary-tool-readme", "binary-tool-config"],
+)
+def test_contentless_or_undecodable_source_is_a_failed_observation(
+    tmp_path, repository, suffix, body
+):
+    synchronize(tmp_path, PublicSources(), strict=True)
+    before = snapshot(tmp_path)
+    upstream = PublicSources()
+    original = upstream.get
+
+    def corrupted(url):
+        response = original(url)
+        if repository in url and url.endswith(suffix):
+            return Response(url, body, {})
+        return response
+
+    upstream.get = corrupted
+    # A 200 without usable content must neither rewrite evidence nor escape as a
+    # non-RuntimeError the command line would report with a traceback.
+    with pytest.raises(RuntimeError):
+        synchronize(tmp_path, upstream, strict=True)
+    assert snapshot(tmp_path) == before
