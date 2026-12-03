@@ -17,6 +17,8 @@ A working sitemap cannot establish removals from a failed canonical index; it is
 not a discovery fallback. Mintlify's `.md` representation is used for Markdown
 fetches. The normal page form is used only when the Markdown URL returns 404; a
 transient Markdown failure fails the run instead of recording different bytes.
+A successful response with an empty or whitespace-only body for a page or the
+skill is likewise a failed fetch, not a modification.
 Redirect targets must retain the HTTPS origin and contain no credentials. The
 urllib redirect handler rejects foreign origins **before** sending a request, not
 merely after downloading their response.
