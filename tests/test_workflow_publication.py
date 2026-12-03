@@ -159,6 +159,10 @@ def test_artifact_provenance_is_bound_to_this_run(repository, tmp_path, field, v
         "state/../../escape.json",
         ".github/workflows/sync.yml",
         "state/evil.py",
+        # An allowlisted name must match completely, not merely as a prefix.
+        "state/api.json.py",
+        "BEST_PRACTICES.md.sh",
+        "changes/2026-01-01.md/nested.py",
     ],
 )
 def test_disallowed_patch_paths_are_rejected(repository, tmp_path, target):
