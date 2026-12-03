@@ -72,6 +72,85 @@ def test_limitations_unknown_sections_do_not_copy_or_invent_guidance():
     assert novel_state["items"][0]["summary_kind"] == "unknown"
 
 
+UNVERSIONED = (
+    "# Model jaggedness\n\nJev is not perfect.\n\n## The failure modes in detail\n\n"
+    "| 1 | [Counting](#counting) |\n\n## Counting\n\nThe model cannot count reliably.\n\n"
+    '```python\nclient = TypeSafeClient(model="jev-latest")\n```\n\n'
+    "## Math and Numbers\n\nKeep arithmetic in code.\n"
+)
+
+
+def test_limitations_page_without_a_stated_version_is_tracked_as_unversioned():
+    sid = "docs:model-jaggedness"
+    versioned_sid = "docs:model-jaggedness/jev-1.13"
+    previous = model_limitations(
+        {versioned_sid: limitations()}, evidence(versioned_sid, limitations()), None
+    )
+    state = model_limitations({sid: UNVERSIONED}, evidence(sid, UNVERSIONED), previous)
+    by_id = {item["id"]: item for item in state["items"]}
+    # The moved page's sections are current evidence; the withdrawn versioned page is not.
+    assert sorted(by_id) == [
+        "jev-1.13:counting",
+        "unversioned:counting",
+        "unversioned:math-and-numbers",
+    ]
+    assert by_id["jev-1.13:counting"]["status"] == "unknown"
+    current = by_id["unversioned:math-and-numbers"]
+    assert (current["model"], current["status"], current["last_reviewed"]) == (
+        "unversioned",
+        "documented",
+        None,
+    )
+    assert current["provenance"][0]["url"].endswith("/model-jaggedness.md#math-and-numbers")
+    # An example's alias is not applicability, and a reviewed jev-1.13 interpretation
+    # of an identically named section is not inherited.
+    assert {by_id[key]["summary_kind"] for key in by_id if key.startswith("unversioned:")} == {
+        "unknown"
+    }
+    rendered = render_limitations(state)
+    assert "## unversioned / Math and Numbers" in rendered
+    assert "Upstream last reviewed: not stated." in rendered
+    assert "Upstream last reviewed: 2026-09-17." in rendered
+    assert model_limitations({sid: UNVERSIONED}, evidence(sid, UNVERSIONED), state) == state
+
+    stated = "Applies to `jev-1.14`. Last reviewed 2026-11-30.\n\n" + UNVERSIONED
+    scoped = model_limitations({sid: stated}, evidence(sid, stated), None)
+    assert {(item["model"], item["last_reviewed"]) for item in scoped["items"]} == {
+        ("jev-1.14", "2026-11-30")
+    }
+    index_only = "# Model jaggedness\n\n- [Jev 1.13](/model-jaggedness/jev-1.13)\n"
+    assert model_limitations({sid: index_only}, evidence(sid, index_only), None)["items"] == []
+
+
+def test_first_unversioned_limitations_are_a_tracking_baseline_not_additions():
+    sid = "docs:model-jaggedness"
+    versioned_sid = "docs:model-jaggedness/jev-1.13"
+    old = model_limitations(
+        {versioned_sid: limitations()}, evidence(versioned_sid, limitations()), None
+    )
+    new = model_limitations({sid: UNVERSIONED}, evidence(sid, UNVERSIONED), old)
+    events = semantic_events({"model-limitations": old}, {"model-limitations": new}, "today")
+    changes = {event["entity"]: event for event in events}
+    # The page predates this extraction: its sections were not just added upstream.
+    assert {key: event["change"] for key, event in changes.items()} == {
+        "jev-1.13:counting": "modified",
+        "unversioned:counting": "baseline",
+        "unversioned:math-and-numbers": "baseline",
+    }
+    assert "not an upstream addition" in changes["unversioned:counting"]["summary"]
+    assert not semantic_events({"model-limitations": new}, {"model-limitations": new}, "later")
+
+    grown = UNVERSIONED + "\n## Generation\n\nFree text is out of scope.\n"
+    grown = grown.replace("Keep arithmetic in code.", "Compute exactly in code.")
+    later = model_limitations({sid: grown}, evidence(sid, grown), new)
+    events = semantic_events({"model-limitations": new}, {"model-limitations": later}, "later")
+    # Once tracked, new and edited sections are ordinary upstream transitions.
+    assert {event["entity"]: event["change"] for event in events} == {
+        "unversioned:generation": "added",
+        "unversioned:math-and-numbers": "modified",
+    }
+
+
 @pytest.fixture
 def legacy_limitations():
     # Frozen historical schema with synthetic prose; never the mutable generated tree.

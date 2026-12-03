@@ -25,7 +25,12 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from jev_docs.api import extract_api, validate_api
-from jev_docs.inventories import cookbooks, model_limitations, render_limitations
+from jev_docs.inventories import (
+    UNVERSIONED_MODEL,
+    cookbooks,
+    model_limitations,
+    render_limitations,
+)
 from jev_docs.practice_reviews import (
     PRACTICE_EVIDENCE_POLICY,
     REVIEWED_PRACTICE_CONTEXTS,
@@ -2034,6 +2039,18 @@ def semantic_events(
                     "removed. This is not upstream removal or deprecation."
                 )
             if (
+                name == "model-limitations"
+                and change == "added"
+                and new_items[entity_key].get("model") == UNVERSIONED_MODEL
+                and not any(item.get("model") == UNVERSIONED_MODEL for item in old_items.values())
+            ):
+                # The page predates this extraction; its sections are not new upstream.
+                change = "baseline"
+                tracking_note = (
+                    f"Started tracking {entity_key} from the limitations page that states no "
+                    "model version; not an upstream addition."
+                )
+            elif (
                 name == "model-limitations"
                 and entity_key in old_items
                 and entity_key in new_items

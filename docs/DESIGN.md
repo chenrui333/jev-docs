@@ -303,6 +303,14 @@ prose. It controls interpretation matching and semantic changes. The original
 absent historical sections keep their original hashes and unknown status.
 Missing sections or pages retain last-known evidence with `unknown` status, not a claim of a fix.
 A later model receives independent IDs and cannot inherit an interpretation.
+Upstream replaced the versioned limitation pages with one `model-jaggedness` page
+that states no model version. Its sections are tracked under the explicit
+`unversioned` scope (`unversioned:<section>`), with a null `last_reviewed`; no
+version is inferred from examples or aliases, and a version the page later states
+scopes its sections instead. Reviewed `jev-1.13` interpretations are not inherited,
+even for unchanged text. The first observation of that scope records per-section
+`baseline` events, since the page predates its extraction; later sections and
+edits are ordinary `added`/`modified` transitions.
 `MODEL_LIMITATIONS.md` deterministically renders new interpretations when the
 additive `summary_kind` marker is present. Legacy state without that marker keeps
 its historical rendering until synchronization upgrades it, preserving validation
