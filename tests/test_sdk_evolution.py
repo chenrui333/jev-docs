@@ -22,6 +22,16 @@ def test_release_notes_stay_within_their_own_version_section():
     ]
 
 
+def test_release_notes_exclude_emphasis_and_rules_that_only_resemble_bullets():
+    text = (
+        "## v1.2.3 (2026-01-01)\n\n**Full Changelog**: https://example.test/compare\n\n"
+        "---\n\n-1 is not a list item\n- real change\n  * nested   change\n-\n*\n"
+    )
+    assert parse_release_notes(text) == [
+        {"version": "1.2.3", "date": "2026-01-01", "notes": ["real change", "nested change"]}
+    ]
+
+
 class SDKSource(PublicSources):
     def get(self, url):
         from jev_docs.sync import Response

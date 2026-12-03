@@ -703,3 +703,25 @@ def test_registry_package_identity_failure_preserves_complete_baseline(tmp_path,
         synchronize(tmp_path, client, strict=True, attempt=attempt)
     assert not attempt.get("publication_eligible")
     assert snapshot(tmp_path) == baseline
+
+
+def test_unparsed_index_entry_cannot_record_a_page_removal(tmp_path):
+    upstream = PublicSources()
+    upstream.pages["other"] = "# Another public page\n\nMore evidence.\n"
+    synchronize(tmp_path, upstream, strict=True)
+    before = snapshot(tmp_path)
+    original = upstream.get
+
+    def retitled(url):
+        response = original(url)
+        if url.endswith("/llms.txt"):
+            body = response.body.replace(b"[other]", b"[other [beta]]")
+            assert body != response.body
+            return Response(url, body, {})
+        return response
+
+    upstream.get = retitled
+    # The page still exists upstream; only its index title outgrew the entry grammar.
+    with pytest.raises(RuntimeError, match="last-known-good state was not changed"):
+        synchronize(tmp_path, upstream, strict=True)
+    assert snapshot(tmp_path) == before

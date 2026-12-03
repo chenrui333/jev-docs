@@ -342,12 +342,34 @@ def write_json(path: Path, value: Any) -> None:
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
 
 
+_INDEX_ITEM = re.compile(r"\s*[-*+]\s*\[")
+_INDEX_ENTRY = re.compile(r"\s*-\s*\[([^]]+)\]\(([^)\s]+)\)(?=$|[:\s])(?::\s*(.*))?")
+
+
+def _index_entries(text: str) -> Iterable[tuple[str, str, str | None]]:
+    """Yield (title, url, description) for each list-item link, one per line.
+
+    A list item that opens a link without fitting the entry grammar fails the
+    observation: skipping it would later be recorded as that page's removal.
+    """
+    for number, line in enumerate(text.splitlines(), 1):
+        if not _INDEX_ITEM.match(line):
+            continue
+        match = _INDEX_ENTRY.match(line)
+        if not match:
+            # Upstream text is evidence, never part of an error message.
+            raise FetchError(
+                f"documentation index entry unrecognized at line {number}; pages not promoted",
+                code="invalid_index",
+            )
+        yield match.groups()
+
+
 def parse_llms(text: str, base: str = DOCS_ROOT) -> list[tuple[str, str, str]]:
     """Return unique same-host (url, title, description) entries in source order."""
     results: list[tuple[str, str, str]] = []
     seen: set[str] = set()
-    for match in re.finditer(r"-\s*\[([^]]+)\]\(([^)]+)\)(?::\s*(.*))?", text):
-        title, raw_url, description = match.groups()
+    for title, raw_url, description in _index_entries(text):
         url = docs_canonical_url(normalize_url(raw_url, base))
         if https_origin(url) != ("https", "docs.typesafe.ai", 443) or url in seen:
             continue
@@ -363,8 +385,7 @@ def parse_llms(text: str, base: str = DOCS_ROOT) -> list[tuple[str, str, str]]:
 def parse_llms_exclusions(text: str, base: str = DOCS_ROOT) -> list[dict[str, str]]:
     """Record links excluded because they are not HTTPS documentation pages."""
     exclusions: dict[str, dict[str, str]] = {}
-    for match in re.finditer(r"-\s*\[([^]]+)\]\(([^)]+)\)", text):
-        title, raw_url = match.groups()
+    for title, raw_url, _description in _index_entries(text):
         url = normalize_url(raw_url, base)
         if https_origin(url) != ("https", "docs.typesafe.ai", 443):
             reason = "non-https" if urlsplit(url).scheme != "https" else "external-host"
@@ -1099,10 +1120,11 @@ def parse_release_notes(text: str) -> list[dict[str, Any]]:
             len(text),
         )
         block = text[heading.end() : end]
+        # A list marker needs following content: "**bold**" and "---" are not bullets.
         bullets = [
-            re.sub(r"\s+", " ", line.strip()[2:].strip())
+            re.sub(r"\s+", " ", bullet[1].strip())
             for line in block.splitlines()
-            if line.strip().startswith(("-", "*"))
+            if (bullet := re.match(r"\s*[-*]\s+(\S.*)", line))
         ]
         result.append({"version": match["version"], "date": match["date"], "notes": bullets[:12]})
     return result
