@@ -1,5 +1,5 @@
 {
-  "fingerprint": "acf82072c4cb59b46d172d07a073a5078bf0fc1dfe5ace184f08db9b3a25bff0",
+  "fingerprint": "516cafb891734dcee0a05ffc66b12e50ad612434904b0b3855eba774f7814033",
   "items": [
     {
       "complete_section_sha256": "438b17d8cf4be2e8fbe8cb37783ae3ef66f36781d2b2a3528a72c6b51ff07aed",
@@ -259,9 +259,249 @@
       "summary": "Encoded numeric values are weaker inputs than semantic labels. Perform conversions outside the model before asking for judgment.",
       "summary_kind": "repository-interpretation",
       "title": "Numeric representations"
+    },
+    {
+      "complete_section_sha256": "da3af71e6f9e25752945dcc8bda6a6af1c5ec615807ed962b3e24995d8dbfd43",
+      "id": "unversioned:adversarial-content",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#adversarial-content"
+        }
+      ],
+      "section": "adversarial-content",
+      "section_text_sha256": "ce1bd86d9a64d58c69dff84fa4a5f19afb6b6dcaa63aac07bbb459cc552a354a",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Adversarial content"
+    },
+    {
+      "complete_section_sha256": "dbcf6117f0673f21c5c2c032aa0b8fba12679dc435879721eee9725ebe6d9265",
+      "id": "unversioned:choice-option-order",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#choice-option-order"
+        }
+      ],
+      "section": "choice-option-order",
+      "section_text_sha256": "aec8edcf65bc9697c80d415cbd37eef55f175c9857b8217f4bcb707739cbff9d",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Choice option order"
+    },
+    {
+      "complete_section_sha256": "a00dd83ac4f0c83ff8ee7a8c86794e6bceedd624a5b261495f67a1ad554b08db",
+      "id": "unversioned:contradictory-instructions-and-criteria",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#contradictory-instructions-and-criteria"
+        }
+      ],
+      "section": "contradictory-instructions-and-criteria",
+      "section_text_sha256": "66ced7f9a80a68cdad364ea01ff60ba01d6e470130a84dd5bebec8d78945dad2",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Contradictory instructions and criteria"
+    },
+    {
+      "complete_section_sha256": "10658440d8947519ab2e53bfda7a09f8d6438756f57638b537a7538ab7a6aeb9",
+      "id": "unversioned:counting",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#counting"
+        }
+      ],
+      "section": "counting",
+      "section_text_sha256": "809c20825884921dd189eb234146b64768a321d860ae8b614340ba4cda50686f",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Counting"
+    },
+    {
+      "complete_section_sha256": "9d8d5aa0b9ef46c67d84d60cb5d361290e2d4ecb620727b87d8920892c1549bb",
+      "id": "unversioned:date-and-time-comparison",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#date-and-time-comparison"
+        }
+      ],
+      "section": "date-and-time-comparison",
+      "section_text_sha256": "118930e1021f0251435fee7494a04ff1ab86884120c1a6f9ac2c405586f77c91",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Date and time comparison"
+    },
+    {
+      "complete_section_sha256": "23f752251c26214e234518b13c5422d3357074b2b12a816891e501a6ae6b0775",
+      "id": "unversioned:generation",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#generation"
+        }
+      ],
+      "section": "generation",
+      "section_text_sha256": "22d7d3f94539228aa76d7ec753b166d063d227cdfca736bcf6b9a4c222564611",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Generation"
+    },
+    {
+      "complete_section_sha256": "c554fabdedd5a52e327ef2a151181bdf9f1683a6723d734255b74c89f5c2e698",
+      "id": "unversioned:indirection",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#indirection"
+        }
+      ],
+      "section": "indirection",
+      "section_text_sha256": "c55e59fc8850bd46b652d644b75775216b182c700124475cd125c4640dbedaa4",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Indirection"
+    },
+    {
+      "complete_section_sha256": "8aa18ed5c9e582bbe3c96dcfa55f59fdfdae74b15697c3958f8f31a874117312",
+      "id": "unversioned:large-state-full-of-irrelevant-detail",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#large-state-full-of-irrelevant-detail"
+        }
+      ],
+      "section": "large-state-full-of-irrelevant-detail",
+      "section_text_sha256": "59be8584c98a8906bcd0462b11a171a1711f4fec328e66ca7c3544549915a3a3",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Large state full of irrelevant detail"
+    },
+    {
+      "complete_section_sha256": "58d093162cea4926cd7b50d159817ca98bdc2f5de60bd774930806cc7a2e091a",
+      "id": "unversioned:literal-reading",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#literal-reading"
+        }
+      ],
+      "section": "literal-reading",
+      "section_text_sha256": "305bb57bd7d3b003f493e86516eb468d3279e1eacd7cc17a7e515a8db4acf38a",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Literal reading"
+    },
+    {
+      "complete_section_sha256": "8ece3ff21025bd592c76709de12f7015f5ab7acdd343131167c5a7adfc0d96d8",
+      "id": "unversioned:math-and-numbers",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#math-and-numbers"
+        }
+      ],
+      "section": "math-and-numbers",
+      "section_text_sha256": "8ece3ff21025bd592c76709de12f7015f5ab7acdd343131167c5a7adfc0d96d8",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Math and Numbers"
+    },
+    {
+      "complete_section_sha256": "2b3f61226e7a484974ca1f502da902da8c22564cafc797f456b80454675dbdd5",
+      "id": "unversioned:math-using-score",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#math-using-score"
+        }
+      ],
+      "section": "math-using-score",
+      "section_text_sha256": "2b3f61226e7a484974ca1f502da902da8c22564cafc797f456b80454675dbdd5",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Math using score"
+    },
+    {
+      "complete_section_sha256": "e3e2d90b6ff1614f04ba9ce90c9357b7ffbaefe3f92474a70a272d345fda31b0",
+      "id": "unversioned:numeric-representations",
+      "last_reviewed": null,
+      "mitigation": null,
+      "model": "unversioned",
+      "provenance": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#numeric-representations"
+        }
+      ],
+      "section": "numeric-representations",
+      "section_text_sha256": "c942ef1f2140d5329c879e263a0c23ed540020a62b1276aafaf77792b1256fed",
+      "status": "documented",
+      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
+      "summary_kind": "unknown",
+      "title": "Numeric representations"
     }
   ],
-  "observed_at": "2026-11-03T06:50:01.514975Z",
+  "observed_at": "2026-12-03T06:27:05.945430Z",
   "schema_version": 1,
-  "scope": "Upstream-documented limitations for specific model versions; absence does not establish a fix."
+  "scope": "Upstream-documented limitations, scoped to the model version their page states, or `unversioned` when it states none; absence does not establish a fix."
 }

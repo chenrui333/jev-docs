@@ -1,6 +1,6 @@
 # Model-specific Jev limitations
 
-Upstream-documented limitations for specific model versions; absence does not establish a fix.
+Upstream-documented limitations, scoped to the model version their page states, or `unversioned` when it states none; absence does not establish a fix.
 
 Generated from [structured state](state/model-limitations.json). These describe the named version, not all present or future Jev models.
 
@@ -107,3 +107,99 @@ Status: `unknown`. Upstream last reviewed: 2026-10-02.
 Repository interpretation (repository-interpretation): Encoded numeric values are weaker inputs than semantic labels. Perform conversions outside the model before asking for judgment.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness/jev-1.13.md#numeric-representations)
+
+## unversioned / Adversarial content
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#adversarial-content)
+
+## unversioned / Choice option order
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#choice-option-order)
+
+## unversioned / Contradictory instructions and criteria
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#contradictory-instructions-and-criteria)
+
+## unversioned / Counting
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#counting)
+
+## unversioned / Date and time comparison
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#date-and-time-comparison)
+
+## unversioned / Generation
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#generation)
+
+## unversioned / Indirection
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#indirection)
+
+## unversioned / Large state full of irrelevant detail
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#large-state-full-of-irrelevant-detail)
+
+## unversioned / Literal reading
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#literal-reading)
+
+## unversioned / Math and Numbers
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#math-and-numbers)
+
+## unversioned / Math using score
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#math-using-score)
+
+## unversioned / Numeric representations
+
+Status: `documented`. Upstream last reviewed: not stated.
+
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
+
+[Official evidence](https://docs.typesafe.ai/model-jaggedness.md#numeric-representations)

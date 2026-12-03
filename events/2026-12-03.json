@@ -2,6 +2,63 @@
   "date": "2026-12-03",
   "events": [
     {
+      "after_sha256": "23613d0c783ffa260e1fd859bc5c14caf8949e0010711848125e92bf9dd4ebd1",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:contradictory-instructions-and-criteria",
+      "id": "170ca9813ef4aaa43b208973",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#contradictory-instructions-and-criteria"
+        }
+      ],
+      "summary": "Started tracking unversioned:contradictory-instructions-and-criteria from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "dfdc21503e0ae30b2030b2b0927a80c4e35be7cbc5c8b2f83c900bbdf69f44f7",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:math-using-score",
+      "id": "36f162ea2d456e05113f1557",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#math-using-score"
+        }
+      ],
+      "summary": "Started tracking unversioned:math-using-score from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "e19d84b1306bffd38117d36065ba7b1d03fb509ca8568edfa27f926119533616",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:indirection",
+      "id": "3751cb03adccf79482e9777f",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#indirection"
+        }
+      ],
+      "summary": "Started tracking unversioned:indirection from the limitations page that states no model version; not an upstream addition."
+    },
+    {
       "after_sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
       "before_sha256": "09ff62cff4c56b2d4d1827541e2af06f1d15c21f0ef8879dd488e72a373b34ca",
       "category": "documentation",
@@ -19,6 +76,177 @@
         }
       ],
       "summary": "Documentation page docs:models modified in successful discovery."
+    },
+    {
+      "after_sha256": "6b5f66533cd84d8b983358d80a16a86deb34d04821c405dd714a6f61cdb5c2bb",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:numeric-representations",
+      "id": "562f8ca042c54aebe2ecd94e",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#numeric-representations"
+        }
+      ],
+      "summary": "Started tracking unversioned:numeric-representations from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "4e6778a94e5fb7ed4cb165071c83ce16b57866f8a1cf1e56f116fec75065b2b0",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:choice-option-order",
+      "id": "6768862ba3ee8f6e84a656d8",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#choice-option-order"
+        }
+      ],
+      "summary": "Started tracking unversioned:choice-option-order from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "7b640ae0dac02083f2619285d598eb193b1edd2202191af2db13efb54a3486ff",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:generation",
+      "id": "6ca0491eb88e58c98eeba04f",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#generation"
+        }
+      ],
+      "summary": "Started tracking unversioned:generation from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "bfb720fe85bcda5791a8e82c19eefa20466fd38573601ecc9f5dac349a9e42a2",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:date-and-time-comparison",
+      "id": "ade5624585ef30c5ddfcc657",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#date-and-time-comparison"
+        }
+      ],
+      "summary": "Started tracking unversioned:date-and-time-comparison from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "7dcf6974ebf4b1ea52a1cb639634a98d97644df6b9d2522f127aed177da0bfc4",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:math-and-numbers",
+      "id": "bdd23224b80dd3337e464594",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#math-and-numbers"
+        }
+      ],
+      "summary": "Started tracking unversioned:math-and-numbers from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "6c09967534859baeeab936c60cd36b52f5509fcec590c638330d6ce3c4bffc32",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:counting",
+      "id": "c16b4a86c3c983f9907f9f4d",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#counting"
+        }
+      ],
+      "summary": "Started tracking unversioned:counting from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "f63863081579baf3a4696050652c9f988dec2fb605a40bb5c92e8d99e75e61cb",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:literal-reading",
+      "id": "d0a4b586e922f91188108b11",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#literal-reading"
+        }
+      ],
+      "summary": "Started tracking unversioned:literal-reading from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "a331a7cf60ae73205d271903532690648aa6cb53e8fbf3c3d59e672d6794a89a",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:large-state-full-of-irrelevant-detail",
+      "id": "d755c5e44a03dcedf47d0268",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#large-state-full-of-irrelevant-detail"
+        }
+      ],
+      "summary": "Started tracking unversioned:large-state-full-of-irrelevant-detail from the limitations page that states no model version; not an upstream addition."
+    },
+    {
+      "after_sha256": "defcf51cb0ed3b2486fe2f0f1ca1c4c8e54ab7eda91296acd24d7d8486e27a4a",
+      "before_sha256": null,
+      "category": "model_limitation",
+      "change": "baseline",
+      "entity": "unversioned:adversarial-content",
+      "id": "f8920dd7edf911401a3729ff",
+      "observed_at": "2026-12-03T06:27:07.139396Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#adversarial-content"
+        }
+      ],
+      "summary": "Started tracking unversioned:adversarial-content from the limitations page that states no model version; not an upstream addition."
     }
   ],
   "schema_version": 1
