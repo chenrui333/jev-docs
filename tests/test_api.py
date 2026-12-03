@@ -888,6 +888,12 @@ def _replace(old, new):
         (_replace("      title: SystemOneRequest\n", "      title: X\n      type: array\n"), "all"),
         (OPENAPI_PAGE + OPENAPI_PAGE.split("## OpenAPI")[1], "all"),
         (_replace("post /v1/systemone", "get /v1/models"), "all"),
+        (
+            _replace(
+                "components:\n", "  /v1/other:\n    get:\n      summary: Other\ncomponents:\n"
+            ),
+            "all",
+        ),
         (_replace("- url: https://api.typesafe.ai", "- url: http://api.typesafe.ai"), "endpoint"),
         # A discriminator that disagrees with its schemas is not a question type list.
         (_replace("const: choice", "const: score"), "question_types"),
@@ -900,6 +906,7 @@ def _replace(old, new):
         "duplicate-key",
         "two-specs",
         "other-operation",
+        "undeclared-extra-path",
         "insecure-server",
         "discriminator-mismatch",
         "unreviewed-answers",
@@ -916,6 +923,25 @@ def test_ambiguous_openapi_reference_stays_unknown(page, unknown):
         assert statuses.pop(name) == "unknown" and api[name] is None
         statuses.pop("model_default")
         assert set(statuses.values()) == {"verified"}
+
+
+def test_openapi_model_default_requires_an_explicitly_optional_field():
+    declared = _replace(
+        "          title: Model\n", "          title: Model\n          default: jev-latest\n"
+    )
+    # Required and default at once is contradictory, not permission to omit the model.
+    contradictory = openapi_api(declared)
+    assert contradictory["model_required"] is True and contradictory["model_default"] is None
+    assert contradictory["properties"]["model_default"]["status"] == "unknown"
+
+    assert "        - model\n        - state\n" in declared
+    optional = openapi_api(
+        declared.replace("        - model\n        - state\n", "        - state\n", 1)
+    )
+    assert optional["model_required"] is False and optional["model_default"] == "jev-latest"
+    assert optional["required_fields"] == ["questions", "state"]
+    evidence = [row["excerpt"] for row in optional["properties"]["model_default"]["evidence"]]
+    assert evidence == ["model:", "default: jev-latest"]
 
 
 def test_openapi_restoration_is_a_dated_contract_change_not_history(tmp_path):

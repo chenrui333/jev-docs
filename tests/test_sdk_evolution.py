@@ -75,6 +75,21 @@ def test_html_changelog_and_immutable_python_capability_provenance():
     )
 
 
+def test_python_capability_requires_its_version_in_the_registry():
+    notes = parse_release_notes("## v0.7.2 (2026-09-26)\n\n* add `http2` extra to the package\n")
+    release = {"version": "0.7.2", "tag": "v0.7.2", "source_commit": "a" * 40}
+
+    def capabilities(published):
+        registry = {"info": {"name": "typesafe-sdk"}, "releases": published}
+        return python_capabilities(
+            SDKSource(), {}, "typesafe-ai/typesafe-sdk-python", [release], registry, notes
+        )
+
+    assert [item["id"] for item in capabilities({"0.7.2": []})] == ["python-http2-extra"]
+    # A tagged, documented release that the registry never published attributes nothing.
+    assert capabilities({"0.7.1": [], "0.7.3": []}) == []
+
+
 def test_sdk_capabilities_do_not_leak_to_javascript(tmp_path):
     import json
 
