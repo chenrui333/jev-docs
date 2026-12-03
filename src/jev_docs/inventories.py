@@ -113,16 +113,27 @@ def _limitation_summary(model, section, section_hash, complete_hash=None):
     )
 
 
+# The limitations page stopped naming a model version. Its sections are tracked
+# under this explicit scope; no version is inferred from examples or aliases.
+UNVERSIONED_LIMITATIONS_SOURCE = "docs:model-jaggedness"
+UNVERSIONED_MODEL = "unversioned"
+
+
 def model_limitations(contents, artifacts, previous):
     items = {}
     for sid, content in sorted(contents.items()):
-        if not sid.startswith("docs:model-jaggedness/"):
+        unversioned = sid == UNVERSIONED_LIMITATIONS_SOURCE
+        if not unversioned and not sid.startswith("docs:model-jaggedness/"):
             continue
         applies = re.search(r"Applies to\s+`(jev-[\d.]+)`", content)
         reviewed = re.search(r"Last reviewed (\d{4}-\d{2}-\d{2})", content)
-        if not applies or not reviewed or sid.rsplit("/", 1)[1] != applies[1]:
+        if unversioned:
+            # A version this page states still scopes its sections.
+            model = applies[1] if applies else UNVERSIONED_MODEL
+        elif not applies or not reviewed or sid.rsplit("/", 1)[1] != applies[1]:
             raise RuntimeError(f"unrecognized model applicability: {sid}")
-        model = applies[1]
+        else:
+            model = applies[1]
         headings = list(re.finditer(r"^(#{2,3}) (.+)$", content, re.M))
         count = 0
         for i, heading in enumerate(headings):
@@ -147,7 +158,7 @@ def model_limitations(contents, artifacts, previous):
                 "model": model,
                 "section": section,
                 "title": title,
-                "last_reviewed": reviewed[1],
+                "last_reviewed": reviewed[1] if reviewed else None,
                 "status": "documented",
                 "summary": summary,
                 "summary_kind": summary_kind,
@@ -157,7 +168,8 @@ def model_limitations(contents, artifacts, previous):
                 "provenance": provenance(artifacts[sid], section),
             }
             count += 1
-        if not count:
+        # The unversioned page may be only an index of versioned pages.
+        if not count and not unversioned:
             raise RuntimeError(f"empty limitations page: {sid}")
     # Absence is not evidence that a model weakness is fixed. Retain prior evidence.
     for old in (previous or {}).get("items", []):
@@ -174,7 +186,7 @@ def model_limitations(contents, artifacts, previous):
             items[old["id"]] = retained
     return {
         "schema_version": 1,
-        "scope": "Upstream-documented limitations for specific model versions; absence does not establish a fix.",
+        "scope": "Upstream-documented limitations, scoped to the model version their page states, or `unversioned` when it states none; absence does not establish a fix.",
         "items": [items[key] for key in sorted(items)],
     }
 
@@ -271,7 +283,7 @@ def render_limitations(state):
         lines += [
             f"## {item['model']} / {item['title']}",
             "",
-            f"Status: `{item['status']}`. Upstream last reviewed: {item['last_reviewed']}.",
+            f"Status: `{item['status']}`. Upstream last reviewed: {item['last_reviewed'] or 'not stated'}.",
             "",
             item["summary"] if legacy else f"Repository interpretation ({summary_kind}): {summary}",
             "",

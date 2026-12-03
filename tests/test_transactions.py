@@ -429,3 +429,20 @@ def test_contentless_or_undecodable_source_is_a_failed_observation(
     with pytest.raises(RuntimeError):
         synchronize(tmp_path, upstream, strict=True)
     assert snapshot(tmp_path) == before
+
+
+def test_unversioned_limitations_page_synchronizes_into_a_strictly_valid_tree(tmp_path):
+    upstream = PublicSources()
+    assert synchronize(tmp_path, upstream, strict=True)["events"] == 0
+    upstream.pages["model-jaggedness"] = "# Model jaggedness\n\n## Counting\n\nCount in code.\n"
+    result = synchronize(tmp_path, upstream, strict=True)
+    events = json.loads((tmp_path / f"events/{result['day']}.json").read_text())["events"]
+    assert sorted((event["category"], event["entity"], event["change"]) for event in events) == [
+        ("documentation", "docs:model-jaggedness", "added"),
+        ("model_limitation", "unversioned:counting", "baseline"),
+    ]
+    validate_tree(tmp_path, strict=True)
+    assert "## unversioned / Counting" in (tmp_path / "MODEL_LIMITATIONS.md").read_text()
+    before = snapshot(tmp_path)
+    assert synchronize(tmp_path, upstream, strict=True)["events"] == 0
+    assert snapshot(tmp_path) == before
