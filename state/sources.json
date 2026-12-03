@@ -796,19 +796,19 @@
       "upstream_last_modified": "2026-11-04T09:29:41.298Z"
     },
     {
-      "bytes": 8177,
+      "bytes": 8242,
       "canonical_url": "https://docs.typesafe.ai/models",
       "description": "",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/models.md",
-      "observed_at": "2026-11-06T06:49:57.822490Z",
-      "sha256": "09ff62cff4c56b2d4d1827541e2af06f1d15c21f0ef8879dd488e72a373b34ca",
+      "observed_at": "2026-12-03T06:13:46.142570Z",
+      "sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
       "source_id": "docs:models",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Models",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-11-05T20:15:35.057Z"
+      "upstream_last_modified": "2026-12-03T00:55:56.288Z"
     },
     {
       "bytes": 3224,

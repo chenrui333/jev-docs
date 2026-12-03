@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-03",
+  "events": [
+    {
+      "after_sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
+      "before_sha256": "09ff62cff4c56b2d4d1827541e2af06f1d15c21f0ef8879dd488e72a373b34ca",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:models",
+      "id": "4b4abe046002fe03eb184ada",
+      "observed_at": "2026-12-03T06:13:46.140266Z",
+      "previous_event_id": "fd1ba2ab2f21d06a44999655",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
+          "source_id": "docs:models",
+          "url": "https://docs.typesafe.ai/models"
+        }
+      ],
+      "summary": "Documentation page docs:models modified in successful discovery."
+    }
+  ],
+  "schema_version": 1
+}
