@@ -8,6 +8,11 @@ sitemap's `lastmod` values when available. If the canonical index is unavailable
 An index entry linking to the index itself is recorded in `intentionally_excluded`
 with reason `discovery-index`; it is never fetched as a page or allowed to replace
 the discovery record. Distinct pages that collapse to one source identity still fail.
+Index entries are list items of the form `- [title](url)`, one per line, with
+an optional `: description`. A list item that opens a link without fitting that
+form (a bracketed title, another list marker, a parenthesized URL) fails the run
+by line number instead of being skipped, because a skipped entry would be
+recorded as that page's removal.
 A working sitemap cannot establish removals from a failed canonical index; it is
 not a discovery fallback. Mintlify's `.md` representation is used for Markdown
 fetches. The normal page form is used only when the Markdown URL returns 404; a

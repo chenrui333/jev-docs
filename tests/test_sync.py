@@ -63,6 +63,35 @@ def test_url_normalization_and_deduplication() -> None:
     ]
 
 
+@pytest.mark.parametrize(
+    "entry",
+    [
+        "- [Tools [beta]](https://docs.typesafe.ai/tools.md): Bracketed title",
+        "- [Tools \\[beta\\]](https://docs.typesafe.ai/tools.md)",
+        "* [Tools](https://docs.typesafe.ai/tools.md): Another list marker",
+        "- [Tools](https://docs.typesafe.ai/tools_(beta).md): Parenthesized path",
+    ],
+)
+def test_unparsed_index_entry_fails_instead_of_dropping_its_page(entry) -> None:
+    text = f"# Index\n\n- [State](https://docs.typesafe.ai/concepts/state.md): Kept\n{entry}\n"
+    with pytest.raises(FetchError) as caught:
+        parse_llms(text)
+    assert caught.value.code == "invalid_index"
+    # Upstream text is evidence, never part of an error message.
+    assert "line 4" in str(caught.value) and "beta" not in str(caught.value)
+
+
+def test_index_prose_and_non_link_list_items_are_not_entries() -> None:
+    text = (
+        "# Index\n\n> Summary - [not an entry\n\n"
+        "- [State](/concepts/state.md): See - [x](y) and [brackets]\n"
+        "- plain list item\n\nBuilt on [Mintlify](https://mintlify.com), a platform.\n"
+    )
+    assert parse_llms(text) == [
+        ("https://docs.typesafe.ai/concepts/state", "State", "See - [x](y) and [brackets]")
+    ]
+
+
 def test_sitemap_lastmod_is_associated_with_location() -> None:
     sitemap = """<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://docs.typesafe.ai/state</loc><lastmod>2026-09-20</lastmod></url></urlset>"""
     assert parse_sitemap(sitemap) == {"https://docs.typesafe.ai/state": "2026-09-20"}
