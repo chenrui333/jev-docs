@@ -223,6 +223,42 @@ def test_authored_interpretation_change_regenerates_instead_of_blocking_sync(tmp
     assert synchronize(tmp_path, upstream, strict=True)["events"] == 0
 
 
+def test_unversioned_interpretation_applies_only_to_its_reviewed_complete_section(monkeypatch):
+    sid = "docs:model-jaggedness"
+
+    def counting(text):
+        state = model_limitations({sid: text}, evidence(sid, text), None)
+        return next(item for item in state["items"] if item["section"] == "counting")
+
+    observed = counting(UNVERSIONED)
+    assert observed["summary_kind"] == "unknown"
+    monkeypatch.setitem(
+        inventories._UNVERSIONED_LIMITATION_INTERPRETATIONS,
+        "counting",
+        (observed["complete_section_sha256"], "Reviewed fixture interpretation."),
+    )
+    reviewed = counting(UNVERSIONED)
+    assert (reviewed["summary"], reviewed["summary_kind"]) == (
+        "Reviewed fixture interpretation.",
+        "repository-interpretation",
+    )
+    # Any edit to the section, including its example, withdraws the interpretation.
+    assert counting(UNVERSIONED.replace("jev-latest", "jev-preview"))["summary_kind"] == "unknown"
+    # The approval is not inherited by a versioned page with the same section.
+    assert (
+        inventories._limitation_summary(
+            "jev-1.13", "counting", None, observed["complete_section_sha256"]
+        )[1]
+        == "unknown"
+    )
+
+
+def test_authored_unversioned_interpretations_are_short_and_hash_bound():
+    for section, (digest, summary) in inventories._UNVERSIONED_LIMITATION_INTERPRETATIONS.items():
+        assert re.fullmatch(r"[a-z0-9-]+", section) and re.fullmatch(r"[0-9a-f]{64}", digest)
+        assert 0 < len(summary) <= 240 and not summary.startswith("Unknown")
+
+
 @pytest.fixture
 def legacy_limitations():
     # Frozen historical schema with synthetic prose; never the mutable generated tree.

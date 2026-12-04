@@ -98,6 +98,61 @@ _COMPLETE_LIMITATION_HASHES = {
 }
 
 
+# Reviewed sections of the limitations page that states no model version, keyed by
+# the complete whitespace-normalized section hash. Authored separately from the
+# jev-1.13 table: an interpretation is never inherited across scopes.
+_UNVERSIONED_LIMITATION_INTERPRETATIONS = {
+    "literal-reading": (
+        "58d093162cea4926cd7b50d159817ca98bdc2f5de60bd774930806cc7a2e091a",
+        "Questions are answered as written, not as intended. State the exact condition, put boundary cases in the criteria, and split unavoidable interpretation into literal questions combined in code.",
+    ),
+    "math-and-numbers": (
+        "8ece3ff21025bd592c76709de12f7015f5ab7acdd343131167c5a7adfc0d96d8",
+        "Reserve the model for semantic judgments; implement numerical operations programmatically.",
+    ),
+    "counting": (
+        "10658440d8947519ab2e53bfda7a09f8d6438756f57638b537a7538ab7a6aeb9",
+        "Counting is unreliable and degrades as the counted thing grows. Count in code, or ask one question per candidate and total the answers in code.",
+    ),
+    "numeric-representations": (
+        "e3e2d90b6ff1614f04ba9ce90c9357b7ffbaefe3f92474a70a272d345fda31b0",
+        "Numeric encodings such as hex colours or low-level code are weaker inputs than semantic names. Convert in code and pass a computed value or a named bucket.",
+    ),
+    "math-using-score": (
+        "2b3f61226e7a484974ca1f502da902da8c22564cafc797f456b80454675dbdd5",
+        "A Score can be compared with a threshold, but its levels are not numerically calibrated enough to interpolate an exact magnitude between them.",
+    ),
+    "date-and-time-comparison": (
+        "9d8d5aa0b9ef46c67d84d60cb5d361290e2d4ecb620727b87d8920892c1549bb",
+        "Dates are read as text, not as ordered quantities. Have the model extract date parts as bounded choices, then do ordering, durations and windows in code.",
+    ),
+    "indirection": (
+        "c554fabdedd5a52e327ef2a151181bdf9f1683a6723d734255b74c89f5c2e698",
+        "Nested reasoning and double negation reduce reliability. Ask directly about explicitly named state fields.",
+    ),
+    "large-state-full-of-irrelevant-detail": (
+        "8aa18ed5c9e582bbe3c96dcfa55f59fdfdae74b15697c3958f8f31a874117312",
+        "Accuracy falls as unrelated content grows, and wrong answers become harder to trace. Retrieve and filter in code first, or filter for relevance with a Noul.",
+    ),
+    "adversarial-content": (
+        "da3af71e6f9e25752945dcc8bda6a6af1c5ec615807ed962b3e24995d8dbfd43",
+        "State is not treated as hostile, so injected instructions or self-serving text can move an answer. Be explicit in the criteria and test the integration before wide deployment.",
+    ),
+    "contradictory-instructions-and-criteria": (
+        "a00dd83ac4f0c83ff8ee7a8c86794e6bceedd624a5b261495f67a1ad554b08db",
+        "Instructions and criteria that ask for different things degrade answers. Treat the criteria as an extension of the instruction and keep both aligned and plainly worded.",
+    ),
+    "choice-option-order": (
+        "dbcf6117f0673f21c5c2c032aa0b8fba12679dc435879721eee9725ebe6d9265",
+        "Option order can affect a Choice, with a lean toward the first option. Reorder the options and check that the answer stays the same.",
+    ),
+    "generation": (
+        "23f752251c26214e234518b13c5422d3357074b2b12a816891e501a6ae6b0775",
+        "Jev is not trained to generate text. For bounded extraction, produce candidates with code or a generative model and let a Choice pick among them.",
+    ),
+}
+
+
 def _limitation_summary(model, section, section_hash, complete_hash=None):
     reviewed = _LIMITATION_INTERPRETATIONS.get(section)
     matches = (
@@ -107,6 +162,9 @@ def _limitation_summary(model, section, section_hash, complete_hash=None):
     )
     if model == "jev-1.13" and reviewed and matches:
         return reviewed[1], "repository-interpretation"
+    unversioned = _UNVERSIONED_LIMITATION_INTERPRETATIONS.get(section)
+    if model == "unversioned" and unversioned and unversioned[0] == complete_hash:
+        return unversioned[1], "repository-interpretation"
     return (
         "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
         "unknown",

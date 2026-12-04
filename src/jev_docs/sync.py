@@ -454,7 +454,7 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
                 "It takes a state and a set of typed questions and returns structured answers your code can use directly:",
             ),
             (
-                "dc2d14f3619aba5159cbaae9394212408d812aa05c328ddcb5da90b2b52d2067",
+                "3e1919ed850a5be1b15525c6e04c029e9ac77555e6da1d8bfa65a2804029eac8",
                 "Use Jev inside an app or agent you're building — for routing, classification, scoring, guardrails, or any structured decision",
             ),
         ],
@@ -477,56 +477,72 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
         "sources": ["docs:introduction/coding-agents"],
     },
     {
-        "id": "deterministic-before-jev",
+        "id": "judgments-from-jev-decisions-in-code",
         "category": "decision-boundary",
-        "summary": "Keep deterministic rules, calculations, exact lookups, control flow, and side effects in code; use Jev where semantic judgment is needed.",
+        "summary": "Have Jev supply the individual judgments a decision depends on and keep the decision logic itself in code; a question that asks Jev to make the decision is usually at the wrong layer.",
         "claims": [
             (
-                "740b9bc462a4ad655387589dc0d09fd5754ebc0b545c36dfc62d42597941b4c8",
-                "Keep known rules, calculations, exact lookups, and execution in code.",
+                "4d65426f88076011e012a05bdf8a28434513d67c38e92c8207f184bc02d4e93a",
+                "Integrations tend to work best when Jev makes the judgments and code decides what to do with them.",
             ),
             (
-                "740b9bc462a4ad655387589dc0d09fd5754ebc0b545c36dfc62d42597941b4c8",
-                "Preserve the user's chosen stack and scope; add TypeSafe where semantic understanding helps.",
-            ),
-            (
-                "9bdf98323be29d02cffdc2272ea699f79101c692e30a72fe2bf7aec21d6e8cf5",
-                "Code owns the workflow; the model supplies programmable common sense where ordinary code needs semantic understanding.",
+                "2048a0f0edc377e8ceda41a39b950729f343c23af9bfbc5c78a0ecc0f3ddc4bb",
+                "Instead, break the decision into the judgments it depends on, and write the decision itself in code, where it's visible and testable.",
             ),
         ],
-        "sources": ["docs:concepts/how-to-build-with-system-one", "skill:typesafe-ai"],
+        "sources": ["skill:typesafe-ai"],
+    },
+    {
+        "id": "deterministic-before-jev",
+        "category": "decision-boundary",
+        "summary": "Keep deterministic work and control flow in code, and call Jev only for the narrow judgments over unstructured data that code cannot make.",
+        "claims": [
+            (
+                "36b9c587535244918f49c594f7f1890c0505540d6e7aa4592638f954de228211",
+                "Keep deterministic work in code. It is reliable and cheap.",
+            ),
+            (
+                "b12a2e9146bda9ebd691d40ca9093f3dffc854b00decf2cc2f6e1f040c023f99",
+                "so code remains in control while the model handles common-sense judgments over unstructured data.",
+            ),
+            (
+                "b5ba3a2ec2f4c3f9248e36a544618ea6a8b24296cd1b0c383e371f2446e81f4d",
+                "where code owns the workflow and AI handles narrow, structured decisions.",
+            ),
+        ],
+        "sources": ["docs:concepts/how-to-build-with-system-one"],
     },
     {
         "id": "narrow-coherent-questions",
         "category": "question-design",
-        "summary": "Ask narrow, coherent, typed questions with explicit instructions and criteria rather than hiding several judgments in one broad question.",
+        "summary": "Ask explicit, narrow, atomic questions that each evaluate one property, and split complex or ill-defined questions into separate ones.",
         "claims": [
             (
-                "efe294ba28f0b1f156db8f4001169d0c59f6424881c182aa8ab38197e9915a50",
-                "Break broad judgments into narrow, typed questions with explicit instructions and criteria.",
+                "8dbe497431c7863ef8b0ae094aa8ef8acaa5c2e85953fdec9451783c770fc30c",
+                "Ask the most explicit, narrow, specific, atomic questions you can.",
+            ),
+            (
+                "8dbe497431c7863ef8b0ae094aa8ef8acaa5c2e85953fdec9451783c770fc30c",
+                "Break down complex or ill-defined questions into separate questions that each evaluate one property.",
             ),
         ],
-        "sources": ["docs:concepts/how-to-build-with-system-one", "skill:typesafe-ai"],
+        "sources": ["docs:concepts/how-to-build-with-system-one"],
     },
     {
         "id": "batch-independent-questions",
         "category": "batching",
-        "summary": "Ask independent questions over the same state together so the model can evaluate them in parallel and code can compose the answers.",
+        "summary": "Put all the questions a decision may need about one state into a single request; they are evaluated in parallel, and code decides afterwards which answers are relevant.",
         "claims": [
             (
-                "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
-                "Ask independent questions over the same state together, including useful speculative questions.",
+                "1303df2e626747979b45ff9bfc72bbfd9bddb064e350892fc794f78b095f3f43",
+                "we recommend putting all of the questions your system needs in a single request, and then using code to decide what is relevant after the fact.",
             ),
             (
-                "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
-                "They run in parallel and cannot see one another's answers.",
-            ),
-            (
-                "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
-                "State each speculative premise explicitly; code consumes the applicable answers.",
+                "1303df2e626747979b45ff9bfc72bbfd9bddb064e350892fc794f78b095f3f43",
+                "All questions are evaluated in parallel, so adding more questions usually has little effect on response time.",
             ),
         ],
-        "sources": ["docs:concepts/state", "docs:patterns/fan-out", "skill:typesafe-ai"],
+        "sources": ["docs:patterns/fan-out"],
     },
     {
         "id": "explicit-speculative-premises",
@@ -545,40 +561,84 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
         "sources": ["docs:patterns/fan-out", "skill:typesafe-ai"],
     },
     {
-        "id": "choice-confidence-concentration",
-        "category": "confidence",
-        "summary": "Choice confidence summarizes concentration of the competing option probabilities; it is not a guarantee that the selected answer is correct.",
+        "id": "resolve-speculative-questions-in-code",
+        "category": "batching",
+        "summary": "Ask a question that only matters in some cases in the same request as the question that identifies the case, and let code read it only when it applies; upstream says such a question needs no conditional clause.",
         "claims": [
             (
-                "929b3bc1c6930cc43bfee8d1eef11a63520068cc5c5c987b8a07ecea0f212a0e",
-                "Choice/Score confidence summarizes distribution concentration, not overall workflow correctness or permission to act.",
+                "31946af29562d0ad388a041b163f23bcb9d90c49d85e6cb07ded9760abd2450d",
+                "A question that only matters in some cases can go in the same request as the question that identifies the case.",
+            ),
+            (
+                "31946af29562d0ad388a041b163f23bcb9d90c49d85e6cb07ded9760abd2450d",
+                'The second question doesn\'t need an "if" clause, because code handles the condition.',
             ),
         ],
-        "sources": ["docs:confidence", "skill:typesafe-ai"],
+        "sources": ["skill:typesafe-ai"],
+    },
+    {
+        "id": "choice-confidence-concentration",
+        "category": "confidence",
+        "summary": "Confidence measures how concentrated an answer's probabilities are, not the probability that the selected answer is correct; for a Choice with a fixed number of options it is a transformation of the top probability.",
+        "claims": [
+            (
+                "47f272d3419bc712ae45d7e1c138d6ecb740e93243a0ebc68649b0fb7b2277d2",
+                "Confidence measures how concentrated the answer's probabilities are, which is different from the probability that the selected answer is correct.",
+            ),
+            (
+                "72024462054c0b75c7a509265db0a659cea1b9a877d76a051c8bc0ef03edb0a5",
+                "For a Choice question with a fixed number of options, confidence is a transformation of the top probability, so checking both adds no independent evidence.",
+            ),
+        ],
+        "sources": ["docs:confidence"],
+    },
+    {
+        "id": "threshold-probability-not-confidence",
+        "category": "confidence",
+        "summary": "Put action thresholds on the probability of the answer the code will act on (a Noul's value, the chosen Choice option's probability, or the deciding Score level's probability) rather than on confidence; check confidence first to see whether a Score answer is clear enough to act on at all.",
+        "claims": [
+            (
+                "ab23adf952a54aef3269c5ba3fa7815d1a3a46c8e2fcf0b8ea060831ddc220d3",
+                "For a Noul, the value itself.",
+            ),
+            (
+                "d7c31c53f981f7f24d5603cd7330ed14c8ac5518fce1c3b8af6734b6fd8cdcb1",
+                "For a Choice, the probability of the option your code will act on.",
+            ),
+            (
+                "dd64e557ab0f852537c40565bbefb722ecb71436bf42369c80d92b26faed179b",
+                "For a Score whose decision depends on one level, that level's probability.",
+            ),
+            (
+                "5e7c0878577f675eceea56a06296153218252fecc405afad6ee26d0671c6f7a4",
+                "Check confidence first when your code needs to know whether a Score answer is clear enough to act on at all.",
+            ),
+        ],
+        "sources": ["docs:confidence"],
     },
     {
         "id": "confidence-is-not-permission",
         "category": "confidence",
-        "summary": "Confidence is an uncertainty signal. Keep the permission to act, review, or escalate explicit in application code.",
+        "summary": "Certainty informs but does not grant permission to act: keep explicit code paths for acting automatically, proceeding with caution and not acting, with boundaries set by the stakes of each action.",
         "claims": [
             (
-                "a0d4f9a3c2b7e7b3276c1dd2e561f136a3d648abe84fbaec00aed05f32189bf6",
-                "The 0.5 confidence floor catches anything the model reports as genuinely uncertain.",
+                "fc9c572d277266b769bd2c2ecccf72d071677c61f7df151ae8d5eae90330a7c0",
+                "Where you draw those boundaries depends on the stakes.",
             ),
             (
-                "a0d4f9a3c2b7e7b3276c1dd2e561f136a3d648abe84fbaec00aed05f32189bf6",
+                "17dfd53c05951e97e872cf0c5bd6f28ab09372599d740b844257e725595fe87b",
                 "Your code encodes the risk tolerance.",
             ),
             (
-                "6d65a27cca23d321bc57ce72cb3ccf753349d15c8a95acdba6abcd483e7e31a7",
+                "9d1f5fe211249a3260591f7224e52054ee84ff924430ddf547d92d43671fa1eb",
                 "Depending on context, you might ask the user to confirm, flag for review, or gather more information before acting.",
             ),
             (
-                "0b7b3adcb105f380094b642b38ba9fab4cf2479d85d113103683b713169de6fa",
+                "dd2930ed3f0a5234cb5f12972ef479d409d214b027d2a17bd8544d4276efec78",
                 "Route to a human, request clarification, or fall back to a different system.",
             ),
         ],
-        "sources": ["docs:confidence", "skill:typesafe-ai"],
+        "sources": ["docs:confidence"],
     },
     {
         "id": "noul-is-yes-probability",
@@ -586,11 +646,11 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
         "summary": "A Noul value is the probability that a yes/no proposition is true; a value near 0.5 means uncertainty between yes and no, not medium intensity.",
         "claims": [
             (
-                "fa3fcf6dca7b43340375a0b3f1186c99eaa5940e3e22049318859a816a91ebb3",
+                "02311a2f9656a20c3cfd933cf63795164e3a3efa947139fa5e364d85c1a10269",
                 "It is the probability that the answer is yes.",
             ),
             (
-                "fa3fcf6dca7b43340375a0b3f1186c99eaa5940e3e22049318859a816a91ebb3",
+                "02311a2f9656a20c3cfd933cf63795164e3a3efa947139fa5e364d85c1a10269",
                 "If the question is really about degree, the value does not measure the degree.",
             ),
             (
@@ -598,55 +658,107 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
                 "A value near 0.5 means the model gives yes and no similar probability.",
             ),
         ],
-        "sources": ["docs:primitives/noul", "skill:typesafe-ai"],
+        "sources": ["docs:primitives/noul"],
     },
     {
         "id": "candidate-must-be-present",
         "category": "question-design",
-        "summary": "Candidate selection questions can only select a value that is actually present in the candidate state or criteria.",
+        "summary": "Answers are constrained to the options you supply: the model returns a probability distribution over them and cannot return a value outside them, so the right answer must be among the candidates.",
         "claims": [
             (
-                "1c0e6728e3de699b8c8d93e94c62e527bc9c13ed97a60e3a4c94889f4c5eccea",
-                "For source-value selection, check candidate coverage: the model cannot choose an omitted value.",
+                "3ac4b78d6fa0e9167783ac6e17c7f61a87189b9a0bc5ad8ca75b462478a1be08",
+                "Because every output is constrained to the supplied options, the model returns a full probability distribution over those options rather than inventing a value outside the schema.",
             ),
         ],
-        "sources": ["skill:typesafe-ai", "docs:primitives/choice"],
+        "sources": ["docs:concepts/how-to-build-with-system-one"],
+    },
+    {
+        "id": "choice-null-case-companion-noul",
+        "category": "question-design",
+        "summary": "A Choice always picks an option and a Box always returns a location, even when nothing fits; ask a companion Noul in the same request whether anything fits. Upstream says that, as of Jev 1.14, this usually works better than a `none of the above` option.",
+        "claims": [
+            (
+                "583388ab3d6cc5bb83e85ec8db5fb1da68f3ceefc201867d27499a770ca352c9",
+                "A Box always returns a location and a Choice always picks an option, even when nothing fits.",
+            ),
+            (
+                "583388ab3d6cc5bb83e85ec8db5fb1da68f3ceefc201867d27499a770ca352c9",
+                'As of Jev 1.14, this companion Noul usually works better than a "none of the above" option.',
+            ),
+        ],
+        "sources": ["skill:typesafe-ai"],
     },
     {
         "id": "domain-calibrated-thresholds",
         "category": "thresholds",
-        "summary": "Choose thresholds from the application's data, model performance, and consequences; do not treat cookbook thresholds as universal defaults.",
+        "summary": "A threshold is not one number: give different actions different thresholds according to the consequences of acting wrongly.",
         "claims": [
             (
-                "929b3bc1c6930cc43bfee8d1eef11a63520068cc5c5c987b8a07ecea0f212a0e",
-                "Use probabilities and confidence to guide behavior, with thresholds evaluated on the user's data and consequences.",
+                "f6f0ee56f1e780a752e40d25d760b0bac5f868f93c0f12c69a8a91121cde9c80",
+                "A threshold is not one number.",
             ),
             (
-                "74b58751ea78857d31d8762c2ced8771ee37e8db261f839ee9db714063fdbe09",
-                "System One models are trained for calibrated decisions; validate their performance in the target domain.",
-            ),
-            (
-                "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
-                "Treat cookbook thresholds and demo results as examples to evaluate, not universal rules or permanent model limitations.",
+                "f6f0ee56f1e780a752e40d25d760b0bac5f868f93c0f12c69a8a91121cde9c80",
+                "Different actions within the same system should use different thresholds depending on the consequences of getting it wrong.",
             ),
         ],
-        "sources": ["docs:confidence", "skill:typesafe-ai"],
+        "sources": ["docs:confidence"],
+    },
+    {
+        "id": "noul-starting-thresholds",
+        "category": "thresholds",
+        "summary": "For a Noul, start at 0.7 for yes and 0.3 for no, then move a threshold according to the cost of a false yes or a missed yes; do not fit thresholds closely to a handful of test cases.",
+        "claims": [
+            (
+                "5430ab5b6d74eb4e66c235cdef055504dc1c373fc64ab6f314dea663d4ef3f0a",
+                "A good starting point is 0.7 for yes and 0.3 for no.",
+            ),
+            (
+                "5430ab5b6d74eb4e66c235cdef055504dc1c373fc64ab6f314dea663d4ef3f0a",
+                "Where to set it depends on the cost of being wrong.",
+            ),
+            (
+                "5430ab5b6d74eb4e66c235cdef055504dc1c373fc64ab6f314dea663d4ef3f0a",
+                "Avoid fitting thresholds closely to a handful of test cases.",
+            ),
+        ],
+        "sources": ["docs:primitives/noul"],
     },
     {
         "id": "typed-output-is-not-truth",
         "category": "verification",
-        "summary": "Typed output guarantees interface shape, not truth; test representative cases and resulting application behavior.",
+        "summary": "Typed, constrained output fixes the shape of an answer, not its correctness: calibration is measured across groups of predictions and does not guarantee an individual answer.",
         "claims": [
             (
-                "74b58751ea78857d31d8762c2ced8771ee37e8db261f839ee9db714063fdbe09",
-                "Typed output guarantees the interface, not truth.",
+                "af898d0a0d618a54a2826e87b25e81dd8d00e2282b91455946ab91e334021170",
+                "Calibration is measured across groups of predictions; it does not guarantee that an individual answer is correct.",
             ),
             (
-                "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
-                "Test representative cases and the resulting application behavior.",
+                "82c89d4335fc65348c0c874de08596f7b51877e7250d025118e246cbc54c974c",
+                "Because System One models return typed, constrained outputs rather than free-form text, your code can inspect and combine its answers into predictable workflows.",
             ),
         ],
-        "sources": ["docs:concepts/system-one", "skill:typesafe-ai"],
+        "sources": ["docs:concepts/system-one"],
+    },
+    {
+        "id": "test-representative-and-held-out-cases",
+        "category": "verification",
+        "summary": "Test questions against representative, hard and negative cases, read individual answers rather than only aggregates, and check each change on cases that were not used for tuning.",
+        "claims": [
+            (
+                "a88bc43918922a386a80e910330ff0a0517226fccc0be1a74a9c6a3016e6be21",
+                'Start with a few representative cases, plus hard ones and some whose answer is "no" or "nothing fits".',
+            ),
+            (
+                "32dbb0c17dcb2abbe103a39894c019646425be7c9b1701b8b8e149283b0c848d",
+                "Read individual answers, not only aggregates.",
+            ),
+            (
+                "fb8e08702e10cfbda07a916f2dead8cddef12ae46284a43a6a3612f96b4e7ad1",
+                "Check each change against cases you didn't use while tuning.",
+            ),
+        ],
+        "sources": ["skill:typesafe-ai"],
     },
     {
         "id": "observed-state-distinct-from-inference",
@@ -661,20 +773,56 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
         "sources": ["docs:concepts/state", "skill:typesafe-ai"],
     },
     {
-        "id": "diagnose-failure-layers",
-        "category": "verification",
-        "summary": "For failures, inspect the exact state, questions, candidates, answers, composition, and observed outcome; separate evidence, model, code, and service failures.",
+        "id": "state-only-relevant-context",
+        "category": "state",
+        "summary": "Send only the context the current questions need: irrelevant state distracts the model, and current facts should come from your own data rather than from model weights.",
         "claims": [
             (
-                "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
-                "For failures, inspect the exact state, questions, candidates, answers, composition, and observed outcome.",
+                "c5e67996e349eac7caf687f6a5ab67673e349c12d1ce1299422937319c81e4bf",
+                "Include only the context relevant to the current questions.",
             ),
             (
-                "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
-                "Separate missing evidence, model errors, code errors, and service failures.",
+                "c5e67996e349eac7caf687f6a5ab67673e349c12d1ce1299422937319c81e4bf",
+                "This helps the model avoid distractions and context rot.",
+            ),
+            (
+                "c5e67996e349eac7caf687f6a5ab67673e349c12d1ce1299422937319c81e4bf",
+                "Do not rely on knowledge stored in model weights when current information can come from your own knowledge base.",
             ),
         ],
-        "sources": ["skill:typesafe-ai", "docs:concepts/how-to-build-with-system-one"],
+        "sources": ["docs:concepts/how-to-build-with-system-one"],
+    },
+    {
+        "id": "diagnose-failure-layers",
+        "category": "verification",
+        "summary": "When an answer looks wrong, check in order the payload actually sent, the state, the options and candidates, the scope of the questions, and only then the wording; surface a failed API call as an error, never as an answer.",
+        "claims": [
+            (
+                "3e267a0b29e655fe85cfee8cee6078389f4a62b853722b60dc82ca56fe9e310e",
+                "Check these, in this order:",
+            ),
+            (
+                "033c035a26b9ed031d73d088ae5b2cd878e3768466d25f3be507762d23f4d6e1",
+                "the payload as actually sent;",
+            ),
+            (
+                "09427981994b93dd68b9cb1ae6b88c60a679d3ac291dcc89069adb126d07e101",
+                "the state, against the human test;",
+            ),
+            (
+                "13b342c67927557c2e851b3c4decbc94ca573540669a73dc8be08937f26539f1",
+                "the options and candidates: is the right answer among them?",
+            ),
+            (
+                "ee5bf0958b95621105b5f5fe7b7f914424078676f8ac059081e4f0c94ee35c58",
+                "the scope of the questions: can each one be broken down into smaller judgments?",
+            ),
+            (
+                "7db9fb5aa1d77c901fe07bbe81addecb9e259768dd492976b460d0e47a3f8d63",
+                "When a call to the API fails, surface it as an error, not as an answer;",
+            ),
+        ],
+        "sources": ["skill:typesafe-ai"],
     },
 )
 
