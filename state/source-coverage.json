@@ -403,14 +403,14 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart",
-      "sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+      "sha256": "0cc7aa50266d24a1560679c6cc2f204cb8b4cc8193be0490032cb0aedf936d03",
       "source_id": "docs:cookbooks/pydantic_ai_quickstart",
       "status": "fetched",
       "title": "Pydantic AI quickstart"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant",
-      "sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+      "sha256": "ffb4eeec4ba66f6995ebdfa65b5f2c370cc507515309509d5db1f1a9cee4f372",
       "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
       "status": "fetched",
       "title": "Banking assistant"

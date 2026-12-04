@@ -1,5 +1,5 @@
 {
-  "fingerprint": "68752dac04992912ac217d76f8f410e99814e33c80a2cd48f93b8244619e5da8",
+  "fingerprint": "b34cf9777319d7fa67f5976b817abfb30b6e5cc0fcc97c54d2e78505fdc8e1a5",
   "items": [
     {
       "category": "extraction",
@@ -483,7 +483,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+          "sha256": "ffb4eeec4ba66f6995ebdfa65b5f2c370cc507515309509d5db1f1a9cee4f372",
           "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
           "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant.md"
         }
@@ -500,7 +500,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+          "sha256": "0cc7aa50266d24a1560679c6cc2f204cb8b4cc8193be0490032cb0aedf936d03",
           "source_id": "docs:cookbooks/pydantic_ai_quickstart",
           "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart.md"
         }
@@ -664,7 +664,7 @@
       "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs"
     }
   ],
-  "observed_at": "2026-12-04T00:58:02.601220Z",
+  "observed_at": "2026-12-04T13:26:46.345277Z",
   "schema_version": 1,
   "scope": "Official cookbook navigation; index membership and canonical discovery are independent. Descriptions are upstream claims, not independently verified benchmarks."
 }

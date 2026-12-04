@@ -116,6 +116,44 @@
       "summary": "Documentation page docs:cookbooks/pydantic_ai_banking_assistant added in successful discovery."
     },
     {
+      "after_sha256": "0cc7aa50266d24a1560679c6cc2f204cb8b4cc8193be0490032cb0aedf936d03",
+      "before_sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pydantic_ai_quickstart",
+      "id": "80f8e09474c403774427e166",
+      "observed_at": "2026-12-04T13:26:47.759250Z",
+      "previous_event_id": "4210782113b11b2bf037417d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "0cc7aa50266d24a1560679c6cc2f204cb8b4cc8193be0490032cb0aedf936d03",
+          "source_id": "docs:cookbooks/pydantic_ai_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_quickstart modified in successful discovery."
+    },
+    {
+      "after_sha256": "ffb4eeec4ba66f6995ebdfa65b5f2c370cc507515309509d5db1f1a9cee4f372",
+      "before_sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pydantic_ai_banking_assistant",
+      "id": "846f3051cb319326eb7eb502",
+      "observed_at": "2026-12-04T13:26:47.759250Z",
+      "previous_event_id": "6e2e04befdb796ce97ec739d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "ffb4eeec4ba66f6995ebdfa65b5f2c370cc507515309509d5db1f1a9cee4f372",
+          "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_banking_assistant modified in successful discovery."
+    },
+    {
       "after_sha256": "2128a48b2899a89756d1d8b8f8af656c0890a0ad165761886dc59ab8db553f17",
       "before_sha256": "c2ca45cf3688b3c3b6c92c0bd8b66780c549aa8675e68acce912b2168f342c45",
       "category": "cookbook",
