@@ -18,6 +18,9 @@ typecheck:
 sync:
     PYTHONPATH=src uv run python -m jev_docs sync
 
+health:
+    PYTHONPATH=src uv run python -m jev_docs health
+
 validate:
     PYTHONPATH=src uv run python -m jev_docs validate
 

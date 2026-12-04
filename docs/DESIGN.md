@@ -410,6 +410,40 @@ rather than `added` or `removed`. That event records a change in what this
 repository tracks, not upstream history. Status and summary changes to an
 existing rule remain `modified`.
 
+## Derived-knowledge health
+
+A synchronization can fetch, validate and publish every source while the claims
+derived from them lose support: all practices stayed `unknown` for six weeks and
+the limitations layer read nothing for a month while every run was green.
+`src/jev_docs/health.py` therefore reports semantic completeness separately from
+synchronization success. It only reads generated state. It never changes evidence
+requirements, and `unknown` remains a legitimate status that publishes normally.
+
+Each derived claim (practice, limitation, API property, primitive, SDK release
+reconciliation and Python capability) has one status:
+
+- `verified`: current evidence supports it under its review policy;
+- `unknown`: current evidence exists but awaits review of a new or changed context;
+- `stale`: only last-known evidence remains, because the source or support is gone;
+- `unsupported`: no current or earlier verified evidence (for example an API
+  default the reference never declared). This is not a regression.
+
+`python -m jev_docs health` (`just health`) prints per-layer counts, the sources
+whose changes require review with the claims each affects, and claims unverified
+for at least seven days. Ages come from practice `last_changed` dates, SDK
+`discrepancy_first_observed` and the latest event for the claim; nothing new is
+persisted, so reporting cannot churn generated state.
+
+Each synchronization also compares claim statuses before and after and records
+bounded `knowledge_health` attempt metadata: counts plus claims that lost or
+regained verification. Only claims present in both observations count, so a first
+baseline or a new extraction rule loses nothing. The scheduled workflow writes the
+report to the job summary. When a promoted observation withdrew verified claims,
+a separate `knowledge-health` job fails after publication, as SDK `strict-health`
+does: publication still happens, and the red job is the review request. Sustained
+gaps are annotated as warnings, not failures. The reporting step cannot fail the
+synchronization job.
+
 ## Runtime and failed attempts
 
 `sync --diagnostics PATH` writes bounded per-attempt metadata outside canonical
