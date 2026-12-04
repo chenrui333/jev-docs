@@ -64,10 +64,19 @@ def knowledge_claims(state: Mapping[str, Any]) -> list[dict[str, Any]]:
             for review in item.get("evidence_reviews", [])
             if isinstance(review, dict) and review.get("verdict") in PENDING_VERDICTS
         ]
+        verdicts = {
+            review.get("verdict")
+            for review in item.get("evidence_reviews", [])
+            if isinstance(review, dict)
+        }
         if item.get("status") == "recommended":
             status = "verified"
         elif pending:
             status = "unknown"
+        elif "rejected" in verdicts:
+            # A reviewed current context contradicts the claim: earlier support does
+            # not make it merely stale.
+            status = "unsupported"
         else:
             status = "stale" if item.get("historical_sources") else "unsupported"
         claims.append(_claim("practices", item["id"], status, pending, item.get("last_changed")))
