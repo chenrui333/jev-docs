@@ -2092,6 +2092,24 @@ def semantic_events(
                     )
                 )
             elif (
+                name == "model-limitations"
+                and change == "modified"
+                and all(
+                    old_items[entity_key].get(field) == new_items[entity_key].get(field)
+                    for field in old_items[entity_key].keys() | new_items[entity_key].keys()
+                    if field not in {"summary", "summary_kind", "provenance", "last_reviewed"}
+                )
+            ):
+                # Same section hashes and status: only this repository's reviewed
+                # interpretation changed, which says nothing about upstream.
+                change = "verification_changed"
+                tracking_note = (
+                    f"Recorded a local interpretation review for limitation {entity_key}: "
+                    f"{old_items[entity_key].get('summary_kind')} → "
+                    f"{new_items[entity_key].get('summary_kind')}. The observed section did "
+                    "not change; this is not an upstream limitation change."
+                )
+            elif (
                 name == "practices"
                 and entity_key in old_items
                 and entity_key in new_items

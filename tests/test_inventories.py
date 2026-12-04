@@ -151,6 +151,41 @@ def test_first_unversioned_limitations_are_a_tracking_baseline_not_additions():
     }
 
 
+def test_local_limitation_review_is_a_verification_change_not_an_upstream_edit(monkeypatch):
+    sid = "docs:model-jaggedness/jev-1.13"
+    text = limitations()
+    unreviewed = model_limitations({sid: text}, evidence(sid, text), None)
+    item = unreviewed["items"][0]
+    assert item["summary_kind"] == "unknown"
+    # Approving the exact observed section changes only the local interpretation.
+    monkeypatch.setitem(
+        inventories._COMPLETE_LIMITATION_HASHES, "counting", item["complete_section_sha256"]
+    )
+    reviewed = model_limitations({sid: text}, evidence(sid, text), unreviewed)
+    assert reviewed["items"][0]["summary_kind"] == "repository-interpretation"
+    [event] = semantic_events(
+        {"model-limitations": unreviewed}, {"model-limitations": reviewed}, "today"
+    )
+    assert (event["change"], event["entity"]) == ("verification_changed", "jev-1.13:counting")
+    assert "unknown → repository-interpretation" in event["summary"]
+    assert "not an upstream limitation change" in event["summary"]
+    [withdrawn] = semantic_events(
+        {"model-limitations": reviewed}, {"model-limitations": unreviewed}, "later"
+    )
+    assert withdrawn["change"] == "verification_changed" and withdrawn["id"] != event["id"]
+
+    # An upstream edit stays an ordinary modification, even if a review lands with it.
+    edited = limitations(mitigation="Parse and count in code.")
+    changed = model_limitations({sid: edited}, evidence(sid, edited), reviewed)
+    [upstream] = semantic_events(
+        {"model-limitations": reviewed}, {"model-limitations": changed}, "later"
+    )
+    assert upstream["change"] == "modified"
+    removed = model_limitations({}, {}, reviewed)
+    [absent] = semantic_events({"model-limitations": reviewed}, {"model-limitations": removed}, "x")
+    assert absent["change"] == "modified"  # Status changed: the section disappeared.
+
+
 @pytest.fixture
 def legacy_limitations():
     # Frozen historical schema with synthetic prose; never the mutable generated tree.
