@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-04",
+  "events": [
+    {
+      "after_sha256": "d803dd381bba86299ece40fae5b2ac33ddb49e63c3718a3ae3e8d0624cf937f4",
+      "before_sha256": null,
+      "category": "cookbook",
+      "change": "added",
+      "entity": "cookbooks/pydantic_ai_banking_assistant",
+      "id": "0ddbdb9abdbeb5ae4df2776b",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+          "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant.md"
+        }
+      ],
+      "summary": "Route banking requests with Jev in a Pydantic AI agent. When Jev's probability for its pick is low, the app asks the customer and offers the routes Jev rated likeliest."
+    },
+    {
+      "after_sha256": "05c6ba638f5e8c24741e28edd678d3c735ee58b0d2c16f2854f58f376ae92cf0",
+      "before_sha256": "a89e759ef662f3ae2978e18a7ba5a82bbb722fb431989daae43768a34762e227",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:integrations",
+      "id": "1e592c110f5e85815467b526",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": "446b0bd67f6b730d80ac55c0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "05c6ba638f5e8c24741e28edd678d3c735ee58b0d2c16f2854f58f376ae92cf0",
+          "source_id": "docs:integrations",
+          "url": "https://docs.typesafe.ai/integrations"
+        }
+      ],
+      "summary": "Documentation page docs:integrations modified in successful discovery."
+    },
+    {
+      "after_sha256": "955bbf0475920ad671afd890d686778213f4b16021fd381ccc1e0fc10b27266c",
+      "before_sha256": "3f06975fb90fa00eb8208991a141ad356619c40cfd047fa505df928e485dc4b0",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/langchain_safety_gate",
+      "id": "2ad5a14311c01bcfa4cf6f74",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": "6da29b268c4779f82d7da709",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "955bbf0475920ad671afd890d686778213f4b16021fd381ccc1e0fc10b27266c",
+          "source_id": "docs:cookbooks/langchain_safety_gate",
+          "url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/langchain_safety_gate modified in successful discovery."
+    },
+    {
+      "after_sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+      "before_sha256": null,
+      "category": "documentation",
+      "change": "added",
+      "entity": "docs:cookbooks/pydantic_ai_quickstart",
+      "id": "4210782113b11b2bf037417d",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+          "source_id": "docs:cookbooks/pydantic_ai_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_quickstart added in successful discovery."
+    },
+    {
+      "after_sha256": "a79ea8c7bbf1576fe2ba3880acea7cf8cf73d9590bcb42e0b6479d94dc059c09",
+      "before_sha256": null,
+      "category": "cookbook",
+      "change": "added",
+      "entity": "cookbooks/pydantic_ai_quickstart",
+      "id": "46e41b88571ee9693b7b2e77",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+          "source_id": "docs:cookbooks/pydantic_ai_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart.md"
+        }
+      ],
+      "summary": "Build a Pydantic AI agent that uses Jev as its model. Jev answers each field of the agent's output as a question, with a probability you can act on in code."
+    },
+    {
+      "after_sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+      "before_sha256": null,
+      "category": "documentation",
+      "change": "added",
+      "entity": "docs:cookbooks/pydantic_ai_banking_assistant",
+      "id": "6e2e04befdb796ce97ec739d",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+          "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_banking_assistant added in successful discovery."
+    },
+    {
+      "after_sha256": "2128a48b2899a89756d1d8b8f8af656c0890a0ad165761886dc59ab8db553f17",
+      "before_sha256": "c2ca45cf3688b3c3b6c92c0bd8b66780c549aa8675e68acce912b2168f342c45",
+      "category": "cookbook",
+      "change": "modified",
+      "entity": "cookbooks/langchain_quickstart",
+      "id": "cb84cba06a4dd285206f8faa",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": "c55e3a1c06a9e7b007732fc2",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "4cdbe88591f88b72fbc0ff024f2091608fa51411d17fd44c007ff98db81eed94",
+          "source_id": "docs:cookbooks/langchain_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart.md"
+        }
+      ],
+      "summary": "Ask Jev what to do with a tool call that a LangChain agent proposes: run it, have a person review it, or refuse it. Then act on Jev's confidence in code."
+    },
+    {
+      "after_sha256": "4cdbe88591f88b72fbc0ff024f2091608fa51411d17fd44c007ff98db81eed94",
+      "before_sha256": "801c7d6076448376a53dceec422ca01c74a9c028756685aadaec736c7c08145a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/langchain_quickstart",
+      "id": "f0c7543a75011352a8d6999d",
+      "observed_at": "2026-12-04T00:58:03.828119Z",
+      "previous_event_id": "fc66e75d2328750267933897",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "4cdbe88591f88b72fbc0ff024f2091608fa51411d17fd44c007ff98db81eed94",
+          "source_id": "docs:cookbooks/langchain_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/langchain_quickstart modified in successful discovery."
+    }
+  ],
+  "schema_version": 1
+}

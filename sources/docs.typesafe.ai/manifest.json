@@ -406,34 +406,34 @@
       "upstream_last_modified": "2026-11-30T18:47:19.108Z"
     },
     {
-      "bytes": 18481,
+      "bytes": 18517,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart",
-      "description": "Ask Jev a question from LangChain with TypeSafeClassifier, read the answer's probabilities and confidence, and act on it in code.",
+      "description": "Ask Jev what to do with a tool call that a LangChain agent proposes: run it, have a person review it, or refuse it. Then act on Jev's confidence in code.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart.md",
-      "observed_at": "2026-12-02T10:55:37.397366Z",
-      "sha256": "801c7d6076448376a53dceec422ca01c74a9c028756685aadaec736c7c08145a",
+      "observed_at": "2026-12-04T00:58:03.829528Z",
+      "sha256": "4cdbe88591f88b72fbc0ff024f2091608fa51411d17fd44c007ff98db81eed94",
       "source_id": "docs:cookbooks/langchain_quickstart",
       "source_tag": null,
       "source_type": "documentation",
       "title": "LangChain quickstart",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-11-30T18:47:19.108Z"
+      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
     },
     {
-      "bytes": 56472,
+      "bytes": 56598,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate",
       "description": "Before a LangChain agent for customer support runs a tool, it asks Jev whether to run it, get a person's approval first, or refuse. We grade this gate on 24 labeled tool calls.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate.md",
-      "observed_at": "2026-11-26T21:34:21.959712Z",
-      "sha256": "3f06975fb90fa00eb8208991a141ad356619c40cfd047fa505df928e485dc4b0",
+      "observed_at": "2026-12-04T00:58:03.829615Z",
+      "sha256": "955bbf0475920ad671afd890d686778213f4b16021fd381ccc1e0fc10b27266c",
       "source_id": "docs:cookbooks/langchain_safety_gate",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Tool-call safety gate",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-11-26T19:08:27.213Z"
+      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
     },
     {
       "bytes": 27408,
@@ -494,6 +494,36 @@
       "title": "Pre-parsed value extraction",
       "upstream_commit": null,
       "upstream_last_modified": "2026-11-30T18:47:19.108Z"
+    },
+    {
+      "bytes": 53079,
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant",
+      "description": "Route banking requests with Jev in a Pydantic AI agent. When Jev's probability for its pick is low, the app asks the customer and offers the routes Jev rated likeliest.",
+      "discovered_via": "docs:llms.txt",
+      "fetch_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant.md",
+      "observed_at": "2026-12-04T00:58:03.829869Z",
+      "sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+      "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
+      "source_tag": null,
+      "source_type": "documentation",
+      "title": "Banking assistant",
+      "upstream_commit": null,
+      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
+    },
+    {
+      "bytes": 16310,
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart",
+      "description": "Build a Pydantic AI agent that uses Jev as its model. Jev answers each field of the agent's output as a question, with a probability you can act on in code.",
+      "discovered_via": "docs:llms.txt",
+      "fetch_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart.md",
+      "observed_at": "2026-12-04T00:58:03.829896Z",
+      "sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+      "source_id": "docs:cookbooks/pydantic_ai_quickstart",
+      "source_tag": null,
+      "source_type": "documentation",
+      "title": "Pydantic AI quickstart",
+      "upstream_commit": null,
+      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
     },
     {
       "bytes": 27423,
@@ -676,19 +706,19 @@
       "upstream_last_modified": "2026-11-04T22:03:51.904Z"
     },
     {
-      "bytes": 1062,
+      "bytes": 1829,
       "canonical_url": "https://docs.typesafe.ai/integrations",
       "description": "Use Jev from the agent frameworks you already build with.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/integrations.md",
-      "observed_at": "2026-11-25T08:37:20.413135Z",
-      "sha256": "a89e759ef662f3ae2978e18a7ba5a82bbb722fb431989daae43768a34762e227",
+      "observed_at": "2026-12-04T00:58:03.830399Z",
+      "sha256": "05c6ba638f5e8c24741e28edd678d3c735ee58b0d2c16f2854f58f376ae92cf0",
       "source_id": "docs:integrations",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Integrations",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-11-25T01:59:44.802Z"
+      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
     },
     {
       "bytes": 5101,
@@ -766,13 +796,13 @@
       "upstream_last_modified": "2026-10-27T20:53:09.643Z"
     },
     {
-      "bytes": 22496,
+      "bytes": 23028,
       "canonical_url": "https://docs.typesafe.ai/llms.txt",
       "description": "Canonical documentation discovery",
       "discovered_via": null,
       "fetch_url": "https://docs.typesafe.ai/llms.txt",
-      "observed_at": "2026-11-25T08:37:20.413320Z",
-      "sha256": "eec0841a2dbb165838c4ca3c4f4dc1182d9ce3ae88c8c30a9d145e28c8969e9c",
+      "observed_at": "2026-12-04T00:58:03.830541Z",
+      "sha256": "7a52f9aaa6b1ec50b25daae948fe24c2f4ff53d9927ffeca3e3a2f79cb7cb727",
       "source_id": "docs:llms.txt",
       "source_tag": null,
       "source_type": "documentation-discovery",
