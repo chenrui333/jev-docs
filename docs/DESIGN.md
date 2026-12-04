@@ -423,6 +423,9 @@ Concurrent evidence or status changes remain modifications, explicitly noting bo
 observed change and local quotation-policy migration. Later section-hash or
 status changes remain modifications; identical subsequent observations emit
 no event.
+A later change that touches only the repository interpretation of a
+section whose hashes and status are unchanged (a review approved or withdrawn
+in this repository) is `verification_changed`, not a limitation `modified` event.
 
 Practice and primitive items come from fixed rule tables in this repository.
 When a rule is added or removed, the item's event uses `baseline` or `untracked`
