@@ -1026,6 +1026,23 @@ def validate_github_metadata(value: Any, response: Response) -> None:
         raise schema_error(response, "GitHub", "default_branch as a nonempty string")
 
 
+def require_repository_identity(value: Any, response: Response, repo: str) -> None:
+    """A repository response must describe the repository that was requested.
+
+    An empty or foreign object would otherwise be recorded as that repository's
+    metadata, with `main` assumed as its default branch.
+    """
+    if (
+        not isinstance(value, dict)
+        or not isinstance(value.get("full_name"), str)
+        or value["full_name"].lower() != repo.lower()
+        or not nonempty_string(value.get("default_branch"))
+    ):
+        raise schema_error(
+            response, "GitHub", "full_name matching the requested repository and default_branch"
+        )
+
+
 def github_next_page(response: Response, initial_url: str, repository_id: Any = None) -> str | None:
     """Follow only this repository's same-surface page, by name or by observed ID."""
     links = next((v for k, v in response.headers.items() if k.lower() == "link"), "")
@@ -1491,6 +1508,7 @@ def sdk_snapshot(
 ) -> dict[str, Any]:
     metadata_path = f"/repos/{repo}"
     repo_meta, repo_response = github_json(client, metadata_path)
+    require_repository_identity(repo_meta, repo_response, repo)
     artifacts[f"github:{repo}:repository"] = Artifact(
         f"github:{repo}:repository",
         "github-api",
@@ -1513,7 +1531,7 @@ def sdk_snapshot(
         f"{GITHUB_API}{releases_path}",
         evidence_bytes(stable_release_evidence(releases)),
     )
-    branch = repo_meta.get("default_branch", "main")
+    branch = repo_meta["default_branch"]
     head_path = f"/repos/{repo}/commits/{branch}"
     head, head_response = github_json(client, head_path)
     artifacts[f"github:{repo}:head"] = Artifact(
@@ -1678,6 +1696,8 @@ def evaluation_tool_snapshot(client, artifacts, previous):
     ):
         repository_id = metadata["repository"].get("id") if metadata else None
         value, response = github_json(client, f"/repos/{repo}{suffix}", repository_id)
+        if surface == "repository":
+            require_repository_identity(value, response, repo)
         metadata[surface] = value
         sid = f"github:{repo}:{surface}"
         artifacts[sid] = Artifact(

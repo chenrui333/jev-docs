@@ -184,3 +184,39 @@ def test_command_line_passes_the_explicit_pinned_override(monkeypatch):
     assert sync.main(["sync", "--accept-pinned-change", "skill:typesafe-ai"]) == 0
     assert seen["accept_pinned_changes"] == ["skill:typesafe-ai"]
     assert sync.main(["sync"]) == 0 and seen["accept_pinned_changes"] == []
+
+
+@pytest.mark.parametrize(
+    "body",
+    [
+        {},
+        {"default_branch": "main"},
+        {"full_name": "typesafe-ai/another-project", "default_branch": "main"},
+        {"full_name": "typesafe-ai/typesafe-sdk-python"},
+        {"full_name": "typesafe-ai/typesafe-sdk-python", "default_branch": ""},
+    ],
+    ids=["empty", "anonymous", "foreign", "no-default-branch", "blank-default-branch"],
+)
+@pytest.mark.parametrize(
+    "repository", ["typesafe-ai/typesafe-sdk-python", "typesafe-ai/system-one-adapter-python"]
+)
+def test_repository_metadata_must_identify_the_requested_repository(tmp_path, repository, body):
+    synchronize(tmp_path, PublicSources(), strict=True)
+    before = snapshot(tmp_path)
+    if body.get("full_name") == "typesafe-ai/typesafe-sdk-python" and "adapter" in repository:
+        body = {**body, "full_name": repository}
+    upstream = substituted(
+        lambda url: url == f"https://api.github.com/repos/{repository}", json.dumps(body).encode()
+    )
+    # Previously recorded as this repository's metadata, with `main` assumed.
+    with pytest.raises(RuntimeError, match="metadata schema invalid"):
+        synchronize(tmp_path, upstream, strict=True)
+    assert snapshot(tmp_path) == before
+
+
+def test_repository_identity_comparison_ignores_case_only(tmp_path):
+    upstream = substituted(
+        lambda url: url == "https://api.github.com/repos/typesafe-ai/typesafe-sdk-js",
+        json.dumps({"full_name": "TypeSafe-AI/typesafe-sdk-js", "default_branch": "main"}).encode(),
+    )
+    synchronize(tmp_path, upstream, strict=True)
