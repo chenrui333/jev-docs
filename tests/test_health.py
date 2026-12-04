@@ -41,6 +41,12 @@ STATE = {
             practice("passages", "unknown", {"docs:c": "unverified_passages"}),
             practice("withdrawn", "unknown", {"docs:gone": "unavailable"}, historical=True),
             practice("rejected", "unknown", {"docs:a": "rejected"}),
+            practice(
+                "contradicted",
+                "unknown",
+                {"docs:a": "rejected", "docs:b": "non_conflicting"},
+                historical=True,
+            ),
         ]
     },
     "model-limitations": {
@@ -97,6 +103,8 @@ def test_every_derived_claim_is_classified_by_its_evidence_not_its_label():
         # Earlier support with nothing current to review is stale, not pending.
         ("practices", "withdrawn"): "stale",
         ("practices", "rejected"): "unsupported",
+        # Earlier support does not soften a reviewed contradiction into staleness.
+        ("practices", "contradicted"): "unsupported",
         ("model-limitations", "m:a"): "verified",
         ("model-limitations", "m:b"): "unknown",
         ("model-limitations", "m:c"): "stale",
@@ -119,7 +127,7 @@ def test_every_derived_claim_is_classified_by_its_evidence_not_its_label():
         "verified": 1,
         "unknown": 2,
         "stale": 1,
-        "unsupported": 1,
+        "unsupported": 2,
     }
     assert knowledge_claims({}) == [] and knowledge_claims({"practices": None, "api": []}) == []
 
@@ -172,7 +180,7 @@ def test_report_dates_gaps_from_history_and_marks_only_regressions_sustained():
     assert report["review_required"]["docs:a"] == ["practices/changed"]
     assert "docs:removed" not in report["review_required"]
     rendered = render_health(report)
-    assert "| practices | 1 | 2 | 1 | 1 |" in rendered
+    assert "| practices | 1 | 2 | 1 | 2 |" in rendered
     assert "model-limitations/m:c: stale since 2026-11-03 (28 days)" in rendered
     assert "Verification lost" not in rendered
 
