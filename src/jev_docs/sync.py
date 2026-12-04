@@ -3302,10 +3302,17 @@ def _validate_tree(
             ):
                 raise RuntimeError("capability lacks immutable release provenance")
     limitations = read_json(root / "state/model-limitations.json")
-    if limitations is not None and (
-        root / "MODEL_LIMITATIONS.md"
-    ).read_text() != render_limitations(limitations):
-        raise RuntimeError("model limitations rendering disagrees with state")
+    if limitations is not None:
+        rendered = (root / "MODEL_LIMITATIONS.md").read_text()
+        if rendered != render_limitations(limitations):
+            if rendered != render_limitations(limitations, recorded=True):
+                raise RuntimeError("model limitations rendering disagrees with state")
+            # A consistent tree written under earlier authored interpretations. Only
+            # trusted preflight accepts it; collection then regenerates the summaries.
+            if not allow_practice_review_migration:
+                raise RuntimeError(
+                    "limitation interpretations are outdated; run sync to regenerate them"
+                )
     event_paths: dict[str, Path] = {}
     report_paths: dict[str, Path] = {}
     for history in (history_root, root):

@@ -186,6 +186,43 @@ def test_local_limitation_review_is_a_verification_change_not_an_upstream_edit(m
     assert absent["change"] == "modified"  # Status changed: the section disappeared.
 
 
+def test_authored_interpretation_change_regenerates_instead_of_blocking_sync(tmp_path, monkeypatch):
+    from test_transactions import PublicSources
+
+    from jev_docs.sync import synchronize, validate_tree
+
+    upstream = PublicSources()
+    upstream.pages["model-jaggedness/jev-1.13"] = limitations()
+    synchronize(tmp_path, upstream, strict=True)
+    state_path = tmp_path / "state/model-limitations.json"
+    item = json.loads(state_path.read_text())["items"][0]
+    assert item["summary_kind"] == "unknown"
+    validate_tree(tmp_path, strict=True)
+
+    # A maintainer approves the exact observed section in the authored table.
+    monkeypatch.setitem(
+        inventories._COMPLETE_LIMITATION_HASHES, "counting", item["complete_section_sha256"]
+    )
+    # The committed tree is consistent but predates the table: say how to proceed.
+    with pytest.raises(RuntimeError, match="interpretations are outdated; run sync"):
+        validate_tree(tmp_path, strict=True)
+    # Supplied text that the recorded state does not explain is still rejected.
+    guide = tmp_path / "MODEL_LIMITATIONS.md"
+    original = guide.read_text()
+    guide.write_text(original.replace("Unknown: this section", "Injected: this section"))
+    with pytest.raises(RuntimeError, match="rendering disagrees with state"):
+        synchronize(tmp_path, upstream, strict=True)
+    guide.write_text(original)
+
+    result = synchronize(tmp_path, upstream, strict=True)
+    assert result["events"] == 1
+    regenerated = json.loads(state_path.read_text())["items"][0]
+    assert regenerated["summary_kind"] == "repository-interpretation"
+    assert regenerated["summary"] in guide.read_text()
+    validate_tree(tmp_path, strict=True)
+    assert synchronize(tmp_path, upstream, strict=True)["events"] == 0
+
+
 @pytest.fixture
 def legacy_limitations():
     # Frozen historical schema with synthetic prose; never the mutable generated tree.
