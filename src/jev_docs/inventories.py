@@ -261,7 +261,13 @@ def cookbooks(contents, artifacts, discovered, previous):
     }
 
 
-def render_limitations(state):
+def render_limitations(state, *, recorded=False):
+    """Render current authored interpretations, or those recorded with the state.
+
+    Recomputing from the authored tables keeps a generated summary from being
+    supplied by data. `recorded` reproduces a tree written under an earlier table,
+    so trusted preflight can recognize it before synchronization regenerates it.
+    """
     lines = [
         "# Model-specific Jev limitations",
         "",
@@ -271,15 +277,18 @@ def render_limitations(state):
         "",
     ]
     for item in state["items"]:
-        summary, summary_kind = _limitation_summary(
-            item["model"],
-            item["section"],
-            item.get("section_text_sha256"),
-            item.get("complete_section_sha256"),
-        )
         # Preserve the historical rendering format until synchronization upgrades
         # this item with the additive interpretation marker.
         legacy = "summary_kind" not in item
+        if recorded and not legacy:
+            summary, summary_kind = item["summary"], item["summary_kind"]
+        else:
+            summary, summary_kind = _limitation_summary(
+                item["model"],
+                item["section"],
+                item.get("section_text_sha256"),
+                item.get("complete_section_sha256"),
+            )
         lines += [
             f"## {item['model']} / {item['title']}",
             "",

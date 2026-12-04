@@ -423,6 +423,13 @@ Concurrent evidence or status changes remain modifications, explicitly noting bo
 observed change and local quotation-policy migration. Later section-hash or
 status changes remain modifications; identical subsequent observations emit
 no event.
+`MODEL_LIMITATIONS.md` is rendered from the authored interpretation tables, not
+from summaries supplied by generated data. When those tables change, the
+committed tree is consistent with its recorded summaries but outdated: standalone
+validation and publication fail with `limitation interpretations are outdated;
+run sync`, while trusted sync preflight accepts exactly that recorded rendering
+and collection regenerates state and guide before strict stage validation. A
+guide that matches neither rendering is rejected everywhere.
 A later change that touches only the repository interpretation of a
 section whose hashes and status are unchanged (a review approved or withdrawn
 in this repository) is `verification_changed`, not a limitation `modified` event.
