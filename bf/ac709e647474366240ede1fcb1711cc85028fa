@@ -1,0 +1,38 @@
+docs/DESIGN.md
+  h_9df9c32c3f321d 227-229
+events/2026-12-04.json
+  h_9df9c32c3f321d 11,30,49,68,87,110,149,168,199,238,277,296,315,334,353,392,411,442,461,484,523,570,589,628,647,666,685,731,750,773,796,835,854,893,912,958,981,1004,1023,1046,1065
+sources/docs.typesafe.ai/manifest.json
+  h_9df9c32c3f321d 414,429,504,519,714,804
+src/jev_docs/health.py
+  h_9df9c32c3f321d 67-71,76-79
+src/jev_docs/sync.py
+  h_9df9c32c3f321d 1177-1193,1659,1682,1847-1848
+state/cookbooks.json
+  h_9df9c32c3f321d 667
+state/freshness.json
+  h_9df9c32c3f321d 14-15
+state/model-limitations.json
+  h_9df9c32c3f321d 504
+state/practices.json
+  h_9df9c32c3f321d 1280
+state/sources.json
+  h_9df9c32c3f321d 414,429,504,519,714,804
+tests/test_health.py
+  h_9df9c32c3f321d 44-49,106-107,130,183
+tests/test_source_integrity.py
+  h_9df9c32c3f321d 187-222
+tests/test_transactions.py
+  h_9df9c32c3f321d 56-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "bfac709e647474366240ede1fcb1711cc85028fa",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
