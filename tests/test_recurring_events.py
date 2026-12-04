@@ -16,6 +16,10 @@ from test_transactions import PublicSources, snapshot
 import jev_docs.sync as sync_module
 from jev_docs.sync import event_id, sha256_bytes, synchronize
 
+# Restarted synchronizations run in fresh interpreters with the authored rule table,
+# so in-process steps on the same tree must use it too. Nothing here names a rule.
+pytestmark = pytest.mark.production_rules
+
 
 def pages(value: str) -> dict[str, str]:
     return {

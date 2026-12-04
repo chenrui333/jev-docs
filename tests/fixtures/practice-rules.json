@@ -1,0 +1,287 @@
+[
+  {
+    "id": "jev-complements-generative-agents",
+    "category": "agent-integration",
+    "summary": "Use coding agents to write software that calls Jev for bounded structured decisions such as routing, classification, scoring and guardrails. Jev does not replace their generative base model or write code or converse.",
+    "claims": [
+      [
+        "685ee84913021250f4ca81c1f16e0cb87557aec1687a49e33181136a04c24613",
+        "Instead, you can use your coding agent as usual to write code that uses Jev to make decisions."
+      ],
+      [
+        "685ee84913021250f4ca81c1f16e0cb87557aec1687a49e33181136a04c24613",
+        "Jev is not a drop-in replacement for the LLM behind Claude Code, Cursor, opencode, Copilot, Muse Spark, Grok Bot, or similar tools."
+      ],
+      [
+        "72551aa8c71e1084cf95db4849b3f07f697494c8233f32cc6550521b2c3386e0",
+        "It does not generate text, write code, or hold a conversation."
+      ],
+      [
+        "72551aa8c71e1084cf95db4849b3f07f697494c8233f32cc6550521b2c3386e0",
+        "It takes a state and a set of typed questions and returns structured answers your code can use directly:"
+      ],
+      [
+        "dc2d14f3619aba5159cbaae9394212408d812aa05c328ddcb5da90b2b52d2067",
+        "Use Jev inside an app or agent you're building — for routing, classification, scoring, guardrails, or any structured decision"
+      ]
+    ],
+    "sources": [
+      "docs:introduction/coding-agents"
+    ]
+  },
+  {
+    "id": "prefer-typed-decisions-over-prompt-parsing",
+    "category": "agent-integration",
+    "summary": "For decisions expressible as TypeSafe's typed questions, consider replacing fragile generative return-JSON prompts with typed decision calls. This guidance does not cover arbitrary text generation or every JSON task.",
+    "claims": [
+      [
+        "c1505a798fa78f4503344c7dfd2d68e6c8d800599ebdfd7e3103d82dcf1654f9",
+        "Replace a fragile prompt that asks an LLM to \"return JSON\" with a call that returns typed values by construction."
+      ],
+      [
+        "e5e4c9b75f7cba22097e1b679ab1bdf7bd88c1bc25a37418261214d3460506ae",
+        "If any of that matches what you're building, the fastest path in is the Quick start, then the primitives reference for the question types."
+      ]
+    ],
+    "sources": [
+      "docs:introduction/coding-agents"
+    ]
+  },
+  {
+    "id": "deterministic-before-jev",
+    "category": "decision-boundary",
+    "summary": "Keep deterministic rules, calculations, exact lookups, control flow, and side effects in code; use Jev where semantic judgment is needed.",
+    "claims": [
+      [
+        "740b9bc462a4ad655387589dc0d09fd5754ebc0b545c36dfc62d42597941b4c8",
+        "Keep known rules, calculations, exact lookups, and execution in code."
+      ],
+      [
+        "740b9bc462a4ad655387589dc0d09fd5754ebc0b545c36dfc62d42597941b4c8",
+        "Preserve the user's chosen stack and scope; add TypeSafe where semantic understanding helps."
+      ],
+      [
+        "9bdf98323be29d02cffdc2272ea699f79101c692e30a72fe2bf7aec21d6e8cf5",
+        "Code owns the workflow; the model supplies programmable common sense where ordinary code needs semantic understanding."
+      ]
+    ],
+    "sources": [
+      "docs:concepts/how-to-build-with-system-one",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "narrow-coherent-questions",
+    "category": "question-design",
+    "summary": "Ask narrow, coherent, typed questions with explicit instructions and criteria rather than hiding several judgments in one broad question.",
+    "claims": [
+      [
+        "efe294ba28f0b1f156db8f4001169d0c59f6424881c182aa8ab38197e9915a50",
+        "Break broad judgments into narrow, typed questions with explicit instructions and criteria."
+      ]
+    ],
+    "sources": [
+      "docs:concepts/how-to-build-with-system-one",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "batch-independent-questions",
+    "category": "batching",
+    "summary": "Ask independent questions over the same state together so the model can evaluate them in parallel and code can compose the answers.",
+    "claims": [
+      [
+        "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
+        "Ask independent questions over the same state together, including useful speculative questions."
+      ],
+      [
+        "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
+        "They run in parallel and cannot see one another's answers."
+      ],
+      [
+        "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
+        "State each speculative premise explicitly; code consumes the applicable answers."
+      ]
+    ],
+    "sources": [
+      "docs:concepts/state",
+      "docs:patterns/fan-out",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "explicit-speculative-premises",
+    "category": "batching",
+    "summary": "Speculative questions are acceptable in a batch, but their premises must be stated explicitly and code must decide which answers are relevant.",
+    "claims": [
+      [
+        "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
+        "Ask independent questions over the same state together, including useful speculative questions."
+      ],
+      [
+        "a70670a056de5ce7c8787edf3e0fd4fd64aa450ab17ff3abacb9df1223471195",
+        "State each speculative premise explicitly; code consumes the applicable answers."
+      ]
+    ],
+    "sources": [
+      "docs:patterns/fan-out",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "choice-confidence-concentration",
+    "category": "confidence",
+    "summary": "Choice confidence summarizes concentration of the competing option probabilities; it is not a guarantee that the selected answer is correct.",
+    "claims": [
+      [
+        "929b3bc1c6930cc43bfee8d1eef11a63520068cc5c5c987b8a07ecea0f212a0e",
+        "Choice/Score confidence summarizes distribution concentration, not overall workflow correctness or permission to act."
+      ]
+    ],
+    "sources": [
+      "docs:confidence",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "confidence-is-not-permission",
+    "category": "confidence",
+    "summary": "Confidence is an uncertainty signal. Keep the permission to act, review, or escalate explicit in application code.",
+    "claims": [
+      [
+        "a0d4f9a3c2b7e7b3276c1dd2e561f136a3d648abe84fbaec00aed05f32189bf6",
+        "The 0.5 confidence floor catches anything the model reports as genuinely uncertain."
+      ],
+      [
+        "a0d4f9a3c2b7e7b3276c1dd2e561f136a3d648abe84fbaec00aed05f32189bf6",
+        "Your code encodes the risk tolerance."
+      ],
+      [
+        "6d65a27cca23d321bc57ce72cb3ccf753349d15c8a95acdba6abcd483e7e31a7",
+        "Depending on context, you might ask the user to confirm, flag for review, or gather more information before acting."
+      ],
+      [
+        "0b7b3adcb105f380094b642b38ba9fab4cf2479d85d113103683b713169de6fa",
+        "Route to a human, request clarification, or fall back to a different system."
+      ]
+    ],
+    "sources": [
+      "docs:confidence",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "noul-is-yes-probability",
+    "category": "primitives",
+    "summary": "A Noul value is the probability that a yes/no proposition is true; a value near 0.5 means uncertainty between yes and no, not medium intensity.",
+    "claims": [
+      [
+        "fa3fcf6dca7b43340375a0b3f1186c99eaa5940e3e22049318859a816a91ebb3",
+        "It is the probability that the answer is yes."
+      ],
+      [
+        "fa3fcf6dca7b43340375a0b3f1186c99eaa5940e3e22049318859a816a91ebb3",
+        "If the question is really about degree, the value does not measure the degree."
+      ],
+      [
+        "bfcc615d1a13a12730b1748fc887372e2c24672cabc35ec52c22d7861a4af652",
+        "A value near 0.5 means the model gives yes and no similar probability."
+      ]
+    ],
+    "sources": [
+      "docs:primitives/noul",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "candidate-must-be-present",
+    "category": "question-design",
+    "summary": "Candidate selection questions can only select a value that is actually present in the candidate state or criteria.",
+    "claims": [
+      [
+        "1c0e6728e3de699b8c8d93e94c62e527bc9c13ed97a60e3a4c94889f4c5eccea",
+        "For source-value selection, check candidate coverage: the model cannot choose an omitted value."
+      ]
+    ],
+    "sources": [
+      "skill:typesafe-ai",
+      "docs:primitives/choice"
+    ]
+  },
+  {
+    "id": "domain-calibrated-thresholds",
+    "category": "thresholds",
+    "summary": "Choose thresholds from the application's data, model performance, and consequences; do not treat cookbook thresholds as universal defaults.",
+    "claims": [
+      [
+        "929b3bc1c6930cc43bfee8d1eef11a63520068cc5c5c987b8a07ecea0f212a0e",
+        "Use probabilities and confidence to guide behavior, with thresholds evaluated on the user's data and consequences."
+      ],
+      [
+        "74b58751ea78857d31d8762c2ced8771ee37e8db261f839ee9db714063fdbe09",
+        "System One models are trained for calibrated decisions; validate their performance in the target domain."
+      ],
+      [
+        "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
+        "Treat cookbook thresholds and demo results as examples to evaluate, not universal rules or permanent model limitations."
+      ]
+    ],
+    "sources": [
+      "docs:confidence",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "typed-output-is-not-truth",
+    "category": "verification",
+    "summary": "Typed output guarantees interface shape, not truth; test representative cases and resulting application behavior.",
+    "claims": [
+      [
+        "74b58751ea78857d31d8762c2ced8771ee37e8db261f839ee9db714063fdbe09",
+        "Typed output guarantees the interface, not truth."
+      ],
+      [
+        "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
+        "Test representative cases and the resulting application behavior."
+      ]
+    ],
+    "sources": [
+      "docs:concepts/system-one",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "observed-state-distinct-from-inference",
+    "category": "state",
+    "summary": "Keep observed application state and inferred model judgments conceptually distinct, and check freshness before applying a result to changed state.",
+    "claims": [
+      [
+        "6d1f782682e7f849ea99ec4df1f84a91e6161dfc958e68e4d2c3bf7b98fe3f99",
+        "Keep inferred state distinct from observed facts, and check freshness before applying a result to a changed situation."
+      ]
+    ],
+    "sources": [
+      "docs:concepts/state",
+      "skill:typesafe-ai"
+    ]
+  },
+  {
+    "id": "diagnose-failure-layers",
+    "category": "verification",
+    "summary": "For failures, inspect the exact state, questions, candidates, answers, composition, and observed outcome; separate evidence, model, code, and service failures.",
+    "claims": [
+      [
+        "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
+        "For failures, inspect the exact state, questions, candidates, answers, composition, and observed outcome."
+      ],
+      [
+        "4aabfceeaa73a471af8b53b87d88ba5c9e34f24487fc6ab8c2154fe290d36475",
+        "Separate missing evidence, model errors, code errors, and service failures."
+      ]
+    ],
+    "sources": [
+      "skill:typesafe-ai",
+      "docs:concepts/how-to-build-with-system-one"
+    ]
+  }
+]

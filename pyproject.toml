@@ -30,6 +30,7 @@ ignore = ["E501"]
 testpaths = ["tests"]
 addopts = "-ra"
 pythonpath = ["src"]
+markers = ["production_rules: read the authored practice rule table, not the frozen fixture"]
 
 [tool.uv]
 required-version = "==0.9.22"
