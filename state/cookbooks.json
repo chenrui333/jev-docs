@@ -1,5 +1,5 @@
 {
-  "fingerprint": "7e11a5318cdbf6e3a9f2f7193a6a8ee26d447761cd79b52c92d2704a99d47c41",
+  "fingerprint": "68752dac04992912ac217d76f8f410e99814e33c80a2cd48f93b8244619e5da8",
   "items": [
     {
       "category": "extraction",
@@ -361,12 +361,12 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "801c7d6076448376a53dceec422ca01c74a9c028756685aadaec736c7c08145a",
+          "sha256": "4cdbe88591f88b72fbc0ff024f2091608fa51411d17fd44c007ff98db81eed94",
           "source_id": "docs:cookbooks/langchain_quickstart",
           "url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart.md"
         }
       ],
-      "summary": "Ask Jev a question from LangChain with TypeSafeClassifier, read the answer's probabilities and confidence, and act on it in code.",
+      "summary": "Ask Jev what to do with a tool call that a LangChain agent proposes: run it, have a person review it, or refuse it. Then act on Jev's confidence in code.",
       "title": "LangChain quickstart",
       "url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart"
     },
@@ -378,7 +378,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "3f06975fb90fa00eb8208991a141ad356619c40cfd047fa505df928e485dc4b0",
+          "sha256": "955bbf0475920ad671afd890d686778213f4b16021fd381ccc1e0fc10b27266c",
           "source_id": "docs:cookbooks/langchain_safety_gate",
           "url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate.md"
         }
@@ -474,6 +474,40 @@
       "summary": "Finds candidate emails, phone numbers, and amounts with a regex, has Jev pick the one you ask for, and normalizes that exact span in code.",
       "title": "Pre-parsed value extraction",
       "url": "https://docs.typesafe.ai/cookbooks/pre_parsed_value_extraction_cookbook"
+    },
+    {
+      "category": null,
+      "discovered": true,
+      "id": "cookbooks/pydantic_ai_banking_assistant",
+      "indexed": false,
+      "level": null,
+      "provenance": [
+        {
+          "sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+          "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant.md"
+        }
+      ],
+      "summary": "Route banking requests with Jev in a Pydantic AI agent. When Jev's probability for its pick is low, the app asks the customer and offers the routes Jev rated likeliest.",
+      "title": "Banking assistant",
+      "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant"
+    },
+    {
+      "category": null,
+      "discovered": true,
+      "id": "cookbooks/pydantic_ai_quickstart",
+      "indexed": false,
+      "level": null,
+      "provenance": [
+        {
+          "sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+          "source_id": "docs:cookbooks/pydantic_ai_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart.md"
+        }
+      ],
+      "summary": "Build a Pydantic AI agent that uses Jev as its model. Jev answers each field of the agent's output as a question, with a probability you can act on in code.",
+      "title": "Pydantic AI quickstart",
+      "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart"
     },
     {
       "category": "image-processing",
@@ -630,7 +664,7 @@
       "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs"
     }
   ],
-  "observed_at": "2026-12-02T10:55:35.970631Z",
+  "observed_at": "2026-12-04T00:33:44.177373Z",
   "schema_version": 1,
   "scope": "Official cookbook navigation; index membership and canonical discovery are independent. Descriptions are upstream claims, not independently verified benchmarks."
 }
