@@ -879,6 +879,53 @@ def require_content(response: Response) -> Response:
     return response
 
 
+_HTML_DOCUMENT = re.compile(rb"\s*(?:<!doctype\s+html|<html[\s>])", re.I)
+
+
+def require_text_source(response: Response) -> Response:
+    """Reject a successful response that cannot be the requested text representation.
+
+    Error pages and catch-all routes answer 200 with an HTML document. Only what no
+    Markdown or plain-text source can be is rejected: a declared HTML media type, a
+    body opening as an HTML document, or binary content. Upstream formatting inside
+    a text body is evidence and is never judged here.
+    """
+    require_content(response)
+    declared = response.headers.get("content-type", "").split(";")[0].strip().lower()
+    body = response.body.removeprefix(b"\xef\xbb\xbf")
+    if (
+        declared in {"text/html", "application/xhtml+xml"}
+        or _HTML_DOCUMENT.match(body)
+        or b"\x00" in body
+    ):
+        raise FetchError(
+            f"unexpected document from {source_label(response.url)}; expected text source",
+            code="unexpected_document",
+        )
+    return response
+
+
+def pinned_source_conflicts(
+    artifacts: dict[str, Artifact], previous_records: Iterable[dict[str, Any]]
+) -> list[str]:
+    """Source IDs whose bytes differ from an earlier observation of the same pinned URL.
+
+    A URL naming a commit is content-addressed: different bytes mean one of the two
+    observations is corrupt, never an upstream edit.
+    """
+    observed: dict[str, set[str]] = {}
+    for record in previous_records:
+        if record.get("upstream_commit") and isinstance(record.get("fetch_url"), str):
+            observed.setdefault(record["fetch_url"], set()).add(record.get("sha256"))
+    return sorted(
+        sid
+        for sid, artifact in artifacts.items()
+        if artifact.upstream_commit
+        and artifact.url in observed
+        and artifact.sha256 not in observed[artifact.url]
+    )
+
+
 def schema_error(response: Response, service: str, expected: str) -> FetchError:
     return FetchError(
         f"{service} metadata schema invalid at {source_label(response.url)}; "
@@ -1653,7 +1700,12 @@ def evaluation_tool_snapshot(client, artifacts, previous):
     sources = []
     for path in ("README.md", "pyproject.toml"):
         url = f"https://raw.githubusercontent.com/{repo}/{info['source_commit']}/{path}"
-        response = client.get(url)
+        try:
+            response = require_text_source(client.get(url))
+        except FetchError as exc:
+            if exc.code not in {"empty_body", "unexpected_document"}:
+                raise
+            raise RuntimeError(f"evaluation tool source rejected: {exc}") from None
         sid = f"github:{repo}:{path}"
         artifact = Artifact(
             sid,
@@ -3344,6 +3396,7 @@ def synchronize(
     client: HTTPClient | None = None,
     strict: bool = False,
     attempt: dict[str, Any] | None = None,
+    accept_pinned_changes: Iterable[str] = (),
 ) -> dict[str, Any]:
     attempt = attempt if attempt is not None else {}
     attempt.update(phase="recovery", publication_eligible=False)
@@ -3353,7 +3406,7 @@ def synchronize(
         recover_pending(root)
         if (root / "events/baseline.json").exists():
             validate_tree(root, strict=True, allow_practice_review_migration=True)
-        return _synchronize(root, client, strict, attempt)
+        return _synchronize(root, client, strict, attempt, frozenset(accept_pinned_changes))
 
 
 def _synchronize(
@@ -3361,6 +3414,7 @@ def _synchronize(
     client: HTTPClient | None,
     strict: bool,
     attempt: dict[str, Any],
+    accept_pinned_changes: frozenset[str] = frozenset(),
 ) -> dict[str, Any]:
     client = _ObservedClient(client or HTTPClient(), attempt)
     attempt["phase"] = "discovery"
@@ -3389,7 +3443,7 @@ def _synchronize(
     try:
         sitemap_warning = None
         sitemap_lastmod: dict[str, str] = {}
-        index_response = client.get(DOCS_INDEX)
+        index_response = require_text_source(client.get(DOCS_INDEX))
         index = Artifact(
             "docs:llms.txt", "documentation-discovery", DOCS_INDEX, index_response.body
         )
@@ -3427,15 +3481,18 @@ def _synchronize(
         for url, title, description in discovered:
             sid = docs_source_id(url)
             try:
-                response = client.get(url if url.endswith(".md") else f"{url}.md")
+                # An HTML document answering the Markdown URL is an error page or a
+                # catch-all route, not a modified page.
+                response = require_text_source(
+                    client.get(url if url.endswith(".md") else f"{url}.md")
+                )
             except FetchError as exc:
                 # Only a missing Markdown representation justifies the HTML form. A
                 # transient Markdown failure must not swap in different bytes and
                 # report the page as modified.
                 if exc.status != 404:
                     raise
-                response = client.get(url)
-            require_content(response)
+                response = require_content(client.get(url))
             artifact = Artifact(
                 sid,
                 "documentation",
@@ -3451,7 +3508,7 @@ def _synchronize(
         skill_commits, skill_commit_response = github_json(client, skill_path)
         skill_commit = skill_commits[0]["sha"]
         skill_url = f"https://raw.githubusercontent.com/typesafe-ai/skills/{skill_commit}/skills/typesafe-ai/SKILL.md"
-        skill_response = require_content(client.get(skill_url))
+        skill_response = require_text_source(client.get(skill_url))
         skill_artifact = Artifact(
             "skill:typesafe-ai",
             "github-source",
@@ -3528,6 +3585,19 @@ def _synchronize(
         for item in previous_github_manifest.get("artifacts", [])
         if isinstance(item, dict) and item.get("source_id")
     }
+    conflicts = [
+        sid
+        for sid in pinned_source_conflicts(artifacts, old_github.values())
+        if sid not in accept_pinned_changes
+    ]
+    if conflicts:
+        # Source identities are fixed by this repository, never upstream text.
+        raise RuntimeError(
+            "sync aborted; last-known-good state was not changed: commit-pinned source "
+            f"differs from its recorded observation: {', '.join(conflicts)}; a retry "
+            "distinguishes a corrupt fetch from a corrupt record, which needs "
+            "--accept-pinned-change after investigation"
+        )
     # One record per artifact, shared by the family manifests and state/sources.json,
     # so both files always carry the same observation metadata.
     records = {}
@@ -3776,6 +3846,13 @@ def main(argv: list[str] | None = None) -> int:
     sync_parser.add_argument(
         "--diagnostics", type=Path, help="Write attempt metadata outside canonical state"
     )
+    sync_parser.add_argument(
+        "--accept-pinned-change",
+        action="append",
+        default=[],
+        metavar="SOURCE_ID",
+        help="After investigation, replace the recorded bytes of this commit-pinned source",
+    )
     validate_parser = subparsers.add_parser("validate")
     validate_parser.add_argument("--strict", action="store_true")
     health_parser = subparsers.add_parser(
@@ -3796,7 +3873,15 @@ def main(argv: list[str] | None = None) -> int:
     try:
         if args.command == "sync":
             print(
-                json.dumps(synchronize(ROOT, strict=args.strict, attempt=attempt), sort_keys=True)
+                json.dumps(
+                    synchronize(
+                        ROOT,
+                        strict=args.strict,
+                        attempt=attempt,
+                        accept_pinned_changes=args.accept_pinned_change,
+                    ),
+                    sort_keys=True,
+                )
             )
             attempt["result"] = "success"
         elif args.command == "health":

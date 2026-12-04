@@ -19,6 +19,26 @@ fetches. The normal page form is used only when the Markdown URL returns 404; a
 transient Markdown failure fails the run instead of recording different bytes.
 A successful response with an empty or whitespace-only body for a page or the
 skill is likewise a failed fetch, not a modification.
+
+Error pages and catch-all routes answer `200` with an HTML document. The index,
+each Markdown page request, the skill and the evaluation-tool sources therefore
+reject what no text source can be: a declared `text/html`/XHTML media type, a
+body that opens as an HTML document (`<!doctype html` or `<html`, after an
+optional byte-order mark and whitespace), or NUL bytes. Nothing inside a text
+body is judged: leading components, comments, inline HTML and unfamiliar text
+media types are evidence. The HTML page form remains valid only as the fallback
+for a `404` Markdown representation. A well-formed text body with the wrong
+content cannot be distinguished at this boundary and is still observed.
+
+A URL that names a commit is content-addressed. If a fetched commit-pinned
+artifact (skill, tagged SDK configuration or changelog, evaluation-tool files)
+differs from an earlier record of the same URL, one of the two observations is
+corrupt; it is never an upstream edit. The run aborts before derivation is
+promoted, naming the repository-defined source IDs, so no SDK runtime change or
+skill revision enters history. A corrupt fetch heals on the next run because the
+recorded bytes are still accepted. If the record itself is the corrupt one,
+`sync --accept-pinned-change SOURCE_ID` replaces it after an operator has
+compared the bytes with the commit; there is no automatic acceptance.
 Redirect targets must retain the HTTPS origin and contain no credentials. The
 urllib redirect handler rejects foreign origins **before** sending a request, not
 merely after downloading their response.
