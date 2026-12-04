@@ -25,6 +25,7 @@ from urllib.parse import urljoin, urlsplit, urlunsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 from jev_docs.api import extract_api, validate_api
+from jev_docs.health import attempt_health, health_report, knowledge_claims, render_health
 from jev_docs.inventories import (
     UNVERSIONED_MODEL,
     cookbooks,
@@ -3627,6 +3628,13 @@ def _synchronize(
         freshness["last_changed"] = observed
     health_errors = actionable_discrepancies(freshness, utc_now())
     attempt["health_errors"] = health_errors
+    # Semantic completeness is reported beside, never instead of, synchronization
+    # success: losing support is a legitimate observation that still publishes.
+    knowledge = attempt_health(
+        knowledge_claims({**previous_state, "freshness": previous_freshness}),
+        knowledge_claims({**state, "freshness": freshness}),
+    )
+    attempt["knowledge_health"] = knowledge
     sources = {
         "schema_version": SCHEMA,
         "scope": SOURCE_SCOPE,
@@ -3707,8 +3715,57 @@ def _synchronize(
         "day": day,
         "health_errors": health_errors,
         "warnings": state["api"].get("warnings", []),
+        "knowledge_health": knowledge,
         **discovery_delta,
     }
+
+
+HEALTH_STATE = (
+    "practices",
+    "model-limitations",
+    "api",
+    "primitives",
+    "sdk-python",
+    "sdk-javascript",
+    "freshness",
+)
+
+
+def knowledge_health(
+    root: Path = ROOT, diagnostics: Path | None = None, now: datetime | None = None
+) -> dict[str, Any]:
+    """Report derived-claim completeness for a generated tree, without fetching."""
+    state = {name: read_json(root / f"state/{name}.json") for name in HEALTH_STATE}
+    attempt = None
+    if diagnostics is not None and diagnostics.is_file() and diagnostics.stat().st_size <= 65536:
+        attempt = read_json(diagnostics)
+    return health_report(state, load_history_events(root / "events"), now or utc_now(), attempt)
+
+
+def _report_to_github(report: dict[str, Any]) -> None:
+    """Surface the report in the job without making completeness a publication gate."""
+    for variable, text in (
+        ("GITHUB_STEP_SUMMARY", render_health(report)),
+        (
+            "GITHUB_OUTPUT",
+            f"knowledge_degraded={'true' if report['degraded_total'] else 'false'}\n",
+        ),
+    ):
+        if os.environ.get(variable):
+            with Path(os.environ[variable]).open("a", encoding="utf-8") as stream:
+                stream.write(text)
+    if report["degraded_total"]:
+        print(
+            "::error title=Derived knowledge degraded::"
+            f"{report['degraded_total']} verified claims lost support in this synchronization; "
+            "see the job summary for the sources to review"
+        )
+    pending = sum(claim["status"] != "unsupported" for claim in report["attention"])
+    if pending:
+        print(
+            "::warning title=Derived knowledge needs review::"
+            f"{pending} derived claims are unverified; see the job summary"
+        )
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -3721,6 +3778,16 @@ def main(argv: list[str] | None = None) -> int:
     )
     validate_parser = subparsers.add_parser("validate")
     validate_parser.add_argument("--strict", action="store_true")
+    health_parser = subparsers.add_parser(
+        "health", help="Report derived-claim completeness; never fails for unknown claims"
+    )
+    health_parser.add_argument("--json", action="store_true")
+    health_parser.add_argument(
+        "--diagnostics", type=Path, help="Sync attempt whose promoted transitions to include"
+    )
+    health_parser.add_argument(
+        "--github", action="store_true", help="Also write the job summary, output and annotations"
+    )
     args = parser.parse_args(argv)
     attempt = {
         "attempt_timestamp": utc_now().isoformat().replace("+00:00", "Z"),
@@ -3732,6 +3799,16 @@ def main(argv: list[str] | None = None) -> int:
                 json.dumps(synchronize(ROOT, strict=args.strict, attempt=attempt), sort_keys=True)
             )
             attempt["result"] = "success"
+        elif args.command == "health":
+            with synchronization_lock(ROOT):
+                report = knowledge_health(ROOT, args.diagnostics)
+            if args.github:
+                _report_to_github(report)
+            print(
+                json.dumps(report, sort_keys=True) if args.json else render_health(report), end=""
+            )
+            if args.json:
+                print()
         else:
             with synchronization_lock(ROOT):
                 validate_tree(ROOT, strict=args.strict)

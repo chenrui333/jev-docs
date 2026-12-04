@@ -181,6 +181,11 @@ publication job finishes. Other failures cannot authorize publication. Older
 successful sync diagnostics without an explicit eligibility flag remain supported
 only when their phase is `sync-complete` and result is `success`.
 
+Synchronization success does not mean the derived claims are still supported.
+`just health` reports, per layer, how many claims are verified, unknown, stale or
+unsupported, and which changed sources need review. A scheduled run that withdraws
+verified claims still publishes, then fails its separate `knowledge-health` job.
+
 ## Local usage
 
 Python 3.10+ is supported. Python 3.11+ uses the standard-library `tomllib`
