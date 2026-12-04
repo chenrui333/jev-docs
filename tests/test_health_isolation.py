@@ -143,6 +143,43 @@ def test_held_sdk_keeps_old_changelog_citations_while_navigation_updates(
         validate_tree(tmp_path, strict=True)
 
 
+class NextRelease(PublicSources):
+    """Publish 0.2.0 of one SDK at a new commit whose tagged configuration is given.
+
+    A commit-pinned URL is content-addressed, so a defective release is a new
+    commit; different bytes at an already observed commit are a corrupt fetch.
+    """
+
+    def __init__(self, kind, config):
+        super().__init__()
+        self.repo = "typesafe-sdk-python" if kind == "python" else "typesafe-sdk-js"
+        self.config = config
+
+    def get(self, url):
+        if f"/{self.repo}/{'c' * 40}/" in url:
+            return Response(url, self.config, {})
+        if f"/{self.repo}/tags?" in url:
+            body = [
+                {"name": "v0.1.0", "commit": {"sha": "b" * 40}},
+                {"name": "v0.2.0", "commit": {"sha": "c" * 40}},
+            ]
+        elif f"/{self.repo}/releases?" in url:
+            body = [
+                {"tag_name": tag, "published_at": published, "html_url": f"https://x.test/{tag}"}
+                for tag, published in (("v0.1.0", "2026-09-01"), ("v0.2.0", "2026-10-02"))
+            ]
+        elif "pypi.org" in url and self.repo.endswith("python"):
+            body = {
+                "info": {"name": "typesafe-sdk", "version": "0.2.0"},
+                "releases": {"0.1.0": [], "0.2.0": []},
+            }
+        elif "registry.npmjs.org" in url and self.repo.endswith("js"):
+            body = {"name": "@typesafe-ai/sdk", "dist-tags": {"latest": "0.2.0"}}
+        else:
+            return super().get(url)
+        return Response(url, json.dumps(body).encode(), {})
+
+
 @pytest.mark.parametrize("kind", ["python", "javascript"])
 @pytest.mark.parametrize("missing", [False, True])
 def test_wrong_config_package_identity_retains_trusted_sdk(tmp_path, monkeypatch, kind, missing):
@@ -152,22 +189,18 @@ def test_wrong_config_package_identity_retains_trusted_sdk(tmp_path, monkeypatch
     sdk_path = tmp_path / f"state/sdk-{kind}.json"
     trusted = sdk_path.read_bytes()
 
-    class WrongConfigIdentity(PublicSources):
-        def get(self, url):
-            if kind == "python" and "typesafe-sdk-python" in url and url.endswith("pyproject.toml"):
-                config = '[project]\nversion = "0.1.0"\nrequires-python = ">=3.10"\n'
-                if not missing:
-                    config += 'name = "unrelated-package"\n'
-                return Response(url, config.encode(), {})
-            if kind == "javascript" and url.endswith("package.json"):
-                config = {"version": "0.1.0", "engines": {"node": ">=18"}}
-                if not missing:
-                    config["name"] = "@typesafe-ai/other"
-                return Response(url, json.dumps(config).encode(), {})
-            return super().get(url)
+    if kind == "python":
+        config = '[project]\nversion = "0.2.0"\nrequires-python = ">=3.10"\n'
+        if not missing:
+            config += 'name = "unrelated-package"\n'
+    else:
+        package = {"version": "0.2.0", "engines": {"node": ">=18"}}
+        if not missing:
+            package["name"] = "@typesafe-ai/other"
+        config = json.dumps(package)
 
     monkeypatch.setenv("JEVDOCS_OBSERVED_AT", "2026-10-02T00:00:00Z")
-    synchronize(tmp_path, WrongConfigIdentity(), strict=True)
+    synchronize(tmp_path, NextRelease(kind, config.encode()), strict=True)
     assert sdk_path.read_bytes() == trusted
     freshness = json.loads((tmp_path / "state/freshness.json").read_text())[kind]
     assert freshness["state_retained"] is True
@@ -185,17 +218,7 @@ def test_malformed_tagged_config_keeps_trusted_sdk_and_publishes_independent_evi
     synchronize(tmp_path, upstream, strict=True)
     sdk_path = tmp_path / f"state/sdk-{kind}.json"
     trusted = sdk_path.read_bytes()
-    config = "pyproject.toml" if kind == "python" else "package.json"
-
-    class MalformedConfig(PublicSources):
-        def get(self, url):
-            if f"typesafe-sdk-{'python' if kind == 'python' else 'js'}/" in url and url.endswith(
-                config
-            ):
-                return Response(url, b"\xff not configuration", {})
-            return super().get(url)
-
-    changed = MalformedConfig()
+    changed = NextRelease(kind, b"\xff not configuration")
     changed.pages["page"] = "# A public page\n\nRevised evidence.\n"
     monkeypatch.setenv("JEVDOCS_OBSERVED_AT", "2026-10-02T00:00:00Z")
     assert synchronize(tmp_path, changed, strict=True)["events"]
