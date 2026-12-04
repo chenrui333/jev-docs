@@ -1277,7 +1277,7 @@
       "summary": "When an answer looks wrong, check in order the payload actually sent, the state, the options and candidates, the scope of the questions, and only then the wording; surface a failed API call as an error, never as an answer."
     }
   ],
-  "observed_at": "2026-12-04T00:33:44.174475Z",
+  "observed_at": "2026-12-04T01:08:58.893165Z",
   "review_policy_sha256": "9cd78f6e539dd59a004cc9de5f46a5e62fd2080baa3ffdb11691417c8a107c81",
   "schema_version": 1,
   "source_observations": {

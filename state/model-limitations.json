@@ -501,7 +501,7 @@
       "title": "Numeric representations"
     }
   ],
-  "observed_at": "2026-12-04T00:33:44.175749Z",
+  "observed_at": "2026-12-04T01:08:58.894778Z",
   "schema_version": 1,
   "scope": "Upstream-documented limitations, scoped to the model version their page states, or `unversioned` when it states none; absence does not establish a fix."
 }

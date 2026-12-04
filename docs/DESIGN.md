@@ -224,6 +224,9 @@ wrongly shaped configuration (including a non-object `engines` or non-string
 `engines.node`) records `release_config_malformed`, like a missing configuration.
 The configuration is retained only by hash, runtime stays unknown, and the
 independent-stream health gate keeps a healthy SDK snapshot.
+A GitHub repository response must carry the requested `full_name` (compared
+without case) and a nonempty `default_branch`; an empty or foreign object fails
+closed instead of being recorded with an assumed `main` branch.
 GitHub head and skill commit responses must provide 40-hex commit SHAs; branch
 names, relative paths and malformed hashes cannot identify immutable evidence.
 

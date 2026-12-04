@@ -53,7 +53,11 @@ class PublicSources:
         elif "registry.npmjs.org" in url:
             body = {"name": "@typesafe-ai/sdk", "dist-tags": {"latest": "0.1.0"}}
         elif "api.github.com/repos/" in url:
-            body = {"default_branch": "main", "license": {"key": "mit"}}
+            body = {
+                "full_name": url.split("/repos/")[1],
+                "default_branch": "main",
+                "license": {"key": "mit"},
+            }
         else:
             raise AssertionError(f"unhandled fixture URL {url}")
         return Response(url, (body if isinstance(body, str) else json.dumps(body)).encode(), {})
