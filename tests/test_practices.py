@@ -5,10 +5,10 @@ import re
 from pathlib import Path
 
 import pytest
+from conftest import FROZEN_PRACTICE_RULES as PRACTICE_RULES
 from test_transactions import PublicSources, snapshot
 
 from jev_docs.sync import (
-    PRACTICE_RULES,
     Artifact,
     Response,
     derive_practices,
@@ -1045,3 +1045,32 @@ def test_distinct_historical_excerpt_survives_review_metadata_deduplication():
     retained = derive_practices(contents, evidence, previous)
     assert items(retained)[rid]["sources"] == items(current)[rid]["sources"]
     assert items(retained)[rid]["historical_sources"] == [historical]
+
+
+@pytest.mark.production_rules
+def test_production_rule_table_and_review_registry_are_well_formed():
+    from jev_docs import sync
+
+    rules = sync.PRACTICE_RULES
+    assert rules is not PRACTICE_RULES  # The authored table, not the frozen fixture.
+    identities = [rule["id"] for rule in rules]
+    assert len(identities) == len(set(identities)) and all(identities)
+    for rule in rules:
+        assert rule["category"] and rule["summary"].strip() == rule["summary"]
+        assert rule["sources"] and len(rule["sources"]) == len(set(rule["sources"]))
+        assert rule["claims"]
+        for digest, claim in rule["claims"]:
+            assert re.fullmatch(r"[0-9a-f]{64}", digest)
+            # Short literal excerpts, never a mirrored page.
+            assert 0 < len(claim) <= 420 and claim == claim.strip()
+    verdicts = {"supported", "non_conflicting", "rejected"}
+    for contexts in sync.REVIEWED_PRACTICE_CONTEXTS.values():
+        for digest, review in contexts.items():
+            assert re.fullmatch(r"[0-9a-f]{64}", digest)
+            assert re.fullmatch(r"[0-9a-f]{64}", review["source_sha256"])
+            assert review["source_url"].startswith("https://")
+            assert set(review["verdicts"].values()) <= verdicts
+    # Every configured pair must be reviewable: its source has a registry entry.
+    assert {sid for rule in rules for sid in rule["sources"]} <= set(
+        sync.REVIEWED_PRACTICE_CONTEXTS
+    )
