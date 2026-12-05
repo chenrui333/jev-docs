@@ -1,5 +1,5 @@
 {
-  "fingerprint": "516cafb891734dcee0a05ffc66b12e50ad612434904b0b3855eba774f7814033",
+  "fingerprint": "ce3c46cb537432c7cd2eb8d94aefb3bd993f4752e6ab98dbb5f6ce3190fba52e",
   "items": [
     {
       "complete_section_sha256": "438b17d8cf4be2e8fbe8cb37783ae3ef66f36781d2b2a3528a72c6b51ff07aed",
@@ -276,8 +276,8 @@
       "section": "adversarial-content",
       "section_text_sha256": "ce1bd86d9a64d58c69dff84fa4a5f19afb6b6dcaa63aac07bbb459cc552a354a",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "State is not treated as hostile, so injected instructions or self-serving text can move an answer. Be explicit in the criteria and test the integration before wide deployment.",
+      "summary_kind": "repository-interpretation",
       "title": "Adversarial content"
     },
     {
@@ -296,8 +296,8 @@
       "section": "choice-option-order",
       "section_text_sha256": "aec8edcf65bc9697c80d415cbd37eef55f175c9857b8217f4bcb707739cbff9d",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Option order can affect a Choice, with a lean toward the first option. Reorder the options and check that the answer stays the same.",
+      "summary_kind": "repository-interpretation",
       "title": "Choice option order"
     },
     {
@@ -316,8 +316,8 @@
       "section": "contradictory-instructions-and-criteria",
       "section_text_sha256": "66ced7f9a80a68cdad364ea01ff60ba01d6e470130a84dd5bebec8d78945dad2",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "If instructions and criteria ask for different things, Jev may misread the question. Treat the criteria as an extension of the instruction and keep both aligned and plainly worded.",
+      "summary_kind": "repository-interpretation",
       "title": "Contradictory instructions and criteria"
     },
     {
@@ -336,8 +336,8 @@
       "section": "counting",
       "section_text_sha256": "809c20825884921dd189eb234146b64768a321d860ae8b614340ba4cda50686f",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Counting is unreliable and degrades as the counted thing grows. Count in code, or ask one question per candidate and total the answers in code.",
+      "summary_kind": "repository-interpretation",
       "title": "Counting"
     },
     {
@@ -356,8 +356,8 @@
       "section": "date-and-time-comparison",
       "section_text_sha256": "118930e1021f0251435fee7494a04ff1ab86884120c1a6f9ac2c405586f77c91",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Dates are read as text, not as ordered quantities. Have the model extract date parts as bounded choices, then do ordering, durations and windows in code.",
+      "summary_kind": "repository-interpretation",
       "title": "Date and time comparison"
     },
     {
@@ -376,8 +376,8 @@
       "section": "generation",
       "section_text_sha256": "22d7d3f94539228aa76d7ec753b166d063d227cdfca736bcf6b9a4c222564611",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Jev is not trained to generate text. For bounded extraction, produce candidates with code or a generative model and let a Choice pick among them.",
+      "summary_kind": "repository-interpretation",
       "title": "Generation"
     },
     {
@@ -396,8 +396,8 @@
       "section": "indirection",
       "section_text_sha256": "c55e59fc8850bd46b652d644b75775216b182c700124475cd125c4640dbedaa4",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Nested reasoning and double negation reduce reliability. Ask directly about explicitly named state fields.",
+      "summary_kind": "repository-interpretation",
       "title": "Indirection"
     },
     {
@@ -416,8 +416,8 @@
       "section": "large-state-full-of-irrelevant-detail",
       "section_text_sha256": "59be8584c98a8906bcd0462b11a171a1711f4fec328e66ca7c3544549915a3a3",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Accuracy falls as unrelated content grows, and wrong answers become harder to trace. Retrieve and filter in code first, or filter for relevance with a Noul.",
+      "summary_kind": "repository-interpretation",
       "title": "Large state full of irrelevant detail"
     },
     {
@@ -436,8 +436,8 @@
       "section": "literal-reading",
       "section_text_sha256": "305bb57bd7d3b003f493e86516eb468d3279e1eacd7cc17a7e515a8db4acf38a",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Questions are answered as written, not as intended. State the exact condition, put boundary cases in the criteria, and split unavoidable interpretation into literal questions combined in code.",
+      "summary_kind": "repository-interpretation",
       "title": "Literal reading"
     },
     {
@@ -456,8 +456,8 @@
       "section": "math-and-numbers",
       "section_text_sha256": "8ece3ff21025bd592c76709de12f7015f5ab7acdd343131167c5a7adfc0d96d8",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Reserve the model for semantic judgments; implement numerical operations programmatically.",
+      "summary_kind": "repository-interpretation",
       "title": "Math and Numbers"
     },
     {
@@ -476,8 +476,8 @@
       "section": "math-using-score",
       "section_text_sha256": "2b3f61226e7a484974ca1f502da902da8c22564cafc797f456b80454675dbdd5",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "A Score can be compared with a threshold, but its levels are not numerically calibrated enough to interpolate an exact magnitude between them.",
+      "summary_kind": "repository-interpretation",
       "title": "Math using score"
     },
     {
@@ -496,12 +496,12 @@
       "section": "numeric-representations",
       "section_text_sha256": "c942ef1f2140d5329c879e263a0c23ed540020a62b1276aafaf77792b1256fed",
       "status": "documented",
-      "summary": "Unknown: this section has no reviewed repository interpretation. Consult the official evidence.",
-      "summary_kind": "unknown",
+      "summary": "Numeric encodings such as hex colours or low-level code are weaker inputs than semantic names. Convert in code and pass a computed value or a named bucket.",
+      "summary_kind": "repository-interpretation",
       "title": "Numeric representations"
     }
   ],
-  "observed_at": "2026-12-03T06:27:05.945430Z",
+  "observed_at": "2026-12-05T06:32:15.317660Z",
   "schema_version": 1,
   "scope": "Upstream-documented limitations, scoped to the model version their page states, or `unversioned` when it states none; absence does not establish a fix."
 }

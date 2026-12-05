@@ -1,0 +1,947 @@
+{
+  "date": "2026-12-05",
+  "events": [
+    {
+      "after_sha256": "0f81aac48844748ba73b251c989372768aa5fa36a12cb51859dc1b33466becc4",
+      "before_sha256": "c360a6335ee017454d33235b2cb68055cdf58ba23ab9f16ac76980680c294f74",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "choice-confidence-concentration",
+      "id": "11ce7bc4f97dfcb75bdf16cf",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "81cebfee4c94638606fc4ef5",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "For a Choice question with a fixed number of options, confidence is a transformation of the top probability, so checking both adds no independent evidence.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice choice-confidence-concentration: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "17ccbc1b9c8ef6c1cf739f17d552347489404dd5f973fb2c28d01eb17e76cb25",
+      "before_sha256": "e19d84b1306bffd38117d36065ba7b1d03fb509ca8568edfa27f926119533616",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:indirection",
+      "id": "1851c1440de964ce86cacf3e",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "3751cb03adccf79482e9777f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#indirection"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:indirection: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "b4ca402f44d72cf43eec285042112eb349be1a2f99567faddc2e7fe42ba2e41c",
+      "before_sha256": null,
+      "category": "practice",
+      "change": "baseline",
+      "entity": "noul-starting-thresholds",
+      "id": "19885c25b283bdc5dded0f7e",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
+          "excerpt": "Avoid fitting thresholds closely to a handful of test cases.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul.md"
+        }
+      ],
+      "summary": "Started tracking practice noul-starting-thresholds with a new extraction rule; not an upstream addition."
+    },
+    {
+      "after_sha256": "8abfe778457ec541efd3ed5d6208887ef94545964e2e04072a1a45b09f16c587",
+      "before_sha256": "e5e6bdb678fbc1b1f2b2a7c7fa2ae977a5b1f8c7eebd74e8daa58995b5d99f8c",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "domain-calibrated-thresholds",
+      "id": "1dd860cbc10605e569808714",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "187e096f81222a304d46aa5e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "Different actions within the same system should use different thresholds depending on the consequences of getting it wrong.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice domain-calibrated-thresholds: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "705edc7adb3b057ead619b7019db6688e55a645ac0be62b78f19ee100767cadc",
+      "before_sha256": "23613d0c783ffa260e1fd859bc5c14caf8949e0010711848125e92bf9dd4ebd1",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:contradictory-instructions-and-criteria",
+      "id": "22ca8ec88c2f442d5bc3b90c",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "170ca9813ef4aaa43b208973",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#contradictory-instructions-and-criteria"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:contradictory-instructions-and-criteria: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "ed876e73cea908543bce8a6e1b00c2ff173bc06be7daf30c6cdbd4a4bc0c1dbe",
+      "before_sha256": "0e328c9f76cd73880c8720c84c6fc9fdb440821b3999d6ff2123c57c5b71dbe3",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "narrow-coherent-questions",
+      "id": "2ec309b474a5772ee87fb84a",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "8b1ca046210d7e87b813df4a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "excerpt": "Break down complex or ill-defined questions into separate questions that each evaluate one property.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice narrow-coherent-questions: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "37b0aee7add17c091446ddbfe461ea86a03048a4b8fce2f71c15a3beac0a9478",
+      "before_sha256": "9eae0ff4325feed38a6b14918398d6bacd689dae3030c40ae9a537079689c449",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "jev-complements-generative-agents",
+      "id": "350d25a617e07b12c50cd646",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "06909aafa101b20f0c28cd8d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
+          "excerpt": "Use Jev inside an app or agent you're building — for routing, classification, scoring, guardrails, or any structured decision",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        },
+        {
+          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice jev-complements-generative-agents: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "24a6177f54baca7955f6fecb863464db3389902e9b85d15956533012d19ede80",
+      "before_sha256": "defcf51cb0ed3b2486fe2f0f1ca1c4c8e54ab7eda91296acd24d7d8486e27a4a",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:adversarial-content",
+      "id": "4281943f50ec7e5e28a026ba",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "f8920dd7edf911401a3729ff",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#adversarial-content"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:adversarial-content: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "2a30d621f399fd7367753dca3be76d952cf3575c67e0439ec5770b0ea1912a81",
+      "before_sha256": "7dcf6974ebf4b1ea52a1cb639634a98d97644df6b9d2522f127aed177da0bfc4",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:math-and-numbers",
+      "id": "49f873c40db0658b32595df9",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "bdd23224b80dd3337e464594",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#math-and-numbers"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:math-and-numbers: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "152ee55b8179edc026fe36345ed50ff324a9e8e8bf7bb1fa053760db5d76d61c",
+      "before_sha256": "612f15e962db62824f2935112c9d116210250a94e0121ed22b8ef8468780b450",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "noul-is-yes-probability",
+      "id": "60d351c87352ea8cca487292",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "04611470ec9b73104b2fc887",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
+          "excerpt": "A value near 0.5 means the model gives yes and no similar probability.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul.md"
+        },
+        {
+          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice noul-is-yes-probability: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "5aa302b45910f282a6b78b90acb9e79a1c9ba34436677a7bbfce58cde786f394",
+      "before_sha256": "6c09967534859baeeab936c60cd36b52f5509fcec590c638330d6ce3c4bffc32",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:counting",
+      "id": "61bbc24545eab88f569dbef6",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "c16b4a86c3c983f9907f9f4d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#counting"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:counting: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "a3246580985b397f655bd3c7040e84fd162410b9de4dbefd45a5ab9f40d479a3",
+      "before_sha256": "1525505e123d4a891d650619b203cc602584df84eb47871a822ce800d22b1428",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "prefer-typed-decisions-over-prompt-parsing",
+      "id": "69e42df6a2aad9561e6d9b33",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "6e5bc5aee6bcfafd9a95f2cc",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
+          "excerpt": "If any of that matches what you're building, the fastest path in is the Quick start, then the primitives reference for the question types.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        },
+        {
+          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice prefer-typed-decisions-over-prompt-parsing: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "79c51f1364d4e92658748cae3dc5ac2fe116086ebac0359424d5cca9942d669e",
+      "before_sha256": "7657fb766eab7be9ad4bd4f48fa556619105595a04ff3e76197e47e60c91a9f9",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "confidence-is-not-permission",
+      "id": "7e18c7a01715ad8d293595f0",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "0691f77a7caf08c62b2f1a6c",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "Route to a human, request clarification, or fall back to a different system.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice confidence-is-not-permission: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "34fa407107903b3b93eea2a1db44e07bc4f13e2c923e4595ca8310959affc292",
+      "before_sha256": "4e6778a94e5fb7ed4cb165071c83ce16b57866f8a1cf1e56f116fec75065b2b0",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:choice-option-order",
+      "id": "8a5d1a4baf7249350ea38eff",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "6768862ba3ee8f6e84a656d8",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#choice-option-order"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:choice-option-order: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "e7ebca174926531e6cd5adbcf235b90581dbfd4eeed44d7b39bf2636e62365c4",
+      "before_sha256": "a331a7cf60ae73205d271903532690648aa6cb53e8fbf3c3d59e672d6794a89a",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:large-state-full-of-irrelevant-detail",
+      "id": "8acba5161c95a6969677e8f2",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "d755c5e44a03dcedf47d0268",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#large-state-full-of-irrelevant-detail"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:large-state-full-of-irrelevant-detail: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "48f9129e7b0b66851de37b5ee8b063451a408676764c02f47750467dcf4d5efa",
+      "before_sha256": "bfb720fe85bcda5791a8e82c19eefa20466fd38573601ecc9f5dac349a9e42a2",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:date-and-time-comparison",
+      "id": "8d480ae1b14d6831bc3d1fcc",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "ade5624585ef30c5ddfcc657",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#date-and-time-comparison"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:date-and-time-comparison: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "704e1ebd155d2475f0937e70f1dfb0d1ca6a9675ca24266628bc10c27780395e",
+      "before_sha256": "6b5f66533cd84d8b983358d80a16a86deb34d04821c405dd714a6f61cdb5c2bb",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:numeric-representations",
+      "id": "91a11761100902f1bcf8ef3e",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "562f8ca042c54aebe2ecd94e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#numeric-representations"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:numeric-representations: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "20db9ba77a66f1936eedaa3b113f4409a133c6418be13aa6e305cf745c2dae9f",
+      "before_sha256": "77b030ab5c7f04df2a71af90f43d7961f4c47ee821f74e3bdc9701a76d077170",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "deterministic-before-jev",
+      "id": "9909bfe5a6ac6391d2d17341",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "22b9d16abd5a769d6167deca",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "excerpt": "where code owns the workflow and AI handles narrow, structured decisions.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice deterministic-before-jev: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "e117a1012dbf1c1ffd3518027d74c0fbf74d25747f092d40ec87d93eaf02f69b",
+      "before_sha256": "a2ff1abc9a092ff074bd43ef37a5573786e36fa7f7e655d4ad107ec4943ec0ef",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "explicit-speculative-premises",
+      "id": "9f99d2e768723c50329873b6",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "253a16e23098d8761b5909e2",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
+          "review_verdict": "non_conflicting",
+          "role": "current",
+          "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+          "source_id": "docs:patterns/fan-out",
+          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "rejected",
+          "role": "current",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        },
+        {
+          "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+          "source_id": "docs:patterns/fan-out",
+          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice explicit-speculative-premises: unknown → unknown. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "482c892f370085471698d9dbcd7eb10f37bdc20f87a5625ac5cd10d7584625fb",
+      "before_sha256": "49654503ee7e1c6f8d8ff092ccfb935c2adde9c67ca0e8d7b832154e510f000e",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "candidate-must-be-present",
+      "id": "a764410e329cc422adbdaafb",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "a5282e9e0fa057efbd4c6b35",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "80624304a97bdac2632ad892cf1db58c0ab47aaaaf0928cb55f271444bdb5367",
+          "excerpt": "The model also returns a probability for every option in probabilities, and a confidence value for the selected option.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+          "source_id": "docs:primitives/choice",
+          "url": "https://docs.typesafe.ai/primitives/choice.md"
+        },
+        {
+          "context_sha256": "80624304a97bdac2632ad892cf1db58c0ab47aaaaf0928cb55f271444bdb5367",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+          "source_id": "docs:primitives/choice",
+          "url": "https://docs.typesafe.ai/primitives/choice.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice candidate-must-be-present: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "932d305d3b69185ccd8cc5fb9fb8c6e3899b5bb5e55a93c8142eca346bed5639",
+      "before_sha256": "dfdc21503e0ae30b2030b2b0927a80c4e35be7cbc5c8b2f83c900bbdf69f44f7",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:math-using-score",
+      "id": "abe905d92f9a746b3f0d8252",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "36f162ea2d456e05113f1557",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#math-using-score"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:math-using-score: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "6bfe69df85b9c044d341a2e2b3ef28d2070ff1b96799c737acabd6cdc09439ac",
+      "before_sha256": null,
+      "category": "practice",
+      "change": "baseline",
+      "entity": "test-representative-and-held-out-cases",
+      "id": "aefe2f8208eb3addc559e4f1",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "excerpt": "Check each change against cases you didn't use while tuning.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Started tracking practice test-representative-and-held-out-cases with a new extraction rule; not an upstream addition."
+    },
+    {
+      "after_sha256": "01806e3c4ba106c613a311a5c0da198796c4727a605e984bab59a700bdfb0f1e",
+      "before_sha256": null,
+      "category": "practice",
+      "change": "baseline",
+      "entity": "threshold-probability-not-confidence",
+      "id": "bcf1e237af95f624127521b5",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "Check confidence first when your code needs to know whether a Score answer is clear enough to act on at all.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        }
+      ],
+      "summary": "Started tracking practice threshold-probability-not-confidence with a new extraction rule; not an upstream addition."
+    },
+    {
+      "after_sha256": "a0da49938266c156cab4c0cb56a933ce40bf8cbe36f373594bee4a723978a2bf",
+      "before_sha256": null,
+      "category": "practice",
+      "change": "baseline",
+      "entity": "state-only-relevant-context",
+      "id": "bf456f2b27db99aac6a4b4f0",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "excerpt": "Do not rely on knowledge stored in model weights when current information can come from your own knowledge base.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        }
+      ],
+      "summary": "Started tracking practice state-only-relevant-context with a new extraction rule; not an upstream addition."
+    },
+    {
+      "after_sha256": "80bbb1594add05964f21c0332070fc437859dc0f36a757964077136da36ad55e",
+      "before_sha256": "7b640ae0dac02083f2619285d598eb193b1edd2202191af2db13efb54a3486ff",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:generation",
+      "id": "d84a9eac5d63fd6abe5c1519",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "6ca0491eb88e58c98eeba04f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#generation"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:generation: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "54b22130e836cd82fc0bd576578ed4c209bea830e77319cc6a6209e95da120f3",
+      "before_sha256": "e334a107e0b79e8e786eead8136e9f897ddb9cb41dff0af7c371239d41ac7977",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "observed-state-distinct-from-inference",
+      "id": "dbe22062f6ba93eafe54c69e",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "72dca2c672267647a98bbd67",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "786ec12c064651ac281697ab8e33ca72d6f6abaeed0f952708877417d1d8eb5c",
+          "review_verdict": "non_conflicting",
+          "role": "current",
+          "sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
+          "source_id": "docs:concepts/state",
+          "url": "https://docs.typesafe.ai/concepts/state.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "non_conflicting",
+          "role": "current",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        },
+        {
+          "context_sha256": "786ec12c064651ac281697ab8e33ca72d6f6abaeed0f952708877417d1d8eb5c",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
+          "source_id": "docs:concepts/state",
+          "url": "https://docs.typesafe.ai/concepts/state.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice observed-state-distinct-from-inference: unknown → unknown. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "69d37710f7a4e2e8a8e2a409d3f95dabba85e1df4f45a9cabbebb93131600525",
+      "before_sha256": null,
+      "category": "practice",
+      "change": "baseline",
+      "entity": "choice-null-case-companion-noul",
+      "id": "dc2b61ee068b1f37c547cb3c",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "excerpt": "As of Jev 1.14, this companion Noul usually works better than a \"none of the above\" option.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Started tracking practice choice-null-case-companion-noul with a new extraction rule; not an upstream addition."
+    },
+    {
+      "after_sha256": "c3356f237a61606dcdb06510a1cd1328cc42218d4d015352a9e300ba6e24e8e8",
+      "before_sha256": null,
+      "category": "practice",
+      "change": "baseline",
+      "entity": "judgments-from-jev-decisions-in-code",
+      "id": "de30dc52f61cc209f8ec07fe",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "excerpt": "Instead, break the decision into the judgments it depends on, and write the decision itself in code, where it's visible and testable.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Started tracking practice judgments-from-jev-decisions-in-code with a new extraction rule; not an upstream addition."
+    },
+    {
+      "after_sha256": "1fb8458360d46eeda31836a0022e8d4a576cd4e0168dfce80d208047a4ca90b4",
+      "before_sha256": "f63863081579baf3a4696050652c9f988dec2fb605a40bb5c92e8d99e75e61cb",
+      "category": "model_limitation",
+      "change": "verification_changed",
+      "entity": "unversioned:literal-reading",
+      "id": "e080c96878639fd075700cb6",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "d0a4b586e922f91188108b11",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness.md#literal-reading"
+        }
+      ],
+      "summary": "Recorded a local interpretation review for limitation unversioned:literal-reading: unknown → repository-interpretation. The observed section did not change; this is not an upstream limitation change."
+    },
+    {
+      "after_sha256": "c048c2623187bdeb0ef61a4f7bedb94912ff60e81211d1a8d70f0a7707a4812f",
+      "before_sha256": null,
+      "category": "practice",
+      "change": "baseline",
+      "entity": "resolve-speculative-questions-in-code",
+      "id": "e6a0106116c8b8783c6a5edf",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "excerpt": "The second question doesn't need an \"if\" clause, because code handles the condition.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Started tracking practice resolve-speculative-questions-in-code with a new extraction rule; not an upstream addition."
+    },
+    {
+      "after_sha256": "562ee2750939f4d13ad803dee52a5193b2c0304095bb74eb62e0b6d966e367e8",
+      "before_sha256": "1c23048270a35d18070473acd452e807508148c8d65ece13cdceb1b09e8ba06c",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "batch-independent-questions",
+      "id": "ec1ae650eb08f4bed1f95935",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "9413f498a4b5f9834b205f62",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
+          "excerpt": "All questions are evaluated in parallel, so adding more questions usually has little effect on response time.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+          "source_id": "docs:patterns/fan-out",
+          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
+        },
+        {
+          "context_sha256": "786ec12c064651ac281697ab8e33ca72d6f6abaeed0f952708877417d1d8eb5c",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
+          "source_id": "docs:concepts/state",
+          "url": "https://docs.typesafe.ai/concepts/state.md"
+        },
+        {
+          "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+          "source_id": "docs:patterns/fan-out",
+          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice batch-independent-questions: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "83e981b1502ba8f2d72da7371981688431bbfe34f96e36e4553db9b8cb37474a",
+      "before_sha256": "b2bb662b86b2f83cc24b8c1fefa56ff28691732c16f4b55c65108bc4b50f2172",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "typed-output-is-not-truth",
+      "id": "f035c97c37035591243126d1",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "0e4589075fe7e6ada0b77383",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "ebc8d887c556ef62f6ca4afe5fbf5614f6e2bd3f7f2f5f18a4028d69391509bc",
+          "excerpt": "Because System One models return typed, constrained outputs rather than free-form text, your code can inspect and combine its answers into predictable workflows.",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
+          "source_id": "docs:concepts/system-one",
+          "url": "https://docs.typesafe.ai/concepts/system-one.md"
+        },
+        {
+          "context_sha256": "ebc8d887c556ef62f6ca4afe5fbf5614f6e2bd3f7f2f5f18a4028d69391509bc",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
+          "source_id": "docs:concepts/system-one",
+          "url": "https://docs.typesafe.ai/concepts/system-one.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice typed-output-is-not-truth: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    },
+    {
+      "after_sha256": "19edd70d3d43378120c8b96e6aeaa1f75806efa0209699eaaa796d7a4b4cc8f3",
+      "before_sha256": "45016273bed73cc6cdae96a755c97075bf171bba4ed047be831df1c16c281b32",
+      "category": "practice",
+      "change": "verification_changed",
+      "entity": "diagnose-failure-layers",
+      "id": "f57a62294888835b846046ab",
+      "observed_at": "2026-12-05T06:32:16.450476Z",
+      "previous_event_id": "1354462010df7846c4693d05",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "excerpt": "When a call to the API fails, surface it as an error, not as an answer;",
+          "review_verdict": "supported",
+          "role": "current",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        },
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "review_verdict": "unreviewed",
+          "role": "historical",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
+        }
+      ],
+      "summary": "Recorded local context review for practice diagnose-failure-layers: unknown → recommended. Retained source observations did not change; this does not date an upstream guidance introduction, removal or deprecation."
+    }
+  ],
+  "schema_version": 1
+}
