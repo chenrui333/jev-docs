@@ -480,15 +480,72 @@ def test_changed_complete_context_cannot_recommend_unchanged_passages(prefix):
         assert any(row["verdict"] == "unreviewed" for row in item["evidence_reviews"])
 
 
+@pytest.mark.parametrize(
+    "difference", [None, "changed-hash", "relocated", "missing-hash", "missing-origin"]
+)
+@pytest.mark.parametrize("scope", ["expanded", "narrowed"])
+def test_reauthored_practice_requires_unchanged_evidence_across_both_scopes(
+    scope, difference, monkeypatch
+):
+    rid = "domain-calibrated-thresholds"
+    rule = next(rule for rule in PRACTICE_RULES if rule["id"] == rid)
+    contents = {sid: ALL_CONTEXTS[sid]["text"] for sid in rule["sources"]}
+    evidence = artifacts(contents)
+    wide = derive_practices(contents, evidence, None)
+    sid = next(sid for sid in rule["sources"] if sid != "docs:confidence")
+    revised = {
+        **rule,
+        "sources": [source for source in rule["sources"] if source != sid],
+        "summary": "Use different thresholds for actions with different consequences.",
+    }
+    monkeypatch.setattr(
+        "jev_docs.sync.PRACTICE_RULES", [revised if r["id"] == rid else r for r in PRACTICE_RULES]
+    )
+    narrow = derive_practices(contents, evidence, wide)
+    retained = {"source_id": sid, "sha256": evidence[sid].sha256, "fetch_url": evidence[sid].url}
+    if difference == "changed-hash":
+        retained["sha256"] = sha256_bytes(b"revised upstream")
+    elif difference == "relocated":
+        retained["fetch_url"] += "?moved"
+    elif difference == "missing-hash":
+        retained.pop("sha256")
+    elif difference == "missing-origin":
+        retained.pop("fetch_url")
+    before = {"practices": wide}
+    after = {"practices": narrow, "sources": {"artifacts": [retained]}}
+    if scope == "expanded":
+        before, after = after, before
+    (event,) = semantic_events(before, after, "2026-12-04")
+    assert event["entity"] == rid
+    assert event["change"] == ("modified" if difference else "verification_changed")
+
+
+def test_absent_on_both_sides_is_not_proof_of_unchanged_evidence(review_contexts):
+    sid, rid = "skill:typesafe-ai", "deterministic-before-jev"
+    contents = {sid: "# Updated wording\n\n" + PASSAGES[sid]["text"]}
+    evidence = artifacts(contents)
+    unknown = derive_practices(contents, evidence, None)
+    review_contexts(contents, evidence, {sid: decisions(sid, supported=[rid])})
+    verified = derive_practices(contents, evidence, unknown)
+    assert items(verified)[rid]["status"] == "recommended"
+    events = semantic_events({"practices": unknown}, {"practices": verified}, "2026-12-04")
+    assert next(event for event in events if event["entity"] == rid)["change"] == "modified"
+
+
 def test_explicit_review_of_changed_context_records_local_verification(
     review_contexts, monkeypatch
 ):
     sid = "skill:typesafe-ai"
     contents = {sid: "# Clarification\n\n" + PASSAGES[sid]["text"]}
+    neutral = {key: "An observed neutral page." for key in ALL_CONTEXTS if key != sid}
+    review_contexts(neutral, artifacts(neutral), {key: decisions(key) for key in neutral})
+    contents.update(neutral)
     evidence = artifacts(contents)
     unknown = derive_practices(contents, evidence, None)
     assert all(i["status"] == "unknown" for i in unknown["items"])
-    review_contexts(contents, evidence, {sid: decisions(sid, PASSAGES[sid]["recommended"])})
+    review_contexts(
+        {sid: contents[sid]}, evidence, {sid: decisions(sid, PASSAGES[sid]["recommended"])}
+    )
     monkeypatch.setenv("JEVDOCS_OBSERVED_AT", "2026-10-02T00:00:00Z")
     verified = derive_practices(contents, evidence, unknown)
     assert {i["id"] for i in verified["items"] if i["status"] == "recommended"} == set(
@@ -643,11 +700,14 @@ def test_status_preserving_manual_context_reviews_are_recorded(review_contexts, 
     sid = "skill:typesafe-ai"
     rid = "deterministic-before-jev"
     contents = {sid: "# A changed context\n\n" + PASSAGES[sid]["text"]}
+    neutral = {key: "An observed neutral page." for key in ALL_CONTEXTS if key != sid}
+    review_contexts(neutral, artifacts(neutral), {key: decisions(key) for key in neutral})
+    contents.update(neutral)
     evidence = artifacts(contents)
     unknown = derive_practices(contents, evidence, None)
     assert items(unknown)[rid]["status"] == "unknown"
     scoped = decisions(sid, rejected=[rid]) if verdict == "rejected" else decisions(sid)
-    review_contexts(contents, evidence, {sid: scoped})
+    review_contexts({sid: contents[sid]}, evidence, {sid: scoped})
     reviewed = derive_practices(contents, evidence, unknown)
     assert items(reviewed)[rid]["status"] == "unknown"
     events = semantic_events({"practices": unknown}, {"practices": reviewed}, "2026-10-02")

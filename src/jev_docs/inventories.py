@@ -140,7 +140,7 @@ _UNVERSIONED_LIMITATION_INTERPRETATIONS = {
     ),
     "contradictory-instructions-and-criteria": (
         "a00dd83ac4f0c83ff8ee7a8c86794e6bceedd624a5b261495f67a1ad554b08db",
-        "Instructions and criteria that ask for different things degrade answers. Treat the criteria as an extension of the instruction and keep both aligned and plainly worded.",
+        "If instructions and criteria ask for different things, Jev may misread the question. Treat the criteria as an extension of the instruction and keep both aligned and plainly worded.",
     ),
     "choice-option-order": (
         "dbcf6117f0673f21c5c2c032aa0b8fba12679dc435879721eee9725ebe6d9265",

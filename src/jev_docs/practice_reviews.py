@@ -53,7 +53,6 @@ REVIEWED_PRACTICE_CONTEXTS = {
             "source_sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
             "source_url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
             "verdicts": {
-                "candidate-must-be-present": "supported",
                 "deterministic-before-jev": "supported",
                 "narrow-coherent-questions": "supported",
                 "state-only-relevant-context": "supported",
@@ -158,11 +157,16 @@ REVIEWED_PRACTICE_CONTEXTS = {
         },
     },
     "docs:primitives/choice": {
+        "80624304a97bdac2632ad892cf1db58c0ab47aaaaf0928cb55f271444bdb5367": {
+            "source_sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+            "source_url": "https://docs.typesafe.ai/primitives/choice.md",
+            "verdicts": {"candidate-must-be-present": "supported"},
+        },
         "5c781384cbda147d890a7fe39c1e8dd6d26185de7bf132f5385e568b5321bfa0": {
             "source_sha256": "ae9c49b815ee30b28ed851e22b63041130fba50ae41368d41a5d80b571f383bb",
             "source_url": "https://docs.typesafe.ai/primitives/choice.md",
             "verdicts": {"candidate-must-be-present": "non_conflicting"},
-        }
+        },
     },
     "docs:primitives/noul": {
         "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c": {

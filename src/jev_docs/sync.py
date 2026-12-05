@@ -531,7 +531,7 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
     {
         "id": "batch-independent-questions",
         "category": "batching",
-        "summary": "Put all the questions a decision may need about one state into a single request; they are evaluated in parallel, and code decides afterwards which answers are relevant.",
+        "summary": "Batch independent questions about the same state when their inputs are already known. They run in parallel; code decides which answers matter.",
         "claims": [
             (
                 "1303df2e626747979b45ff9bfc72bbfd9bddb064e350892fc794f78b095f3f43",
@@ -663,14 +663,18 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
     {
         "id": "candidate-must-be-present",
         "category": "question-design",
-        "summary": "Answers are constrained to the options you supply: the model returns a probability distribution over them and cannot return a value outside them, so the right answer must be among the candidates.",
+        "summary": "For a Choice, include the intended answer among the options. The model can assign probabilities to the supplied candidates, but it cannot select an omitted one.",
         "claims": [
             (
-                "3ac4b78d6fa0e9167783ac6e17c7f61a87189b9a0bc5ad8ca75b462478a1be08",
-                "Because every output is constrained to the supplied options, the model returns a full probability distribution over those options rather than inventing a value outside the schema.",
+                "207f5515d4b1a6823a65c929e20d928ac3f9710f87cccb88a72591d5b4f2fbec",
+                "Use a Choice when the answer is one of a fixed set of options.",
+            ),
+            (
+                "a082439ca13f4fae600cabf795c1284751e7dfd84c5e0f5631f95b77017e7f90",
+                "The model also returns a probability for every option in probabilities, and a confidence value for the selected option.",
             ),
         ],
-        "sources": ["docs:concepts/how-to-build-with-system-one"],
+        "sources": ["docs:primitives/choice"],
     },
     {
         "id": "choice-null-case-companion-noul",
@@ -707,11 +711,19 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
     {
         "id": "noul-starting-thresholds",
         "category": "thresholds",
-        "summary": "For a Noul, start at 0.7 for yes and 0.3 for no, then move a threshold according to the cost of a false yes or a missed yes; do not fit thresholds closely to a handful of test cases.",
+        "summary": "For a Noul, 0.7 for yes and 0.3 for no are starting thresholds, not defaults. Give the middle band a separate outcome when using both; a yes-only decision may need just one cutoff. Adjust for the cost of being wrong, not a handful of test cases.",
         "claims": [
             (
                 "5430ab5b6d74eb4e66c235cdef055504dc1c373fc64ab6f314dea663d4ef3f0a",
                 "A good starting point is 0.7 for yes and 0.3 for no.",
+            ),
+            (
+                "5430ab5b6d74eb4e66c235cdef055504dc1c373fc64ab6f314dea663d4ef3f0a",
+                "Often you only care whether the answer is yes, and 0.7 is the only threshold you need.",
+            ),
+            (
+                "5430ab5b6d74eb4e66c235cdef055504dc1c373fc64ab6f314dea663d4ef3f0a",
+                "Values between 0.3 and 0.7 can go to a person rather than either code path.",
             ),
             (
                 "5430ab5b6d74eb4e66c235cdef055504dc1c373fc64ab6f314dea663d4ef3f0a",
@@ -743,8 +755,20 @@ PRACTICE_RULES: tuple[dict[str, Any], ...] = (
     {
         "id": "test-representative-and-held-out-cases",
         "category": "verification",
-        "summary": "Test questions against representative, hard and negative cases, read individual answers rather than only aggregates, and check each change on cases that were not used for tuning.",
+        "summary": "Before live API evaluation, get the user's permission and an experimentation budget. Disclose what data will be sent, flag personal or private data, and explain that their API key will be used. Test representative, hard and negative cases, inspect individual answers, and check changes on cases held out from tuning.",
         "claims": [
+            (
+                "7a25d3e3222666b90f21a80ebc4f7b201044d2cff40d91fbcc563ff61b350d82",
+                "Ask the user for permission first.",
+            ),
+            (
+                "7a25d3e3222666b90f21a80ebc4f7b201044d2cff40d91fbcc563ff61b350d82",
+                "Get a budget for experimentation",
+            ),
+            (
+                "7a25d3e3222666b90f21a80ebc4f7b201044d2cff40d91fbcc563ff61b350d82",
+                "disclose what data will be sent (point out any personal or private data), and say that their TYPESAFE_API_KEY will be used.",
+            ),
             (
                 "a88bc43918922a386a80e910330ff0a0517226fccc0be1a74a9c6a3016e6be21",
                 'Start with a few representative cases, plus hard ones and some whose answer is "no" or "nothing fits".',
@@ -2147,6 +2171,36 @@ def semantic_events(
         }
     )
     practice_rule_sources = {rule["id"]: rule["sources"] for rule in PRACTICE_RULES}
+
+    def retained_sources(state):
+        # A source dropped from every rule still has a retained fetch record.
+        return {
+            row["source_id"]: (row.get("sha256"), row.get("fetch_url"))
+            for row in state.get("sources", {}).get("artifacts", [])
+        }
+
+    old_retained = retained_sources(old_state)
+    new_retained = retained_sources(new_state)
+
+    def review_observations(state, item):
+        hashes = state["practices"].get("source_observations", {})
+        return {
+            row["source_id"]: (row.get("sha256"), row.get("url"))
+            if row.get("sha256") == hashes.get(row["source_id"])
+            else (None, None)
+            for row in item["evidence_reviews"]
+        }
+
+    def same_review_sources(old_item, new_item):
+        prior = review_observations(old_state, old_item)
+        current = review_observations(new_state, new_item)
+        for sid in prior.keys() | current.keys():
+            before = prior.get(sid, old_retained.get(sid))
+            after = current.get(sid, new_retained.get(sid))
+            if not before or not all(before) or before != after:
+                return False
+        return True
+
     for name, (category, key_mode) in specs.items():
         if (
             name in {"model-limitations", "cookbooks", "evaluation-tool"}
@@ -2190,23 +2244,13 @@ def semantic_events(
                 and old_state.get(name, {}).get("evidence_policy") == PRACTICE_EVIDENCE_POLICY
                 and new_state.get(name, {}).get("evidence_policy") == PRACTICE_EVIDENCE_POLICY
                 and old_items[entity_key].get("evidence_reviews")
-                and old_items[entity_key].get("summary") == new_items[entity_key].get("summary")
-                and old_items[entity_key].get("evidence_reviews")
-                != new_items[entity_key].get("evidence_reviews")
-                and {
-                    row["source_id"]: row.get("url")
-                    for row in old_items[entity_key]["evidence_reviews"]
-                }
-                == {
-                    row["source_id"]: row.get("url")
-                    for row in new_items[entity_key].get("evidence_reviews", [])
-                }
-                and practice_rule_sources.get(entity_key)
-                and all(
-                    old_state[name].get("source_observations", {}).get(sid)
-                    == new_state[name].get("source_observations", {}).get(sid)
-                    for sid in practice_rule_sources[entity_key]
+                and new_items[entity_key].get("evidence_reviews")
+                and (
+                    old_items[entity_key]["evidence_reviews"]
+                    != new_items[entity_key]["evidence_reviews"]
+                    or old_items[entity_key].get("summary") != new_items[entity_key].get("summary")
                 )
+                and same_review_sources(old_items[entity_key], new_items[entity_key])
             )
             if practice_review_changed:
                 before_value = {
@@ -3839,7 +3883,8 @@ def _synchronize(
         else []
     )
     if baseline_exists:
-        candidates.extend(semantic_events(old_events_state, state, observed))
+        new_events_state = {**state, "sources": {"artifacts": records.values()}}
+        candidates.extend(semantic_events(old_events_state, new_events_state, observed))
     historical = load_history_events(root / "events")
     new_events = deduplicate_events(
         chain_events(candidates, historical), {event["id"] for event in historical}
