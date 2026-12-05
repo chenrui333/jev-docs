@@ -501,29 +501,29 @@
       "description": "Route banking requests with Jev in a Pydantic AI agent. When Jev's probability for its pick is low, the app asks the customer and offers the routes Jev rated likeliest.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant.md",
-      "observed_at": "2026-12-04T00:58:03.829869Z",
-      "sha256": "4fcb6cf6c02f9bc79bdadddf1b2e990953aa7a0e22bd00ce2d33f100761b782d",
+      "observed_at": "2026-12-04T13:26:47.761349Z",
+      "sha256": "ffb4eeec4ba66f6995ebdfa65b5f2c370cc507515309509d5db1f1a9cee4f372",
       "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Banking assistant",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
+      "upstream_last_modified": "2026-12-04T02:05:52.559Z"
     },
     {
-      "bytes": 16310,
+      "bytes": 16608,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart",
       "description": "Build a Pydantic AI agent that uses Jev as its model. Jev answers each field of the agent's output as a question, with a probability you can act on in code.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart.md",
-      "observed_at": "2026-12-04T00:58:03.829896Z",
-      "sha256": "70808c8cee07e2a933d2e3bdfc1d8e701ce16df2b680270cff2c96f236c08fa5",
+      "observed_at": "2026-12-04T13:26:47.761395Z",
+      "sha256": "0cc7aa50266d24a1560679c6cc2f204cb8b4cc8193be0490032cb0aedf936d03",
       "source_id": "docs:cookbooks/pydantic_ai_quickstart",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Pydantic AI quickstart",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
+      "upstream_last_modified": "2026-12-04T02:05:52.559Z"
     },
     {
       "bytes": 27423,

@@ -1,20 +1,16 @@
 {
   "evidence_policy": "reviewed-contexts-v1",
-  "fingerprint": "9999bd83eddde2434be7b31c40b16e85e1f7fd1c556ccb913c3fa253f735c35f",
+  "fingerprint": "00df25cadacb289d16dad2f9254d6476292abfdd0d518a7fb578ecdcf43c618b",
   "items": [
     {
       "category": "agent-integration",
       "evidence_reviews": [
         {
           "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "review_source": {
-            "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-            "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-          },
           "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
           "source_id": "docs:introduction/coding-agents",
           "url": "https://docs.typesafe.ai/introduction/coding-agents.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -64,46 +60,10 @@
       ],
       "id": "jev-complements-generative-agents",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "excerpt": "Instead, you can use your coding agent as usual to write code that uses Jev to make decisions.",
-          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-          "source_id": "docs:introduction/coding-agents",
-          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-        },
-        {
-          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "excerpt": "Jev is not a drop-in replacement for the LLM behind Claude Code, Cursor, opencode, Copilot, Muse Spark, Grok Bot, or similar tools.",
-          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-          "source_id": "docs:introduction/coding-agents",
-          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-        },
-        {
-          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "excerpt": "It does not generate text, write code, or hold a conversation.",
-          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-          "source_id": "docs:introduction/coding-agents",
-          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-        },
-        {
-          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "excerpt": "It takes a state and a set of typed questions and returns structured answers your code can use directly:",
-          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-          "source_id": "docs:introduction/coding-agents",
-          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-        },
-        {
-          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "excerpt": "Use Jev inside an app or agent you're building — for routing, classification, scoring, guardrails, or any structured decision",
-          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-          "source_id": "docs:introduction/coding-agents",
-          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-        }
-      ],
-      "status": "recommended",
+      "last_changed": "2026-10-23",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
       "summary": "Use coding agents to write software that calls Jev for bounded structured decisions such as routing, classification, scoring and guardrails. Jev does not replace their generative base model or write code or converse."
     },
     {
@@ -111,14 +71,10 @@
       "evidence_reviews": [
         {
           "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "review_source": {
-            "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-            "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-          },
           "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
           "source_id": "docs:introduction/coding-agents",
           "url": "https://docs.typesafe.ai/introduction/coding-agents.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -141,80 +97,28 @@
       ],
       "id": "prefer-typed-decisions-over-prompt-parsing",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "excerpt": "Replace a fragile prompt that asks an LLM to \"return JSON\" with a call that returns typed values by construction.",
-          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-          "source_id": "docs:introduction/coding-agents",
-          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-        },
-        {
-          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
-          "excerpt": "If any of that matches what you're building, the fastest path in is the Quick start, then the primitives reference for the question types.",
-          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
-          "source_id": "docs:introduction/coding-agents",
-          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
-        }
-      ],
-      "status": "recommended",
+      "last_changed": "2026-10-23",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
       "summary": "For decisions expressible as TypeSafe's typed questions, consider replacing fragile generative return-JSON prompts with typed decision calls. This guidance does not cover arbitrary text generation or every JSON task."
     },
     {
       "category": "decision-boundary",
       "evidence_reviews": [
         {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "review_source": {
-            "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-            "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-          },
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
-          "verdict": "supported"
-        }
-      ],
-      "first_seen": "2026-12-04",
-      "first_seen_basis": "observed",
-      "id": "judgments-from-jev-decisions-in-code",
-      "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "Integrations tend to work best when Jev makes the judgments and code decides what to do with them.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "Instead, break the decision into the judgments it depends on, and write the decision itself in code, where it's visible and testable.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Have Jev supply the individual judgments a decision depends on and keep the decision logic itself in code; a question that asks Jev to make the decision is usually at the wrong layer."
-    },
-    {
-      "category": "decision-boundary",
-      "evidence_reviews": [
-        {
           "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "review_source": {
-            "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-            "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-          },
           "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
           "source_id": "docs:concepts/how-to-build-with-system-one",
           "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -250,47 +154,28 @@
       ],
       "id": "deterministic-before-jev",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "Keep deterministic work in code. It is reliable and cheap.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        },
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "so code remains in control while the model handles common-sense judgments over unstructured data.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        },
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "where code owns the workflow and AI handles narrow, structured decisions.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Keep deterministic work and control flow in code, and call Jev only for the narrow judgments over unstructured data that code cannot make."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Keep deterministic rules, calculations, exact lookups, control flow, and side effects in code; use Jev where semantic judgment is needed."
     },
     {
       "category": "question-design",
       "evidence_reviews": [
         {
           "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "review_source": {
-            "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-            "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-          },
           "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
           "source_id": "docs:concepts/how-to-build-with-system-one",
           "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -312,40 +197,35 @@
       ],
       "id": "narrow-coherent-questions",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "Ask the most explicit, narrow, specific, atomic questions you can.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        },
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "Break down complex or ill-defined questions into separate questions that each evaluate one property.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Ask explicit, narrow, atomic questions that each evaluate one property, and split complex or ill-defined questions into separate ones."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Ask narrow, coherent, typed questions with explicit instructions and criteria rather than hiding several judgments in one broad question."
     },
     {
       "category": "batching",
       "evidence_reviews": [
         {
+          "context_sha256": "786ec12c064651ac281697ab8e33ca72d6f6abaeed0f952708877417d1d8eb5c",
+          "sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
+          "source_id": "docs:concepts/state",
+          "url": "https://docs.typesafe.ai/concepts/state.md",
+          "verdict": "unreviewed"
+        },
+        {
           "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
-          "review_source": {
-            "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
-            "url": "https://docs.typesafe.ai/patterns/fan-out.md"
-          },
           "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
           "source_id": "docs:patterns/fan-out",
           "url": "https://docs.typesafe.ai/patterns/fan-out.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -381,51 +261,28 @@
       ],
       "id": "batch-independent-questions",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
-          "excerpt": "we recommend putting all of the questions your system needs in a single request, and then using code to decide what is relevant after the fact.",
-          "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
-          "source_id": "docs:patterns/fan-out",
-          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
-        },
-        {
-          "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
-          "excerpt": "All questions are evaluated in parallel, so adding more questions usually has little effect on response time.",
-          "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
-          "source_id": "docs:patterns/fan-out",
-          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Put all the questions a decision may need about one state into a single request; they are evaluated in parallel, and code decides afterwards which answers are relevant."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Ask independent questions over the same state together so the model can evaluate them in parallel and code can compose the answers."
     },
     {
       "category": "batching",
       "evidence_reviews": [
         {
           "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
-          "review_source": {
-            "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
-            "url": "https://docs.typesafe.ai/patterns/fan-out.md"
-          },
           "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
           "source_id": "docs:patterns/fan-out",
           "url": "https://docs.typesafe.ai/patterns/fan-out.md",
-          "verdict": "non_conflicting"
+          "verdict": "unreviewed"
         },
         {
           "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "review_source": {
-            "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-            "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-          },
           "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
           "source_id": "skill:typesafe-ai",
           "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
-          "verdict": "rejected"
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -461,58 +318,21 @@
       "summary": "Speculative questions are acceptable in a batch, but their premises must be stated explicitly and code must decide which answers are relevant."
     },
     {
-      "category": "batching",
-      "evidence_reviews": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "review_source": {
-            "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-            "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-          },
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
-          "verdict": "supported"
-        }
-      ],
-      "first_seen": "2026-12-04",
-      "first_seen_basis": "observed",
-      "id": "resolve-speculative-questions-in-code",
-      "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "A question that only matters in some cases can go in the same request as the question that identifies the case.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "The second question doesn't need an \"if\" clause, because code handles the condition.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Ask a question that only matters in some cases in the same request as the question that identifies the case, and let code read it only when it applies; upstream says such a question needs no conditional clause."
-    },
-    {
       "category": "confidence",
       "evidence_reviews": [
         {
           "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "review_source": {
-            "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-            "url": "https://docs.typesafe.ai/confidence.md"
-          },
           "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
           "source_id": "docs:confidence",
           "url": "https://docs.typesafe.ai/confidence.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -534,94 +354,28 @@
       ],
       "id": "choice-confidence-concentration",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "Confidence measures how concentrated the answer's probabilities are, which is different from the probability that the selected answer is correct.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        },
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "For a Choice question with a fixed number of options, confidence is a transformation of the top probability, so checking both adds no independent evidence.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Confidence measures how concentrated an answer's probabilities are, not the probability that the selected answer is correct; for a Choice with a fixed number of options it is a transformation of the top probability."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Choice confidence summarizes concentration of the competing option probabilities; it is not a guarantee that the selected answer is correct."
     },
     {
       "category": "confidence",
       "evidence_reviews": [
         {
           "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "review_source": {
-            "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-            "url": "https://docs.typesafe.ai/confidence.md"
-          },
           "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
           "source_id": "docs:confidence",
           "url": "https://docs.typesafe.ai/confidence.md",
-          "verdict": "supported"
-        }
-      ],
-      "first_seen": "2026-12-04",
-      "first_seen_basis": "observed",
-      "id": "threshold-probability-not-confidence",
-      "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "For a Noul, the value itself.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
+          "verdict": "unreviewed"
         },
         {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "For a Choice, the probability of the option your code will act on.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        },
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "For a Score whose decision depends on one level, that level's probability.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        },
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "Check confidence first when your code needs to know whether a Score answer is clear enough to act on at all.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Put action thresholds on the probability of the answer the code will act on (a Noul's value, the chosen Choice option's probability, or the deciding Score level's probability) rather than on confidence; check confidence first to see whether a Score answer is clear enough to act on at all."
-    },
-    {
-      "category": "confidence",
-      "evidence_reviews": [
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "review_source": {
-            "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-            "url": "https://docs.typesafe.ai/confidence.md"
-          },
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md",
-          "verdict": "supported"
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -664,54 +418,28 @@
       ],
       "id": "confidence-is-not-permission",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "Where you draw those boundaries depends on the stakes.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        },
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "Your code encodes the risk tolerance.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        },
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "Depending on context, you might ask the user to confirm, flag for review, or gather more information before acting.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        },
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "Route to a human, request clarification, or fall back to a different system.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Certainty informs but does not grant permission to act: keep explicit code paths for acting automatically, proceeding with caution and not acting, with boundaries set by the stakes of each action."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Confidence is an uncertainty signal. Keep the permission to act, review, or escalate explicit in application code."
     },
     {
       "category": "primitives",
       "evidence_reviews": [
         {
           "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "review_source": {
-            "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-            "url": "https://docs.typesafe.ai/primitives/noul.md"
-          },
           "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
           "source_id": "docs:primitives/noul",
           "url": "https://docs.typesafe.ai/primitives/noul.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -747,47 +475,28 @@
       ],
       "id": "noul-is-yes-probability",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "excerpt": "It is the probability that the answer is yes.",
-          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-          "source_id": "docs:primitives/noul",
-          "url": "https://docs.typesafe.ai/primitives/noul.md"
-        },
-        {
-          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "excerpt": "If the question is really about degree, the value does not measure the degree.",
-          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-          "source_id": "docs:primitives/noul",
-          "url": "https://docs.typesafe.ai/primitives/noul.md"
-        },
-        {
-          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "excerpt": "A value near 0.5 means the model gives yes and no similar probability.",
-          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-          "source_id": "docs:primitives/noul",
-          "url": "https://docs.typesafe.ai/primitives/noul.md"
-        }
-      ],
-      "status": "recommended",
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
       "summary": "A Noul value is the probability that a yes/no proposition is true; a value near 0.5 means uncertainty between yes and no, not medium intensity."
     },
     {
       "category": "question-design",
       "evidence_reviews": [
         {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "review_source": {
-            "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-            "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-          },
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
-          "verdict": "supported"
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "80624304a97bdac2632ad892cf1db58c0ab47aaaaf0928cb55f271444bdb5367",
+          "sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+          "source_id": "docs:primitives/choice",
+          "url": "https://docs.typesafe.ai/primitives/choice.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -809,73 +518,28 @@
       ],
       "id": "candidate-must-be-present",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "Because every output is constrained to the supplied options, the model returns a full probability distribution over those options rather than inventing a value outside the schema.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Answers are constrained to the options you supply: the model returns a probability distribution over them and cannot return a value outside them, so the right answer must be among the candidates."
-    },
-    {
-      "category": "question-design",
-      "evidence_reviews": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "review_source": {
-            "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-            "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-          },
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
-          "verdict": "supported"
-        }
-      ],
-      "first_seen": "2026-12-04",
-      "first_seen_basis": "observed",
-      "id": "choice-null-case-companion-noul",
-      "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "A Box always returns a location and a Choice always picks an option, even when nothing fits.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "As of Jev 1.14, this companion Noul usually works better than a \"none of the above\" option.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "A Choice always picks an option and a Box always returns a location, even when nothing fits; ask a companion Noul in the same request whether anything fits. Upstream says that, as of Jev 1.14, this usually works better than a `none of the above` option."
+      "last_changed": "2026-10-20",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Candidate selection questions can only select a value that is actually present in the candidate state or criteria."
     },
     {
       "category": "thresholds",
       "evidence_reviews": [
         {
           "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "review_source": {
-            "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-            "url": "https://docs.typesafe.ai/confidence.md"
-          },
           "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
           "source_id": "docs:confidence",
           "url": "https://docs.typesafe.ai/confidence.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -911,87 +575,28 @@
       ],
       "id": "domain-calibrated-thresholds",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "A threshold is not one number.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        },
-        {
-          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
-          "excerpt": "Different actions within the same system should use different thresholds depending on the consequences of getting it wrong.",
-          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
-          "source_id": "docs:confidence",
-          "url": "https://docs.typesafe.ai/confidence.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "A threshold is not one number: give different actions different thresholds according to the consequences of acting wrongly."
-    },
-    {
-      "category": "thresholds",
-      "evidence_reviews": [
-        {
-          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "review_source": {
-            "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-            "url": "https://docs.typesafe.ai/primitives/noul.md"
-          },
-          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-          "source_id": "docs:primitives/noul",
-          "url": "https://docs.typesafe.ai/primitives/noul.md",
-          "verdict": "supported"
-        }
-      ],
-      "first_seen": "2026-12-04",
-      "first_seen_basis": "observed",
-      "id": "noul-starting-thresholds",
-      "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "excerpt": "A good starting point is 0.7 for yes and 0.3 for no.",
-          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-          "source_id": "docs:primitives/noul",
-          "url": "https://docs.typesafe.ai/primitives/noul.md"
-        },
-        {
-          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "excerpt": "Where to set it depends on the cost of being wrong.",
-          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-          "source_id": "docs:primitives/noul",
-          "url": "https://docs.typesafe.ai/primitives/noul.md"
-        },
-        {
-          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
-          "excerpt": "Avoid fitting thresholds closely to a handful of test cases.",
-          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
-          "source_id": "docs:primitives/noul",
-          "url": "https://docs.typesafe.ai/primitives/noul.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "For a Noul, start at 0.7 for yes and 0.3 for no, then move a threshold according to the cost of a false yes or a missed yes; do not fit thresholds closely to a handful of test cases."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Choose thresholds from the application's data, model performance, and consequences; do not treat cookbook thresholds as universal defaults."
     },
     {
       "category": "verification",
       "evidence_reviews": [
         {
           "context_sha256": "ebc8d887c556ef62f6ca4afe5fbf5614f6e2bd3f7f2f5f18a4028d69391509bc",
-          "review_source": {
-            "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
-            "url": "https://docs.typesafe.ai/concepts/system-one.md"
-          },
           "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
           "source_id": "docs:concepts/system-one",
           "url": "https://docs.typesafe.ai/concepts/system-one.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
+          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
+          "source_id": "skill:typesafe-ai",
+          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -1014,98 +619,28 @@
       ],
       "id": "typed-output-is-not-truth",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "ebc8d887c556ef62f6ca4afe5fbf5614f6e2bd3f7f2f5f18a4028d69391509bc",
-          "excerpt": "Calibration is measured across groups of predictions; it does not guarantee that an individual answer is correct.",
-          "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
-          "source_id": "docs:concepts/system-one",
-          "url": "https://docs.typesafe.ai/concepts/system-one.md"
-        },
-        {
-          "context_sha256": "ebc8d887c556ef62f6ca4afe5fbf5614f6e2bd3f7f2f5f18a4028d69391509bc",
-          "excerpt": "Because System One models return typed, constrained outputs rather than free-form text, your code can inspect and combine its answers into predictable workflows.",
-          "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
-          "source_id": "docs:concepts/system-one",
-          "url": "https://docs.typesafe.ai/concepts/system-one.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Typed, constrained output fixes the shape of an answer, not its correctness: calibration is measured across groups of predictions and does not guarantee an individual answer."
-    },
-    {
-      "category": "verification",
-      "evidence_reviews": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "review_source": {
-            "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-            "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-          },
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
-          "verdict": "supported"
-        }
-      ],
-      "first_seen": "2026-12-04",
-      "first_seen_basis": "observed",
-      "id": "test-representative-and-held-out-cases",
-      "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "Start with a few representative cases, plus hard ones and some whose answer is \"no\" or \"nothing fits\".",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "Read individual answers, not only aggregates.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "Check each change against cases you didn't use while tuning.",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Test questions against representative, hard and negative cases, read individual answers rather than only aggregates, and check each change on cases that were not used for tuning."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "Typed output guarantees interface shape, not truth; test representative cases and resulting application behavior."
     },
     {
       "category": "state",
       "evidence_reviews": [
         {
           "context_sha256": "786ec12c064651ac281697ab8e33ca72d6f6abaeed0f952708877417d1d8eb5c",
-          "review_source": {
-            "sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
-            "url": "https://docs.typesafe.ai/concepts/state.md"
-          },
           "sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
           "source_id": "docs:concepts/state",
           "url": "https://docs.typesafe.ai/concepts/state.md",
-          "verdict": "non_conflicting"
+          "verdict": "unreviewed"
         },
         {
           "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "review_source": {
-            "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-            "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-          },
           "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
           "source_id": "skill:typesafe-ai",
           "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
-          "verdict": "non_conflicting"
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -1140,65 +675,21 @@
       "summary": "Keep observed application state and inferred model judgments conceptually distinct, and check freshness before applying a result to changed state."
     },
     {
-      "category": "state",
-      "evidence_reviews": [
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "review_source": {
-            "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-            "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-          },
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
-          "verdict": "supported"
-        }
-      ],
-      "first_seen": "2026-12-04",
-      "first_seen_basis": "observed",
-      "id": "state-only-relevant-context",
-      "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "Include only the context relevant to the current questions.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        },
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "This helps the model avoid distractions and context rot.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        },
-        {
-          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
-          "excerpt": "Do not rely on knowledge stored in model weights when current information can come from your own knowledge base.",
-          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
-          "source_id": "docs:concepts/how-to-build-with-system-one",
-          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "Send only the context the current questions need: irrelevant state distracts the model, and current facts should come from your own data rather than from model weights."
-    },
-    {
       "category": "verification",
       "evidence_reviews": [
         {
           "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "review_source": {
-            "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-            "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-          },
           "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
           "source_id": "skill:typesafe-ai",
           "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md",
-          "verdict": "supported"
+          "verdict": "unreviewed"
+        },
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
+          "verdict": "unreviewed"
         }
       ],
       "first_seen": null,
@@ -1227,58 +718,15 @@
       ],
       "id": "diagnose-failure-layers",
       "interpretation": "Repository interpretation supported by literal claims and manually reviewed complete source contexts; not an upstream quote.",
-      "last_changed": "2026-12-04",
-      "last_verified": "2026-12-04",
-      "sources": [
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "Check these, in this order:",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "the payload as actually sent;",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "the state, against the human test;",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "the options and candidates: is the right answer among them?",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "the scope of the questions: can each one be broken down into smaller judgments?",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        },
-        {
-          "context_sha256": "7e8c7d3655b053ee29801b62c5b65550d85fb1294fdcc683a44466b0e19943d3",
-          "excerpt": "When a call to the API fails, surface it as an error, not as an answer;",
-          "sha256": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724",
-          "source_id": "skill:typesafe-ai",
-          "url": "https://raw.githubusercontent.com/typesafe-ai/skills/302eea662c54bca6730873fe245bec1d69ebc23d/skills/typesafe-ai/SKILL.md"
-        }
-      ],
-      "status": "recommended",
-      "summary": "When an answer looks wrong, check in order the payload actually sent, the state, the options and candidates, the scope of the questions, and only then the wording; surface a failed API call as an error, never as an answer."
+      "last_changed": "2026-10-21",
+      "last_verified": "2026-10-18",
+      "sources": [],
+      "status": "unknown",
+      "summary": "For failures, inspect the exact state, questions, candidates, answers, composition, and observed outcome; separate evidence, model, code, and service failures."
     }
   ],
-  "observed_at": "2026-12-04T01:08:58.893165Z",
-  "review_policy_sha256": "9cd78f6e539dd59a004cc9de5f46a5e62fd2080baa3ffdb11691417c8a107c81",
+  "observed_at": "2026-11-23T23:55:08.487400Z",
+  "review_policy_sha256": "08b70b0e4c0032e8511d3efbc2f4ab8c88b590c13e6bc2cf60ed2c24161f84d7",
   "schema_version": 1,
   "source_observations": {
     "docs:concepts/how-to-build-with-system-one": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
@@ -1287,6 +735,7 @@
     "docs:confidence": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
     "docs:introduction/coding-agents": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
     "docs:patterns/fan-out": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+    "docs:primitives/choice": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
     "docs:primitives/noul": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
     "skill:typesafe-ai": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724"
   },

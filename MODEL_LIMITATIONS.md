@@ -112,7 +112,7 @@ Repository interpretation (repository-interpretation): Encoded numeric values ar
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): State is not treated as hostile, so injected instructions or self-serving text can move an answer. Be explicit in the criteria and test the integration before wide deployment.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#adversarial-content)
 
@@ -120,7 +120,7 @@ Repository interpretation (repository-interpretation): State is not treated as h
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Option order can affect a Choice, with a lean toward the first option. Reorder the options and check that the answer stays the same.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#choice-option-order)
 
@@ -128,7 +128,7 @@ Repository interpretation (repository-interpretation): Option order can affect a
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Instructions and criteria that ask for different things degrade answers. Treat the criteria as an extension of the instruction and keep both aligned and plainly worded.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#contradictory-instructions-and-criteria)
 
@@ -136,7 +136,7 @@ Repository interpretation (repository-interpretation): Instructions and criteria
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Counting is unreliable and degrades as the counted thing grows. Count in code, or ask one question per candidate and total the answers in code.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#counting)
 
@@ -144,7 +144,7 @@ Repository interpretation (repository-interpretation): Counting is unreliable an
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Dates are read as text, not as ordered quantities. Have the model extract date parts as bounded choices, then do ordering, durations and windows in code.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#date-and-time-comparison)
 
@@ -152,7 +152,7 @@ Repository interpretation (repository-interpretation): Dates are read as text, n
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Jev is not trained to generate text. For bounded extraction, produce candidates with code or a generative model and let a Choice pick among them.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#generation)
 
@@ -160,7 +160,7 @@ Repository interpretation (repository-interpretation): Jev is not trained to gen
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Nested reasoning and double negation reduce reliability. Ask directly about explicitly named state fields.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#indirection)
 
@@ -168,7 +168,7 @@ Repository interpretation (repository-interpretation): Nested reasoning and doub
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Accuracy falls as unrelated content grows, and wrong answers become harder to trace. Retrieve and filter in code first, or filter for relevance with a Noul.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#large-state-full-of-irrelevant-detail)
 
@@ -176,7 +176,7 @@ Repository interpretation (repository-interpretation): Accuracy falls as unrelat
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Questions are answered as written, not as intended. State the exact condition, put boundary cases in the criteria, and split unavoidable interpretation into literal questions combined in code.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#literal-reading)
 
@@ -184,7 +184,7 @@ Repository interpretation (repository-interpretation): Questions are answered as
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Reserve the model for semantic judgments; implement numerical operations programmatically.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#math-and-numbers)
 
@@ -192,7 +192,7 @@ Repository interpretation (repository-interpretation): Reserve the model for sem
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): A Score can be compared with a threshold, but its levels are not numerically calibrated enough to interpolate an exact magnitude between them.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#math-using-score)
 
@@ -200,6 +200,6 @@ Repository interpretation (repository-interpretation): A Score can be compared w
 
 Status: `documented`. Upstream last reviewed: not stated.
 
-Repository interpretation (repository-interpretation): Numeric encodings such as hex colours or low-level code are weaker inputs than semantic names. Convert in code and pass a computed value or a named bucket.
+Repository interpretation (unknown): Unknown: this section has no reviewed repository interpretation. Consult the official evidence.
 
 [Official evidence](https://docs.typesafe.ai/model-jaggedness.md#numeric-representations)
