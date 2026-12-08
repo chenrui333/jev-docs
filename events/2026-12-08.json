@@ -1,0 +1,595 @@
+{
+  "date": "2026-12-08",
+  "events": [
+    {
+      "after_sha256": "c8f6bc2167034d1d5c2b4762f6df5c5dbb72bcef0199c0116daa2887dfc84994",
+      "before_sha256": "7aaeb97038ae31f4062f7ca5ea86e77719f06bb724cec55415490f79b08460f7",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/consistency_choice_cookbook",
+      "id": "00d8285cdf07cae158bd288c",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "999e3d08453487754aaa6883",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "c8f6bc2167034d1d5c2b4762f6df5c5dbb72bcef0199c0116daa2887dfc84994",
+          "source_id": "docs:cookbooks/consistency_choice_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/consistency_choice_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/consistency_choice_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "3b779e16085b9a78bc447909bb24dab7ce8a2568d852e99d747e5a35d92d7d70",
+      "before_sha256": "d6930477187fe3ebaa3f86ba238ab146cfaa3e7d93055c800067bf6fdb7e6b61",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/citation_check",
+      "id": "0b5f5f4481447593cf81819f",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "7a81c64bc1ce37694fde42a7",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3b779e16085b9a78bc447909bb24dab7ce8a2568d852e99d747e5a35d92d7d70",
+          "source_id": "docs:cookbooks/citation_check",
+          "url": "https://docs.typesafe.ai/cookbooks/citation_check"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/citation_check modified in successful discovery."
+    },
+    {
+      "after_sha256": "b477e90727b7a7774028266571d5deef4a97923b374985fc92fa30180f2e719c",
+      "before_sha256": "64d51c46e6d9d645448f9f712a33dd7370df1c867b0200eace13b4abb8bd0eef",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/semantic_find",
+      "id": "1ee5477525e639768f9f581f",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "a62e42774cb1adf820504482",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "b477e90727b7a7774028266571d5deef4a97923b374985fc92fa30180f2e719c",
+          "source_id": "docs:cookbooks/semantic_find",
+          "url": "https://docs.typesafe.ai/cookbooks/semantic_find"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/semantic_find modified in successful discovery."
+    },
+    {
+      "after_sha256": "7191512f0cd34f4c6d8443a347f8d6e68611954d0a1d73f72387f3bb83783c27",
+      "before_sha256": "a0897db9217f0d6c372a573fea41f9d1b0dbeac867d59443c9e7f39324869308",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/consistency_noul_cookbook",
+      "id": "2ab24e699d9e417a6fc6061d",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "bd8c6be760741973d3ae8527",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7191512f0cd34f4c6d8443a347f8d6e68611954d0a1d73f72387f3bb83783c27",
+          "source_id": "docs:cookbooks/consistency_noul_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/consistency_noul_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/consistency_noul_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "5e89d559302bc8319f0551e038b064dfea9ef44eba8174db4cfb09319747efe6",
+      "before_sha256": "5eed0f57260d9fe1a03b50dae2a7ae65dd62b962a4c1f0569f9174a7fcf15cf4",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/cart_from_primitives",
+      "id": "2ac687b38cb6340778c93837",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "7b20b9e32e54c4ee5da2594c",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5e89d559302bc8319f0551e038b064dfea9ef44eba8174db4cfb09319747efe6",
+          "source_id": "docs:cookbooks/cart_from_primitives",
+          "url": "https://docs.typesafe.ai/cookbooks/cart_from_primitives"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/cart_from_primitives modified in successful discovery."
+    },
+    {
+      "after_sha256": "2d3da71704a6b006bf2f7d9bf7a83136799e5926d2cc58016c7cd8c9bfc3d599",
+      "before_sha256": "955bbf0475920ad671afd890d686778213f4b16021fd381ccc1e0fc10b27266c",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/langchain_safety_gate",
+      "id": "306fcf32d157bcde03e94193",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "2ad5a14311c01bcfa4cf6f74",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "2d3da71704a6b006bf2f7d9bf7a83136799e5926d2cc58016c7cd8c9bfc3d599",
+          "source_id": "docs:cookbooks/langchain_safety_gate",
+          "url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/langchain_safety_gate modified in successful discovery."
+    },
+    {
+      "after_sha256": "3234fb964a7633989823a36c1b5c5e904d77d95fc3a77bd2bd85774a16274119",
+      "before_sha256": "64d42544f1a81a575ee777c736de48bc06e62bdbf6a65ec7064152e484210146",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/infinite_cardinality_choice",
+      "id": "3c60b47d0de2dea4c387e2c2",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "d1b329c60a30bb724aff1b3a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3234fb964a7633989823a36c1b5c5e904d77d95fc3a77bd2bd85774a16274119",
+          "source_id": "docs:cookbooks/infinite_cardinality_choice",
+          "url": "https://docs.typesafe.ai/cookbooks/infinite_cardinality_choice"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/infinite_cardinality_choice modified in successful discovery."
+    },
+    {
+      "after_sha256": "13a859507c58f6518747ad426ad716005d6cf17ef02ba89e282192c273f21c3e",
+      "before_sha256": "ce769455ba28bfca1cd05338a768601fd628cd6acec52eb8cca0bd13a29b2ac8",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/autoresearch_feature_discovery",
+      "id": "3d4016e42bdb2a82e65a5235",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "091b876526c19e9d3acc2055",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "13a859507c58f6518747ad426ad716005d6cf17ef02ba89e282192c273f21c3e",
+          "source_id": "docs:cookbooks/autoresearch_feature_discovery",
+          "url": "https://docs.typesafe.ai/cookbooks/autoresearch_feature_discovery"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/autoresearch_feature_discovery modified in successful discovery."
+    },
+    {
+      "after_sha256": "c8ca790cf2a31ba98845373a83bdbbe4ad3df32347def1cfcb18ebc96d78a1df",
+      "before_sha256": "1eecf602c001feb2ffd4f450598e367176697caf6607da197792824c3cf573a6",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/classifying_rag_passages",
+      "id": "409def9a026f2e2b58818199",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "ff5fba1920d7366f59559d84",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "c8ca790cf2a31ba98845373a83bdbbe4ad3df32347def1cfcb18ebc96d78a1df",
+          "source_id": "docs:cookbooks/classifying_rag_passages",
+          "url": "https://docs.typesafe.ai/cookbooks/classifying_rag_passages"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/classifying_rag_passages modified in successful discovery."
+    },
+    {
+      "after_sha256": "486e0b20ec16ba9ab3910b489f45602cc0318af466a2d6456a895a920fde0266",
+      "before_sha256": "ffb4eeec4ba66f6995ebdfa65b5f2c370cc507515309509d5db1f1a9cee4f372",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pydantic_ai_banking_assistant",
+      "id": "48394641df46d7e79760643a",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "846f3051cb319326eb7eb502",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "486e0b20ec16ba9ab3910b489f45602cc0318af466a2d6456a895a920fde0266",
+          "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_banking_assistant modified in successful discovery."
+    },
+    {
+      "after_sha256": "43aef317a4e6356816ef667d45bdda087595dac9a1b3dc99669cc1f681bba033",
+      "before_sha256": "88f552274535592e3b8a4c6449ff093f0fc13d1ed713d054d341e7cb5a97ec41",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/twitch_chat_filter",
+      "id": "51f4a1845ee84a3b31c1f547",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "7877d81c1890c45dd924724f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "43aef317a4e6356816ef667d45bdda087595dac9a1b3dc99669cc1f681bba033",
+          "source_id": "docs:cookbooks/twitch_chat_filter",
+          "url": "https://docs.typesafe.ai/cookbooks/twitch_chat_filter"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/twitch_chat_filter modified in successful discovery."
+    },
+    {
+      "after_sha256": "73dcbf705006969a2488a1ed36b87c5dc55b431032a74f21bf2d6b1842a55ff3",
+      "before_sha256": "447126de767663311f27fb6cbd654b4b00add9e2ad6a4a70faa7b048397e3721",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/rerank_typesafe",
+      "id": "5bb0b9510b6726afade66637",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "cd6a96c27f39c16a88b92937",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "73dcbf705006969a2488a1ed36b87c5dc55b431032a74f21bf2d6b1842a55ff3",
+          "source_id": "docs:cookbooks/rerank_typesafe",
+          "url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/rerank_typesafe modified in successful discovery."
+    },
+    {
+      "after_sha256": "a3395bfec3dbb361be23e6eb000585391bd0d177005c0818f1b303213ccd492e",
+      "before_sha256": "af33539cc8d550f101dfd34e8deb156d87de95054dddba5b663672705dc8d9ee",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/date_extraction_cookbook",
+      "id": "73c632eeba372685c78773fd",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "2c4713f302a39221c6ba011a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a3395bfec3dbb361be23e6eb000585391bd0d177005c0818f1b303213ccd492e",
+          "source_id": "docs:cookbooks/date_extraction_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/date_extraction_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/date_extraction_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "cf7789a9946574221fb37e7b40c078b82a61ea39501433ad94197b23d7713d53",
+      "before_sha256": "b22c2c30869ad6771fb140c379131086c7d7bd4e88d02f4365e845b48b02fcc3",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/function_calling",
+      "id": "7e77a8c88a7d496b413764e4",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "37ab315d5b8a47830134f2fe",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "cf7789a9946574221fb37e7b40c078b82a61ea39501433ad94197b23d7713d53",
+          "source_id": "docs:cookbooks/function_calling",
+          "url": "https://docs.typesafe.ai/cookbooks/function_calling"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/function_calling modified in successful discovery."
+    },
+    {
+      "after_sha256": "fa5a4f6ecdccf40563d4e8662b1ebea3279e1fa91a1f98e1d73580766aed4d0c",
+      "before_sha256": "0cc7aa50266d24a1560679c6cc2f204cb8b4cc8193be0490032cb0aedf936d03",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pydantic_ai_quickstart",
+      "id": "7ea5d9cb78fb85eeab3b5a13",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "80f8e09474c403774427e166",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "fa5a4f6ecdccf40563d4e8662b1ebea3279e1fa91a1f98e1d73580766aed4d0c",
+          "source_id": "docs:cookbooks/pydantic_ai_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_quickstart modified in successful discovery."
+    },
+    {
+      "after_sha256": "3d319b8f77dc6a1df1a1a71ecfac2ceb01eb487040209c3f1f534b841743d833",
+      "before_sha256": "944fe387ffce7efcc509cb209dce68cc05172fc720c082a1e877c8ba4480700f",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/entity_alignment",
+      "id": "855f7cb58309cecb16b0cf5b",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "d6b3f920bc85a5adf9b1b15c",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3d319b8f77dc6a1df1a1a71ecfac2ceb01eb487040209c3f1f534b841743d833",
+          "source_id": "docs:cookbooks/entity_alignment",
+          "url": "https://docs.typesafe.ai/cookbooks/entity_alignment"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/entity_alignment modified in successful discovery."
+    },
+    {
+      "after_sha256": "083a7537de8e2daa1fe21e940d740cb5e43325dd3d2a10a89cef203e2b81c76a",
+      "before_sha256": "4cdbe88591f88b72fbc0ff024f2091608fa51411d17fd44c007ff98db81eed94",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/langchain_quickstart",
+      "id": "85c2ad9df8cd0102ac8ef0b0",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "f0c7543a75011352a8d6999d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "083a7537de8e2daa1fe21e940d740cb5e43325dd3d2a10a89cef203e2b81c76a",
+          "source_id": "docs:cookbooks/langchain_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/langchain_quickstart modified in successful discovery."
+    },
+    {
+      "after_sha256": "f9ae79c148d07fe558a64ecbee3dc2f929a23ec9c5e466d1f5c4418952d3dc22",
+      "before_sha256": "797ff94155c5d24075546d22a336d1869a8d6edb5348ea40c44455f0da8ba394",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/ocr_confidence_bounding_boxes",
+      "id": "8ba9b05b20f4ab2f80917621",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "af253cc0edac4e87430fe7f5",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "f9ae79c148d07fe558a64ecbee3dc2f929a23ec9c5e466d1f5c4418952d3dc22",
+          "source_id": "docs:cookbooks/ocr_confidence_bounding_boxes",
+          "url": "https://docs.typesafe.ai/cookbooks/ocr_confidence_bounding_boxes"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/ocr_confidence_bounding_boxes modified in successful discovery."
+    },
+    {
+      "after_sha256": "75b44b464c73d3f78d49c45ac75db99a9d80a7f3ba036167d95bf1a90634ca0b",
+      "before_sha256": "4b96b8ad4978178362a169cf8ff6d5466375c95ba6191373ccc098234280db3a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/reading_scanned_documents",
+      "id": "97a214cb4ee7e5455ae626a0",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "057119641dcda8ddfb50c35d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "75b44b464c73d3f78d49c45ac75db99a9d80a7f3ba036167d95bf1a90634ca0b",
+          "source_id": "docs:cookbooks/reading_scanned_documents",
+          "url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/reading_scanned_documents modified in successful discovery."
+    },
+    {
+      "after_sha256": "a7b78eb910619952531201a12cacbfc095f58d242d45a00a1bcf8fb87ba53edd",
+      "before_sha256": "4cddffcac16bd5f7e6f30c9c2ed7d188af6c784f3426bcd8e0a993fcbcf70614",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/hierarchical_classification",
+      "id": "9ff345bc36e2841b7e876d4f",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "60b974a9374e32cd495c460e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a7b78eb910619952531201a12cacbfc095f58d242d45a00a1bcf8fb87ba53edd",
+          "source_id": "docs:cookbooks/hierarchical_classification",
+          "url": "https://docs.typesafe.ai/cookbooks/hierarchical_classification"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/hierarchical_classification modified in successful discovery."
+    },
+    {
+      "after_sha256": "a3bd204becf7be37db1fa2279213170977414a98807b01475aae017e81929a17",
+      "before_sha256": "e404b78c0859305f3f655b593c0d123a88f8ecc5518c8e62829a153c72c882c0",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/basic_memory",
+      "id": "a0921a0a950bb2ae87fcff52",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "f717d828ee32f3f75003d1a0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a3bd204becf7be37db1fa2279213170977414a98807b01475aae017e81929a17",
+          "source_id": "docs:cookbooks/basic_memory",
+          "url": "https://docs.typesafe.ai/cookbooks/basic_memory"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/basic_memory modified in successful discovery."
+    },
+    {
+      "after_sha256": "7eceeb1f05c0e7c2f5b94e45ffd88f3a62bb63a3b95896d8044e4b1a2137a595",
+      "before_sha256": "df15d8ad3fc2a09e5bd0c5fbfdf7204af6b6c1fec596c10ebbb1a879182e2090",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/intelliprompter",
+      "id": "a3614437ce2583549a50bda6",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "a630c0488ef573a12d4f4449",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7eceeb1f05c0e7c2f5b94e45ffd88f3a62bb63a3b95896d8044e4b1a2137a595",
+          "source_id": "docs:cookbooks/intelliprompter",
+          "url": "https://docs.typesafe.ai/cookbooks/intelliprompter"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/intelliprompter modified in successful discovery."
+    },
+    {
+      "after_sha256": "ab959379d5c3dbec42b60b6ec29609d317531fae9f23eebc815d1328e2ef9cbd",
+      "before_sha256": "6829934bd833ac57de2285433a58765ef3297aa108f9d4e61ad53dd2076ee187",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/sde_cascade",
+      "id": "af45dcb3bb1e526dd4c65c6c",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "7755a433b1c5caa354994ed8",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "ab959379d5c3dbec42b60b6ec29609d317531fae9f23eebc815d1328e2ef9cbd",
+          "source_id": "docs:cookbooks/sde_cascade",
+          "url": "https://docs.typesafe.ai/cookbooks/sde_cascade"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/sde_cascade modified in successful discovery."
+    },
+    {
+      "after_sha256": "973478110a9715c44d5d93c4351a1def35695628340a101a9236c48da19add96",
+      "before_sha256": "73c586921e0c800deb61f65199a9556466ac05d1ce26c6ab3a895ea97324b91f",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/skill_suggestion",
+      "id": "bac5561255051f97942b60a6",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "1e8365d1adc03fa29f014d60",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "973478110a9715c44d5d93c4351a1def35695628340a101a9236c48da19add96",
+          "source_id": "docs:cookbooks/skill_suggestion",
+          "url": "https://docs.typesafe.ai/cookbooks/skill_suggestion"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/skill_suggestion modified in successful discovery."
+    },
+    {
+      "after_sha256": "43630d3e286306c03c3cd9dc459a1ebc6b4388e16a39f00cb488cff4554bc339",
+      "before_sha256": "b758b0e8fd911dbc52a5b7d6c3cd6f51e31e4afd4dc6a738de3c75f5ec555b86",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/feeder_watch",
+      "id": "bdeaacbb16949adfa77a9d85",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "36e0a90115dabfff49c50665",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "43630d3e286306c03c3cd9dc459a1ebc6b4388e16a39f00cb488cff4554bc339",
+          "source_id": "docs:cookbooks/feeder_watch",
+          "url": "https://docs.typesafe.ai/cookbooks/feeder_watch"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/feeder_watch modified in successful discovery."
+    },
+    {
+      "after_sha256": "ba917d9bd4d85e84df86b3b02688ff41fd48cc23c4b8600ffde4a9eca53452d7",
+      "before_sha256": "e5fc21a8f05368b809c358faea4a9cc384529c632dc49b0ea62f0166e065ccf9",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/llm_guardrails",
+      "id": "cb2d1c5b5ff4f0d79d0dffad",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "b7024dd59dff34eb70595563",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "ba917d9bd4d85e84df86b3b02688ff41fd48cc23c4b8600ffde4a9eca53452d7",
+          "source_id": "docs:cookbooks/llm_guardrails",
+          "url": "https://docs.typesafe.ai/cookbooks/llm_guardrails"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/llm_guardrails modified in successful discovery."
+    },
+    {
+      "after_sha256": "9130ee6d764c5c81d4e408b95084f94c0acdf2a129d48345d8390b4eb97cc46b",
+      "before_sha256": "84a2a35fd0aeb6311ac7f8089cbaffbaea31e96aac564d955652343392a5c123",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/parallel_questions",
+      "id": "d642dce1b6e9237663e734e7",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "a411d665e8d342364042072b",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "9130ee6d764c5c81d4e408b95084f94c0acdf2a129d48345d8390b4eb97cc46b",
+          "source_id": "docs:cookbooks/parallel_questions",
+          "url": "https://docs.typesafe.ai/cookbooks/parallel_questions"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/parallel_questions modified in successful discovery."
+    },
+    {
+      "after_sha256": "9166c238478b7dbded42165d7b50310d9f4154b5a08d5a7e880534dc86e31c81",
+      "before_sha256": "e82e00df8b9a47abc7c1df8a651c9caba94a0724e291fe02b548b4875624b04e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/autoformat",
+      "id": "dced49bb1608b829ec534e14",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "6333c31f02ce48618b56abc7",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "9166c238478b7dbded42165d7b50310d9f4154b5a08d5a7e880534dc86e31c81",
+          "source_id": "docs:cookbooks/autoformat",
+          "url": "https://docs.typesafe.ai/cookbooks/autoformat"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/autoformat modified in successful discovery."
+    },
+    {
+      "after_sha256": "40e2d955cfff72b369859e04d55efdd3db7c02c910e94db974341a24bcc66e73",
+      "before_sha256": "595f2324211d4989c35e28d3fe3fa164fa1ef28360d3192e92ef87ade16dc769",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/classification_using_confidence",
+      "id": "ed1a21e61d5fd7d5f20537b8",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "559903dcafe1127d8e7aa838",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "40e2d955cfff72b369859e04d55efdd3db7c02c910e94db974341a24bcc66e73",
+          "source_id": "docs:cookbooks/classification_using_confidence",
+          "url": "https://docs.typesafe.ai/cookbooks/classification_using_confidence"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/classification_using_confidence modified in successful discovery."
+    },
+    {
+      "after_sha256": "8f27f8a424ae54dafc782a8105190d81cb50cb8ae1ea111860bf593284493903",
+      "before_sha256": "66cf021a52502e01472dbb97f35066e7b6ceef9c901b84d6e32e17821df29df6",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pre_parsed_value_extraction_cookbook",
+      "id": "efa0eb20163514ac42a49b6f",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "a54ea981a349aa826d03ec8f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8f27f8a424ae54dafc782a8105190d81cb50cb8ae1ea111860bf593284493903",
+          "source_id": "docs:cookbooks/pre_parsed_value_extraction_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/pre_parsed_value_extraction_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pre_parsed_value_extraction_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "d1397b6e0fd1353da72842ed25874e2b6972786880ef0a15e48491d104e676c0",
+      "before_sha256": "da642dce78eb1f48c2348d703151268a51a5852a06a5e1236f27e4096709773c",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/verify_llm_outputs",
+      "id": "f515e2c3e0d5e1a9f2086c2a",
+      "observed_at": "2026-12-08T02:01:55.635149Z",
+      "previous_event_id": "06edb6625010a0c86dcec2b2",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d1397b6e0fd1353da72842ed25874e2b6972786880ef0a15e48491d104e676c0",
+          "source_id": "docs:cookbooks/verify_llm_outputs",
+          "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/verify_llm_outputs modified in successful discovery."
+    }
+  ],
+  "schema_version": 1
+}
