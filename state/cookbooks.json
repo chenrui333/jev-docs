@@ -1,5 +1,5 @@
 {
-  "fingerprint": "eb9ca8108d6048614e09692ae394a022b18202c2f92fcdf3a1b10de46b6306e2",
+  "fingerprint": "8752c2ebfa985f6efef0a0e78289a37e1d3744294707830ce8a337b7eaa8b309",
   "items": [
     {
       "category": "extraction",
@@ -220,6 +220,23 @@
       "summary": "Extracts absolute and relative dates by asking Jev for the parts named in a document, then resolving and validating them in code with confidence-based review.",
       "title": "Date extraction",
       "url": "https://docs.typesafe.ai/cookbooks/date_extraction_cookbook"
+    },
+    {
+      "category": null,
+      "discovered": true,
+      "id": "cookbooks/dspy_quickstart",
+      "indexed": false,
+      "level": null,
+      "provenance": [
+        {
+          "sha256": "7b97983e1e80c44adb37a669037989b9262593e82191ac14cf5888b589543562",
+          "source_id": "docs:cookbooks/dspy_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart.md"
+        }
+      ],
+      "summary": "Build a DSPy program that uses Jev as its model. Jev answers each output field of a signature as a question, with a probability you can act on in code.",
+      "title": "DSPy quickstart",
+      "url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart"
     },
     {
       "category": "search-and-matching",
@@ -444,7 +461,7 @@
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "9130ee6d764c5c81d4e408b95084f94c0acdf2a129d48345d8390b4eb97cc46b",
+          "sha256": "baac9ba19b11ea5c7844cfd4ec3862fb45f58609349cc85a0440ff51036afb29",
           "source_id": "docs:cookbooks/parallel_questions",
           "url": "https://docs.typesafe.ai/cookbooks/parallel_questions.md"
         }
@@ -510,6 +527,23 @@
       "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart"
     },
     {
+      "category": null,
+      "discovered": true,
+      "id": "cookbooks/question_tuning",
+      "indexed": false,
+      "level": null,
+      "provenance": [
+        {
+          "sha256": "f2e4ded299122405a4574dc943d48bca3d3435fe6fd412bd33b9f0b2ef232746",
+          "source_id": "docs:cookbooks/question_tuning",
+          "url": "https://docs.typesafe.ai/cookbooks/question_tuning.md"
+        }
+      ],
+      "summary": "Tune a Noul question against your own labels with DSPy, and see how the tuned question compares with splitting it into several questions.",
+      "title": "Question tuning",
+      "url": "https://docs.typesafe.ai/cookbooks/question_tuning"
+    },
+    {
       "category": "image-processing",
       "discovered": true,
       "id": "cookbooks/reading_scanned_documents",
@@ -522,7 +556,7 @@
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "75b44b464c73d3f78d49c45ac75db99a9d80a7f3ba036167d95bf1a90634ca0b",
+          "sha256": "6e2378e1b2c840cf70dbff2a3a7d9576d6d2a96529dbe00549ab086aec818886",
           "source_id": "docs:cookbooks/reading_scanned_documents",
           "url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents.md"
         }
@@ -544,7 +578,7 @@
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "73dcbf705006969a2488a1ed36b87c5dc55b431032a74f21bf2d6b1842a55ff3",
+          "sha256": "72ca9cd2b0519df40b0cd20b546b2246fe9166bb7e71f02bd64160078b03a6ef",
           "source_id": "docs:cookbooks/rerank_typesafe",
           "url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe.md"
         }
@@ -588,7 +622,7 @@
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "b477e90727b7a7774028266571d5deef4a97923b374985fc92fa30180f2e719c",
+          "sha256": "7da3651b7e15b46e36f56e2e88c12337f999a977f17e5d99ceb592bad6a14980",
           "source_id": "docs:cookbooks/semantic_find",
           "url": "https://docs.typesafe.ai/cookbooks/semantic_find.md"
         }
@@ -654,7 +688,7 @@
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "d1397b6e0fd1353da72842ed25874e2b6972786880ef0a15e48491d104e676c0",
+          "sha256": "c712a305a0ab9d389674bbd82a5a6e354cb9941fd16b0847658e515a5cd08043",
           "source_id": "docs:cookbooks/verify_llm_outputs",
           "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs.md"
         }
@@ -664,7 +698,7 @@
       "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs"
     }
   ],
-  "observed_at": "2026-12-08T02:01:54.504184Z",
+  "observed_at": "2026-12-08T23:35:00.319311Z",
   "schema_version": 1,
   "scope": "Official cookbook navigation; index membership and canonical discovery are independent. Descriptions are upstream claims, not independently verified benchmarks."
 }

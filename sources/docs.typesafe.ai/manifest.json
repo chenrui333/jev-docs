@@ -316,6 +316,21 @@
       "upstream_last_modified": "2026-12-07T23:13:19.306Z"
     },
     {
+      "bytes": 17955,
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart",
+      "description": "Build a DSPy program that uses Jev as its model. Jev answers each output field of a signature as a question, with a probability you can act on in code.",
+      "discovered_via": "docs:llms.txt",
+      "fetch_url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart.md",
+      "observed_at": "2026-12-08T23:35:01.650796Z",
+      "sha256": "7b97983e1e80c44adb37a669037989b9262593e82191ac14cf5888b589543562",
+      "source_id": "docs:cookbooks/dspy_quickstart",
+      "source_tag": null,
+      "source_type": "documentation",
+      "title": "DSPy quickstart",
+      "upstream_commit": null,
+      "upstream_last_modified": "2026-12-08T18:22:02.989Z"
+    },
+    {
       "bytes": 25182,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/entity_alignment",
       "description": "Route candidate record pairs from two sources to a merge recommendation, manual review, or no link, using one Score question. Three Noul questions check individual fields. The worked example uses 450 album pairs from Wikidata and MusicBrainz.",
@@ -466,19 +481,19 @@
       "upstream_last_modified": "2026-12-07T23:51:53.947Z"
     },
     {
-      "bytes": 50253,
+      "bytes": 50245,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/parallel_questions",
       "description": "Runs a 13-question regulatory briefing over the GDPR Wikipedia article, showing that batching every question into one TypeSafe call is 12.2x cheaper and 11.8x faster with no change in answers.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/parallel_questions.md",
-      "observed_at": "2026-12-08T02:01:55.636927Z",
-      "sha256": "9130ee6d764c5c81d4e408b95084f94c0acdf2a129d48345d8390b4eb97cc46b",
+      "observed_at": "2026-12-08T23:35:01.651551Z",
+      "sha256": "baac9ba19b11ea5c7844cfd4ec3862fb45f58609349cc85a0440ff51036afb29",
       "source_id": "docs:cookbooks/parallel_questions",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Parallel questions",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-07T23:13:19.306Z"
+      "upstream_last_modified": "2026-12-08T03:13:34.474Z"
     },
     {
       "bytes": 15956,
@@ -526,34 +541,49 @@
       "upstream_last_modified": "2026-12-07T23:13:19.306Z"
     },
     {
-      "bytes": 27308,
+      "bytes": 60351,
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/question_tuning",
+      "description": "Tune a Noul question against your own labels with DSPy, and see how the tuned question compares with splitting it into several questions.",
+      "discovered_via": "docs:llms.txt",
+      "fetch_url": "https://docs.typesafe.ai/cookbooks/question_tuning.md",
+      "observed_at": "2026-12-08T23:35:01.651805Z",
+      "sha256": "f2e4ded299122405a4574dc943d48bca3d3435fe6fd412bd33b9f0b2ef232746",
+      "source_id": "docs:cookbooks/question_tuning",
+      "source_tag": null,
+      "source_type": "documentation",
+      "title": "Question tuning",
+      "upstream_commit": null,
+      "upstream_last_modified": "2026-12-08T18:22:02.989Z"
+    },
+    {
+      "bytes": 27263,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents",
       "description": "Find each vaccine on a scanned travel record with a Noul and a Box, read the year of each dose with a Choice that can answer unreadable, and check each dose still covers the trip in a text-only request.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents.md",
-      "observed_at": "2026-12-08T02:01:55.637127Z",
-      "sha256": "75b44b464c73d3f78d49c45ac75db99a9d80a7f3ba036167d95bf1a90634ca0b",
+      "observed_at": "2026-12-08T23:35:01.651864Z",
+      "sha256": "6e2378e1b2c840cf70dbff2a3a7d9576d6d2a96529dbe00549ab086aec818886",
       "source_id": "docs:cookbooks/reading_scanned_documents",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Reading a scanned vaccination record",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-07T23:51:53.947Z"
+      "upstream_last_modified": "2026-12-08T03:13:34.474Z"
     },
     {
-      "bytes": 28539,
+      "bytes": 28540,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe",
       "description": "Builds 30-passage BM25 shortlists for 40 CLERC legal queries, then uses one System One question per query-candidate pair to raise top-1 accuracy from 5% to 30% and top-10 accuracy from 38% to 65%.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe.md",
-      "observed_at": "2026-12-08T02:01:55.637174Z",
-      "sha256": "73dcbf705006969a2488a1ed36b87c5dc55b431032a74f21bf2d6b1842a55ff3",
+      "observed_at": "2026-12-08T23:35:01.651925Z",
+      "sha256": "72ca9cd2b0519df40b0cd20b546b2246fe9166bb7e71f02bd64160078b03a6ef",
       "source_id": "docs:cookbooks/rerank_typesafe",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Re-ranking",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-07T23:13:19.306Z"
+      "upstream_last_modified": "2026-12-08T03:13:34.474Z"
     },
     {
       "bytes": 25265,
@@ -571,19 +601,19 @@
       "upstream_last_modified": "2026-12-07T23:13:19.306Z"
     },
     {
-      "bytes": 39272,
+      "bytes": 39273,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/semantic_find",
       "description": "Build semantic search for GitHub's Terms of Service. In one request, score 218 line ids against a plain-language query with a Choice question, and use a Noul question to check whether the document contains an answer.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/semantic_find.md",
-      "observed_at": "2026-12-08T02:01:55.637276Z",
-      "sha256": "b477e90727b7a7774028266571d5deef4a97923b374985fc92fa30180f2e719c",
+      "observed_at": "2026-12-08T23:35:01.652054Z",
+      "sha256": "7da3651b7e15b46e36f56e2e88c12337f999a977f17e5d99ceb592bad6a14980",
       "source_id": "docs:cookbooks/semantic_find",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Line-by-line search",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-07T23:13:19.306Z"
+      "upstream_last_modified": "2026-12-08T03:13:34.474Z"
     },
     {
       "bytes": 47495,
@@ -616,19 +646,19 @@
       "upstream_last_modified": "2026-12-07T23:13:19.306Z"
     },
     {
-      "bytes": 33204,
+      "bytes": 33189,
       "canonical_url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs",
       "description": "Check whether an LLM's answer follows from the paragraphs it was given, using three Noul questions in one request, and send the doubtful answers to review.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs.md",
-      "observed_at": "2026-12-08T02:01:55.637441Z",
-      "sha256": "d1397b6e0fd1353da72842ed25874e2b6972786880ef0a15e48491d104e676c0",
+      "observed_at": "2026-12-08T23:35:01.652260Z",
+      "sha256": "c712a305a0ab9d389674bbd82a5a6e354cb9941fd16b0847658e515a5cd08043",
       "source_id": "docs:cookbooks/verify_llm_outputs",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Verifying LLM answers against their source",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-07T23:51:53.947Z"
+      "upstream_last_modified": "2026-12-08T03:13:34.474Z"
     },
     {
       "bytes": 1760,
@@ -706,19 +736,19 @@
       "upstream_last_modified": "2026-11-04T22:03:51.904Z"
     },
     {
-      "bytes": 1829,
+      "bytes": 2512,
       "canonical_url": "https://docs.typesafe.ai/integrations",
       "description": "Use Jev from the agent frameworks you already build with.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/integrations.md",
-      "observed_at": "2026-12-04T00:58:03.830399Z",
-      "sha256": "05c6ba638f5e8c24741e28edd678d3c735ee58b0d2c16f2854f58f376ae92cf0",
+      "observed_at": "2026-12-08T23:35:01.652434Z",
+      "sha256": "3459503c180b3bb063a2b67ad6215eee7f661870471313d1393286bd9184df32",
       "source_id": "docs:integrations",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Integrations",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-04T00:16:02.161Z"
+      "upstream_last_modified": "2026-12-08T18:22:02.989Z"
     },
     {
       "bytes": 5101,
@@ -796,13 +826,13 @@
       "upstream_last_modified": "2026-10-27T20:53:09.643Z"
     },
     {
-      "bytes": 23028,
+      "bytes": 23470,
       "canonical_url": "https://docs.typesafe.ai/llms.txt",
       "description": "Canonical documentation discovery",
       "discovered_via": null,
       "fetch_url": "https://docs.typesafe.ai/llms.txt",
-      "observed_at": "2026-12-04T00:58:03.830541Z",
-      "sha256": "7a52f9aaa6b1ec50b25daae948fe24c2f4ff53d9927ffeca3e3a2f79cb7cb727",
+      "observed_at": "2026-12-08T23:35:01.652639Z",
+      "sha256": "5be016a5386f5e29316d361c5d5cec0f28f87ff758b85f546f2407dccc3d58f5",
       "source_id": "docs:llms.txt",
       "source_tag": null,
       "source_type": "documentation-discovery",

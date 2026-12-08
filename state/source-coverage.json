@@ -1,15 +1,15 @@
 {
   "complete": true,
-  "discovered_count": 147,
+  "discovered_count": 149,
   "discovery": {
     "method": "llms.txt",
-    "sha256": "7a52f9aaa6b1ec50b25daae948fe24c2f4ff53d9927ffeca3e3a2f79cb7cb727",
+    "sha256": "5be016a5386f5e29316d361c5d5cec0f28f87ff758b85f546f2407dccc3d58f5",
     "sitemap_warning": null,
     "source_id": "docs:llms.txt",
     "url": "https://docs.typesafe.ai/llms.txt"
   },
   "failed_count": 0,
-  "fetched_count": 147,
+  "fetched_count": 149,
   "intentionally_excluded": [
     {
       "reason": "external-host",
@@ -221,7 +221,7 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs",
-      "sha256": "d1397b6e0fd1353da72842ed25874e2b6972786880ef0a15e48491d104e676c0",
+      "sha256": "c712a305a0ab9d389674bbd82a5a6e354cb9941fd16b0847658e515a5cd08043",
       "source_id": "docs:cookbooks/verify_llm_outputs",
       "status": "fetched",
       "title": "Verifying LLM answers against their source"
@@ -298,7 +298,7 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents",
-      "sha256": "75b44b464c73d3f78d49c45ac75db99a9d80a7f3ba036167d95bf1a90634ca0b",
+      "sha256": "6e2378e1b2c840cf70dbff2a3a7d9576d6d2a96529dbe00549ab086aec818886",
       "source_id": "docs:cookbooks/reading_scanned_documents",
       "status": "fetched",
       "title": "Reading a scanned vaccination record"
@@ -319,7 +319,7 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe",
-      "sha256": "73dcbf705006969a2488a1ed36b87c5dc55b431032a74f21bf2d6b1842a55ff3",
+      "sha256": "72ca9cd2b0519df40b0cd20b546b2246fe9166bb7e71f02bd64160078b03a6ef",
       "source_id": "docs:cookbooks/rerank_typesafe",
       "status": "fetched",
       "title": "Re-ranking"
@@ -333,7 +333,7 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/semantic_find",
-      "sha256": "b477e90727b7a7774028266571d5deef4a97923b374985fc92fa30180f2e719c",
+      "sha256": "7da3651b7e15b46e36f56e2e88c12337f999a977f17e5d99ceb592bad6a14980",
       "source_id": "docs:cookbooks/semantic_find",
       "status": "fetched",
       "title": "Line-by-line search"
@@ -368,7 +368,7 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/parallel_questions",
-      "sha256": "9130ee6d764c5c81d4e408b95084f94c0acdf2a129d48345d8390b4eb97cc46b",
+      "sha256": "baac9ba19b11ea5c7844cfd4ec3862fb45f58609349cc85a0440ff51036afb29",
       "source_id": "docs:cookbooks/parallel_questions",
       "status": "fetched",
       "title": "Parallel questions"
@@ -382,7 +382,7 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/integrations",
-      "sha256": "05c6ba638f5e8c24741e28edd678d3c735ee58b0d2c16f2854f58f376ae92cf0",
+      "sha256": "3459503c180b3bb063a2b67ad6215eee7f661870471313d1393286bd9184df32",
       "source_id": "docs:integrations",
       "status": "fetched",
       "title": "Integrations"
@@ -414,6 +414,20 @@
       "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
       "status": "fetched",
       "title": "Banking assistant"
+    },
+    {
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart",
+      "sha256": "7b97983e1e80c44adb37a669037989b9262593e82191ac14cf5888b589543562",
+      "source_id": "docs:cookbooks/dspy_quickstart",
+      "status": "fetched",
+      "title": "DSPy quickstart"
+    },
+    {
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/question_tuning",
+      "sha256": "f2e4ded299122405a4574dc943d48bca3d3435fe6fd412bd33b9f0b2ef232746",
+      "source_id": "docs:cookbooks/question_tuning",
+      "status": "fetched",
+      "title": "Question tuning"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/demos",
@@ -1054,6 +1068,6 @@
     }
   ],
   "removal_safe": true,
-  "retained_count": 147,
+  "retained_count": 149,
   "schema_version": 2
 }
