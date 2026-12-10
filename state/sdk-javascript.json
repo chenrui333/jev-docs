@@ -6,10 +6,10 @@
   ],
   "capabilities": [],
   "discrepancies": [],
-  "fingerprint": "df13c9b937e569b8eced1f89f273d3562dfa3bc4d3cb9d301eb4fc2d291733ef",
-  "main_commit": "b844cd1aca12855a5d24a2df52a1401c86e7d37a",
+  "fingerprint": "f735c4fb18bac99dbb0ad51b4493fdbdfd9013aa935b6f28dc6960e2e8872163",
+  "main_commit": "23cd91bcba32af875e31be5a6e41bdfd586d33ea",
   "malformed_release_metadata": [],
-  "observed_at": "2026-10-23T04:52:41.476262Z",
+  "observed_at": "2026-12-10T03:04:31.237513Z",
   "package": "@typesafe-ai/sdk",
   "provenance": [
     {
