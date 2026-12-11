@@ -1,15 +1,15 @@
 {
   "complete": true,
-  "discovered_count": 149,
+  "discovered_count": 151,
   "discovery": {
     "method": "llms.txt",
-    "sha256": "5be016a5386f5e29316d361c5d5cec0f28f87ff758b85f546f2407dccc3d58f5",
+    "sha256": "26b59e7c4fc4047e79587e24f80c3e4fe68da11acc7d0465895aded2643fc009",
     "sitemap_warning": null,
     "source_id": "docs:llms.txt",
     "url": "https://docs.typesafe.ai/llms.txt"
   },
   "failed_count": 0,
-  "fetched_count": 149,
+  "fetched_count": 151,
   "intentionally_excluded": [
     {
       "reason": "external-host",
@@ -25,1049 +25,1063 @@
   "pages": [
     {
       "canonical_url": "https://docs.typesafe.ai/introduction",
-      "sha256": "0dd45fba7d7f4f4baa2ec61b7b4a63ca78ad185f0de6b0937174f64e3682f215",
+      "sha256": "17cbe17dad90dfff1b0d59ccc6afab9adf28f0eca9483f0b792701e186a5034a",
       "source_id": "docs:introduction",
       "status": "fetched",
       "title": "Introduction"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/introduction/quickstart",
-      "sha256": "9739f71a669ccf2b8966a436db65dd1be04221ab3ec9e308c7ef25da6bcdbff2",
+      "sha256": "5d815c1f16d101f6ece76c2c738e3a35b63435afb70f11f2b0123e7ed2c1f498",
       "source_id": "docs:introduction/quickstart",
       "status": "fetched",
       "title": "Quick start"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/introduction/coding-agents",
-      "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+      "sha256": "412c9a972278f82aac2510ae5b23f347894ca87c2c0642ce9cecf5efd1ea6c9e",
       "source_id": "docs:introduction/coding-agents",
       "status": "fetched",
       "title": "Jev with coding agents"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/concepts/use-case-map",
-      "sha256": "db7b52a032d5da6dd9a2066b0a86762202d700d8fe5d7f6b344e374d2d5b2cb0",
+      "sha256": "68959a013155a9199090b13f3b3716df1e6e20e8c61f1d036adb646eaedc50a7",
       "source_id": "docs:concepts/use-case-map",
       "status": "fetched",
       "title": "Use cases"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/concepts/system-one",
-      "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
+      "sha256": "3da12211cd7970c4e460c3ebcf57d4092e38eecfc09d7b247fa43d3e9002648b",
       "source_id": "docs:concepts/system-one",
       "status": "fetched",
       "title": "System One"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/concepts/state",
-      "sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
+      "sha256": "6c3ba2fbdfea28f72c54a3d9e083a4b5a05fd70923d1aa9d3df38641279c3480",
       "source_id": "docs:concepts/state",
       "status": "fetched",
       "title": "State"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/primitives",
-      "sha256": "2e0d0a93270c33a31c32eb6df2988709c98e8ba1da9222c972c17b4e36d16a30",
+      "sha256": "c1ab53a8995340aab856d8dc853d4a87caad00e82be7c3d9bda06381c0a4f4f0",
       "source_id": "docs:primitives",
       "status": "fetched",
       "title": "Primitives (Questions)"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/primitives/choice",
-      "sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+      "sha256": "56653f48f264d7e1353ce4c86b9fcd66ec7e96a206aa1d466df161eb80f517d0",
       "source_id": "docs:primitives/choice",
       "status": "fetched",
       "title": "Choice"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/primitives/score",
-      "sha256": "1ebc5e4763bd9a65da60467cac0b8d62ee00f0cbd8e858f8f541230e002a2e97",
+      "sha256": "a3bbb36c3d22c8dee8687d3e14e1d376ff3c342adab4630b5cc49b6dfcc0686c",
       "source_id": "docs:primitives/score",
       "status": "fetched",
       "title": "Score"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/primitives/noul",
-      "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+      "sha256": "3608e6c6c001f559880c134888b334e48747f9c4aa27029a7afe06067bebf038",
       "source_id": "docs:primitives/noul",
       "status": "fetched",
       "title": "Noul"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/primitives/box",
-      "sha256": "1e7205e4c0a5fdac0d6aee67cce5b849448c55a8a5a17bf4a4ad14c4a1653fe6",
+      "sha256": "e7485ff6f3cc408b3a41f441de046d2cae0f446f380d070adbb4f5ddc9c2df18",
       "source_id": "docs:primitives/box",
       "status": "fetched",
       "title": "Box"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/primitives/advanced",
-      "sha256": "cd7a2362af56a71501574cb0a1fbc56835923696ab19fe0fff581bfec4d3e9f8",
+      "sha256": "13210cf872e5dc43be34a6938406345a04b3b666f212168cde82ef6a1fc0681b",
       "source_id": "docs:primitives/advanced",
       "status": "fetched",
       "title": "Advanced: structure"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/images",
-      "sha256": "bfd4f8aa9f7af7548fffc1b8868b8ee54eb3ed23c9711e02595df624d663b6c1",
+      "sha256": "a6383680f5a1d9a0db6305a44816bb78882224d3150fde46e3d56c551f2fa536",
       "source_id": "docs:images",
       "status": "fetched",
       "title": "Images"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/confidence",
-      "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+      "sha256": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
       "source_id": "docs:confidence",
       "status": "fetched",
       "title": "Confidence"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one",
-      "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+      "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
       "source_id": "docs:concepts/how-to-build-with-system-one",
       "status": "fetched",
       "title": "How to build with TypeSafe"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/introduction/machine-learning-primer",
-      "sha256": "be68e3dc6edc940aeae1f154c55eaa12d9f495814e6f7f33a5df790b41f29f4e",
+      "sha256": "084fb20f15dcca10ce365c31bbcc2abe89f26ccdd07827ea38e1e9ff094a3b56",
       "source_id": "docs:introduction/machine-learning-primer",
       "status": "fetched",
       "title": "AI primer"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/patterns",
-      "sha256": "53b248a5d01f99acbc189837757eb59ed9cc144f4c71c892a84bd5dcc02a48ee",
+      "sha256": "a08c454b7f2d359b029ce647fb0832f1c6622d9a2e315bc753dcef21b9686856",
       "source_id": "docs:patterns",
       "status": "fetched",
       "title": "Patterns"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/patterns/fan-out",
-      "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+      "sha256": "0a33742778e0878a5fa6c0f29930d9fdb6e0a0d182c8d5f6cf8a04a74488fcc3",
       "source_id": "docs:patterns/fan-out",
       "status": "fetched",
       "title": "Speculative fan-out"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/patterns/noul-screen",
-      "sha256": "b2e3ea24d9aeca3e5e47653666129d087e11759323b84a61726db5e936834488",
+      "sha256": "4ab6ef9b82a431213a7c79cc3c8969ef694c8b6107c78530cded5de79b013763",
       "source_id": "docs:patterns/noul-screen",
       "status": "fetched",
       "title": "Screen with a Noul first"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/patterns/companion-noul",
-      "sha256": "b8300f33fc499558950fbb3719095e6f88777b6fdd5318dac105c66efa58214b",
+      "sha256": "38e1e00d1d700deea4967a3b9a2282df7d24ab5215bafd3558ad90066a7373b0",
       "source_id": "docs:patterns/companion-noul",
       "status": "fetched",
       "title": "Companion Noul"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/patterns/confidence-routing",
-      "sha256": "306f9aa152ee7db6f729b033d7a4b1d301efcd12f0e53c51a0f876723fb4b430",
+      "sha256": "40801fbe65125d87cc9f2b975601f63f8a2cab6122208dd7f0e4854447784631",
       "source_id": "docs:patterns/confidence-routing",
       "status": "fetched",
       "title": "Routing by confidence"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/patterns/probability-routing",
-      "sha256": "51851a1d89444f60568348cf696c729047b972be3e853c272414c327c9d222e3",
+      "sha256": "c0cdb992562e20dddd795cefd8436766b180eb8230e9e50656ceceaa82d417e7",
       "source_id": "docs:patterns/probability-routing",
       "status": "fetched",
       "title": "Routing by probability"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/patterns/composite-scoring",
-      "sha256": "cb79c491a0390f307c4f0320aafbdf6397e3ad299617f93d8ec02de3dae188fc",
+      "sha256": "f0db28c2809a5fd4f373ea01d76bd6ae47c25c05d3eb704ac60078a30a1ab6e7",
       "source_id": "docs:patterns/composite-scoring",
       "status": "fetched",
       "title": "Composite scoring"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks",
-      "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+      "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
       "source_id": "docs:cookbooks",
       "status": "fetched",
       "title": "Cookbooks"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/function_calling",
-      "sha256": "cf7789a9946574221fb37e7b40c078b82a61ea39501433ad94197b23d7713d53",
+      "sha256": "052be712b21b47e0a02fd764834a66ddb05007e321a83bfa1181a9cc16b7bb55",
       "source_id": "docs:cookbooks/function_calling",
       "status": "fetched",
       "title": "Function calling"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/skill_suggestion",
-      "sha256": "973478110a9715c44d5d93c4351a1def35695628340a101a9236c48da19add96",
+      "sha256": "172625c257feab8c7031de84353565155aa82ab8c2231fabc014234662d2df86",
       "source_id": "docs:cookbooks/skill_suggestion",
       "status": "fetched",
       "title": "Skill suggestion"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/llm_guardrails",
-      "sha256": "ba917d9bd4d85e84df86b3b02688ff41fd48cc23c4b8600ffde4a9eca53452d7",
+      "sha256": "3c7bcad69cb9acb8969b12d4b4ce56e85e4bc6a12e77966be4013114d63f39f9",
       "source_id": "docs:cookbooks/llm_guardrails",
       "status": "fetched",
       "title": "Guardrails for LLMs"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/citation_check",
-      "sha256": "3b779e16085b9a78bc447909bb24dab7ce8a2568d852e99d747e5a35d92d7d70",
+      "sha256": "277db93c0efe4b8711ba27c1131820c1ba13a2057a2a013aa896a29989de514a",
       "source_id": "docs:cookbooks/citation_check",
       "status": "fetched",
       "title": "Double-checking citations"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs",
-      "sha256": "c712a305a0ab9d389674bbd82a5a6e354cb9941fd16b0847658e515a5cd08043",
+      "sha256": "e09c72d7a3b9552b93ff5d6dab308bbd6bb1a111f4993a719406d148f1b1a8d1",
       "source_id": "docs:cookbooks/verify_llm_outputs",
       "status": "fetched",
       "title": "Verifying LLM answers against their source"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/classifying_rag_passages",
-      "sha256": "c8ca790cf2a31ba98845373a83bdbbe4ad3df32347def1cfcb18ebc96d78a1df",
+      "sha256": "e08971f369c9df6ed87db16ec7020823770ce36e4886bed7dc8f660818409887",
       "source_id": "docs:cookbooks/classifying_rag_passages",
       "status": "fetched",
       "title": "Classifying RAG passages"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/basic_memory",
-      "sha256": "a3bd204becf7be37db1fa2279213170977414a98807b01475aae017e81929a17",
+      "sha256": "e367f8d5851e2913d4ea1940f715685ce98cd8b1e30c5424c399f4dc1dcc2ce0",
       "source_id": "docs:cookbooks/basic_memory",
       "status": "fetched",
       "title": "Simple memory system"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/hierarchical_classification",
-      "sha256": "a7b78eb910619952531201a12cacbfc095f58d242d45a00a1bcf8fb87ba53edd",
+      "sha256": "2899b95d724b0abd4d231295837af286ee4d02537b57a765cfc936d7a09c7336",
       "source_id": "docs:cookbooks/hierarchical_classification",
       "status": "fetched",
       "title": "Hierarchical classification"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/classification_using_confidence",
-      "sha256": "40e2d955cfff72b369859e04d55efdd3db7c02c910e94db974341a24bcc66e73",
+      "sha256": "7fe0456f8511a872266303b577537d947ae432b57d7db1a34cc5227504ad3218",
       "source_id": "docs:cookbooks/classification_using_confidence",
       "status": "fetched",
       "title": "Classification using confidence"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/twitch_chat_filter",
-      "sha256": "43aef317a4e6356816ef667d45bdda087595dac9a1b3dc99669cc1f681bba033",
+      "sha256": "290e9e8ecc54962bfe4ecac0b670db236ab8911b00c00af1a8aabd59b4835306",
       "source_id": "docs:cookbooks/twitch_chat_filter",
       "status": "fetched",
       "title": "Twitch chat filter"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/sde_cascade",
-      "sha256": "ab959379d5c3dbec42b60b6ec29609d317531fae9f23eebc815d1328e2ef9cbd",
+      "sha256": "eee3cceac2a89853072e1ad8595399a04dbfa71ed7cbc06a8fe26da5bb3047fd",
       "source_id": "docs:cookbooks/sde_cascade",
       "status": "fetched",
       "title": "SDE cascade"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/date_extraction_cookbook",
-      "sha256": "a3395bfec3dbb361be23e6eb000585391bd0d177005c0818f1b303213ccd492e",
+      "sha256": "4bce259348fac7b90a8a508f71777a27963e8ee20353be5b39c97c85b37f5cf3",
       "source_id": "docs:cookbooks/date_extraction_cookbook",
       "status": "fetched",
       "title": "Date extraction"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/pre_parsed_value_extraction_cookbook",
-      "sha256": "8f27f8a424ae54dafc782a8105190d81cb50cb8ae1ea111860bf593284493903",
+      "sha256": "08f982b9fd93a6b7071bf15b821f0c6efdf636c196832c649c6cd59a1208867b",
       "source_id": "docs:cookbooks/pre_parsed_value_extraction_cookbook",
       "status": "fetched",
       "title": "Pre-parsed value extraction"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/autoformat",
-      "sha256": "9166c238478b7dbded42165d7b50310d9f4154b5a08d5a7e880534dc86e31c81",
+      "sha256": "b494909fea1b1383a52108ef4e7c7efd7e5ae732fd331f6d47238521e32c455d",
       "source_id": "docs:cookbooks/autoformat",
       "status": "fetched",
       "title": "Structure recovery"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/cart_from_primitives",
-      "sha256": "5e89d559302bc8319f0551e038b064dfea9ef44eba8174db4cfb09319747efe6",
+      "sha256": "d0b0f3f33e8fc9993bb1648026373fd68fe009a1e37703afd570cada9b56cb76",
       "source_id": "docs:cookbooks/cart_from_primitives",
       "status": "fetched",
       "title": "Shopping cart"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents",
-      "sha256": "6e2378e1b2c840cf70dbff2a3a7d9576d6d2a96529dbe00549ab086aec818886",
+      "sha256": "1e21d8ac5c4d56c315fb6035f6bfc551a75ee0f6401db7a24eade4f7baff584c",
       "source_id": "docs:cookbooks/reading_scanned_documents",
       "status": "fetched",
       "title": "Reading a scanned vaccination record"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/ocr_confidence_bounding_boxes",
-      "sha256": "f9ae79c148d07fe558a64ecbee3dc2f929a23ec9c5e466d1f5c4418952d3dc22",
+      "sha256": "7b7fc70c1174c96b03335ea81ecebdde52c52ba36fb10622108655f202c861b2",
       "source_id": "docs:cookbooks/ocr_confidence_bounding_boxes",
       "status": "fetched",
       "title": "OCR confidence and bounding boxes"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/feeder_watch",
-      "sha256": "43630d3e286306c03c3cd9dc459a1ebc6b4388e16a39f00cb488cff4554bc339",
+      "sha256": "ebd925f8517501a139b200aaa1ecee868ffe357435a06ce2c98f78a6fd483391",
       "source_id": "docs:cookbooks/feeder_watch",
       "status": "fetched",
       "title": "Feeder-cam visit log"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe",
-      "sha256": "72ca9cd2b0519df40b0cd20b546b2246fe9166bb7e71f02bd64160078b03a6ef",
+      "sha256": "382b84ef164e044281d2df02b22385976ea4c5bd7a811e936ef9c1a3feea925f",
       "source_id": "docs:cookbooks/rerank_typesafe",
       "status": "fetched",
       "title": "Re-ranking"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/infinite_cardinality_choice",
-      "sha256": "3234fb964a7633989823a36c1b5c5e904d77d95fc3a77bd2bd85774a16274119",
+      "sha256": "a9c008065404f861b1619653332b428c449a0f1fa66648e6dc069ee8ad8dd5ad",
       "source_id": "docs:cookbooks/infinite_cardinality_choice",
       "status": "fetched",
       "title": "Infinite cardinality choice"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/semantic_find",
-      "sha256": "7da3651b7e15b46e36f56e2e88c12337f999a977f17e5d99ceb592bad6a14980",
+      "sha256": "7dd4952309ea9c29a3bba072b81ec377213aa26354dfb1c34a26eeaa7fd79133",
       "source_id": "docs:cookbooks/semantic_find",
       "status": "fetched",
       "title": "Line-by-line search"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/entity_alignment",
-      "sha256": "3d319b8f77dc6a1df1a1a71ecfac2ceb01eb487040209c3f1f534b841743d833",
+      "sha256": "53d60ae52b9f71273a2b361470c0d8b1ff1d627350b3bf5f4a3adfc9323dcb3e",
       "source_id": "docs:cookbooks/entity_alignment",
       "status": "fetched",
       "title": "Knowledge graph entity alignment"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/intelliprompter",
-      "sha256": "7eceeb1f05c0e7c2f5b94e45ffd88f3a62bb63a3b95896d8044e4b1a2137a595",
+      "sha256": "8404a178e869edf2175fde57fad41e97e759d4f6c35a5e4a2aa23da1d39a5db2",
       "source_id": "docs:cookbooks/intelliprompter",
       "status": "fetched",
       "title": "Intelliprompter"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/consistency_choice_cookbook",
-      "sha256": "c8f6bc2167034d1d5c2b4762f6df5c5dbb72bcef0199c0116daa2887dfc84994",
+      "sha256": "12a53be71c4dd4007ce0a751e2efe5fe6a5dc5c40e9a961194a6e65c6e4ab9db",
       "source_id": "docs:cookbooks/consistency_choice_cookbook",
       "status": "fetched",
       "title": "Self-consistency: choices"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/consistency_noul_cookbook",
-      "sha256": "7191512f0cd34f4c6d8443a347f8d6e68611954d0a1d73f72387f3bb83783c27",
+      "sha256": "bb328e35e9e14ae9e57a10618294b79753378b25e96f03595d1a44d2172c50b2",
       "source_id": "docs:cookbooks/consistency_noul_cookbook",
       "status": "fetched",
       "title": "Self-consistency: nouls"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/parallel_questions",
-      "sha256": "baac9ba19b11ea5c7844cfd4ec3862fb45f58609349cc85a0440ff51036afb29",
+      "sha256": "3f26a92fa0c87f774570d5f56337a41ff2694010aaa6fa517c3367cf49dc2308",
       "source_id": "docs:cookbooks/parallel_questions",
       "status": "fetched",
       "title": "Parallel questions"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/autoresearch_feature_discovery",
-      "sha256": "13a859507c58f6518747ad426ad716005d6cf17ef02ba89e282192c273f21c3e",
+      "sha256": "13d6815d3f7bbc5632b513ba15df9c559666672908e6617f81bc2af6c96f2906",
       "source_id": "docs:cookbooks/autoresearch_feature_discovery",
       "status": "fetched",
       "title": "Autoresearch feature discovery"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/integrations",
-      "sha256": "3459503c180b3bb063a2b67ad6215eee7f661870471313d1393286bd9184df32",
+      "sha256": "42c9b99b033e891ed8d303fd03c130e8bef39d470697010ed945875d37d6d6b7",
       "source_id": "docs:integrations",
       "status": "fetched",
       "title": "Integrations"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart",
-      "sha256": "083a7537de8e2daa1fe21e940d740cb5e43325dd3d2a10a89cef203e2b81c76a",
+      "sha256": "8b08ef8c83cd9ba8ee025bdc3fc2aa96539a45d66e9aa16cf49964fb09195ebf",
       "source_id": "docs:cookbooks/langchain_quickstart",
       "status": "fetched",
       "title": "LangChain quickstart"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate",
-      "sha256": "2d3da71704a6b006bf2f7d9bf7a83136799e5926d2cc58016c7cd8c9bfc3d599",
+      "sha256": "3047f6c301ca65749202f0c08febf4be34ed0cba5fe203ff328563a49f0879d6",
       "source_id": "docs:cookbooks/langchain_safety_gate",
       "status": "fetched",
       "title": "Tool-call safety gate"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart",
-      "sha256": "fa5a4f6ecdccf40563d4e8662b1ebea3279e1fa91a1f98e1d73580766aed4d0c",
+      "sha256": "abb6b56152b3c07cd343fadfcf93d3343e3b96f6500c57590b56ffb781332213",
       "source_id": "docs:cookbooks/pydantic_ai_quickstart",
       "status": "fetched",
       "title": "Pydantic AI quickstart"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant",
-      "sha256": "486e0b20ec16ba9ab3910b489f45602cc0318af466a2d6456a895a920fde0266",
+      "sha256": "df0a3ef2d6ae20de3b59f6c7ea87f068e30f15f22566e32bc4f5747c4c2a740e",
       "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
       "status": "fetched",
       "title": "Banking assistant"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart",
-      "sha256": "7b97983e1e80c44adb37a669037989b9262593e82191ac14cf5888b589543562",
+      "sha256": "38ee39bc228a04f2ee304c54523fc474c8bf4743fb6690709f6829c0b0cb3585",
       "source_id": "docs:cookbooks/dspy_quickstart",
       "status": "fetched",
       "title": "DSPy quickstart"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/cookbooks/question_tuning",
-      "sha256": "f2e4ded299122405a4574dc943d48bca3d3435fe6fd412bd33b9f0b2ef232746",
+      "sha256": "7476d62cfed9c780ae69da20eaebcda02553e84992504dec215e2c1960b7c5bf",
       "source_id": "docs:cookbooks/question_tuning",
       "status": "fetched",
       "title": "Question tuning"
     },
     {
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/n8n_quickstart",
+      "sha256": "42177561a0c184daa731aeea918a0bb31ca948d64d4b6d90d99f0b495ea62a82",
+      "source_id": "docs:cookbooks/n8n_quickstart",
+      "status": "fetched",
+      "title": "n8n quickstart"
+    },
+    {
+      "canonical_url": "https://docs.typesafe.ai/cookbooks/n8n_support_triage",
+      "sha256": "7546ad5f9bfa7183b85cfb0612c8ce715dd9323756be99afc3149e1e02928b9e",
+      "source_id": "docs:cookbooks/n8n_support_triage",
+      "status": "fetched",
+      "title": "Support inbox triage"
+    },
+    {
       "canonical_url": "https://docs.typesafe.ai/demos",
-      "sha256": "ee8115aa11d41ae06dfd427c9e1dc0fb454edd9a4fabe75f5dbd2f7b97daf5fd",
+      "sha256": "5e19ffeac40b27413a7c020f8a2e7a28efd9bf9b796400fd0091d943e7a9b5af",
       "source_id": "docs:demos",
       "status": "fetched",
       "title": "Made with Jev"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/demos/airbnb-listing-search",
-      "sha256": "c62b1f421906fdf11028f49f424ae14bd567dcaabe1a35cb37f0e32e15d4383c",
+      "sha256": "45fcd2bd91d62a55490f67d960e8ab5df0722faab908b3813d7687218f801f4a",
       "source_id": "docs:demos/airbnb-listing-search",
       "status": "fetched",
       "title": "Airbnb listing search in Google Sheets"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/demos/smart-home",
-      "sha256": "35ac22f310f3b2d917eaa330afce38818d6858557705efce530e95ebc24169c6",
+      "sha256": "aba01a375d44d4de303cf8ae9f78cb8dd7151813eceaae67c319799ad0736458",
       "source_id": "docs:demos/smart-home",
       "status": "fetched",
       "title": "Smart home assistant demo"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/demos/content-audit",
-      "sha256": "38d262c55224e348d35f0be722720a04d83db9adc668d30b1a4b83490f2c2154",
+      "sha256": "81c2d556cf2ff8040430ef0e4551bf2031da418d24890e4e286b2febccc3cd0e",
       "source_id": "docs:demos/content-audit",
       "status": "fetched",
       "title": "Content audits with Jev"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/models",
-      "sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
+      "sha256": "a0b71b4d9069c6f2dd54589611b53f1c75378608ea573ecb6bde4ba6700398e5",
       "source_id": "docs:models",
       "status": "fetched",
       "title": "Models"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/agent-skill",
-      "sha256": "5858202f260f8d441e7c0ab99a97533828f3488add5cecd09d6fa8efbdd7b47a",
+      "sha256": "d10205feb3c97cf7b0eb679cf9b074d5fd58e4013614ce0b865264f889c32eec",
       "source_id": "docs:agent-skill",
       "status": "fetched",
       "title": "Agent skill"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/legal",
-      "sha256": "63060fe526d6d0151262d59fe653b1d5972d295466c44c382495ac12f7af1cd8",
+      "sha256": "fd848dd9689c2c1e42515d10473486686e97ff44801f56a3f2ecf8ee251df14d",
       "source_id": "docs:legal",
       "status": "fetched",
       "title": "Legal"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/model-jaggedness",
-      "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+      "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
       "source_id": "docs:model-jaggedness",
       "status": "fetched",
       "title": "Model jaggedness"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/changelog",
-      "sha256": "4d34d20732b496c54011e5a58cd2ae768190ac30e13a6fe877a2c7105dcdaf50",
+      "sha256": "0ffa016749076b4111322023ba836cce8782d2f0bf34827c603071791b13ff50",
       "source_id": "docs:changelog",
       "status": "fetched",
       "title": "Model changelog"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/api/system-one",
-      "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+      "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
       "source_id": "docs:api/system-one",
       "status": "fetched",
       "title": "System One"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/api/list-models",
-      "sha256": "652d1d39ee6c1485292e5b37fcd45667ffdfa1fa34cf2d7ed4e0e6ac33f60ec7",
+      "sha256": "a83bb884462c34e1832497a0535fb9bccd64f7a9e1b4b6890705bf354cb00c65",
       "source_id": "docs:api/list-models",
       "status": "fetched",
       "title": "List models"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/api/errors",
-      "sha256": "e0465b1d78a056ea4f2cf3bff66290dadc0feee39c96e99b0ad4b78852c01632",
+      "sha256": "b055fef1017ba8991f1efe380f22abfb5f0802da2e03c5d674edccc89b97c285",
       "source_id": "docs:api/errors",
       "status": "fetched",
       "title": "Request rules and errors"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk",
-      "sha256": "de04dc0886a6cc939720efc0266b15fc574c286909d2883a08eab065e0486055",
+      "sha256": "5fb5336933fe6f6320d536f815d85f2c68ff539adfa66d6f404f96aa383e2cf8",
       "source_id": "docs:sdk",
       "status": "fetched",
       "title": "Client SDKs"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python",
-      "sha256": "062643b66b1145bce944f30ba8737013950562db174b944c6ac1f51e0a762d49",
+      "sha256": "0c126a7e5a0314d518554c32344338442177ed67a3b0633b0114206762082a3c",
       "source_id": "docs:sdk/python",
       "status": "fetched",
       "title": "TypeSafe Python SDK"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/usage/basic",
-      "sha256": "940ad66c7f7048d07070a0b891883b2ab8be7ddcb8192658e133206d074f8f0d",
+      "sha256": "78081cdc83393516403e98c5ae9608bece2f45873e57c75352c71326f0016a4c",
       "source_id": "docs:sdk/python/usage/basic",
       "status": "fetched",
       "title": "Basic usage"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/usage/advanced",
-      "sha256": "cc596a1526b7a779172264449418b245f16b155823c1af4cd9299c641b218b33",
+      "sha256": "3b8017ab2b4ac0fdd75bf209f745ec426424a7ca052ef56cb12e6e401e9efd64",
       "source_id": "docs:sdk/python/usage/advanced",
       "status": "fetched",
       "title": "Advanced usage"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/changelog",
-      "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+      "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
       "source_id": "docs:sdk/python/changelog",
       "status": "fetched",
       "title": "Changelog"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api",
-      "sha256": "2aec412055b96fcdc6a6dd04ac72833618aa96f35cbe42f7a706732aca8a2835",
+      "sha256": "a90139d0e527051555338a25e115721b357b04fd5638a6cc019118476cddb1af",
       "source_id": "docs:sdk/python/api",
       "status": "fetched",
       "title": "API reference"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/clients/async",
-      "sha256": "f64dfe403cafaf47e6366a071fc36f5f2a8a57d95d20f1d772fa16aeee639bbb",
+      "sha256": "3cdfd4bfccfe89cc25374d4a9c4bfd7f37d48cd5b116c7c0cfedfd76732b9efa",
       "source_id": "docs:sdk/python/api/clients/async",
       "status": "fetched",
       "title": "Asynchronous client"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/clients/sync",
-      "sha256": "54dcc4ac9e561414df0d7fa5c037e0dc73073133d85054940701a7dddecc9ebb",
+      "sha256": "f91f397d70103853bb40656abcf7be30e1e914538f5e5981563ddc1e4f4e180b",
       "source_id": "docs:sdk/python/api/clients/sync",
       "status": "fetched",
       "title": "Synchronous client"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/types/questions",
-      "sha256": "84b3760a3b8e88e8a250e4245546dd76db7218f50738a872cb0e9e0aecd4d145",
+      "sha256": "c3358d7f2d9ad2169ffd65fccc6b55c23279d5477a033025ac7905e5d4c3b02a",
       "source_id": "docs:sdk/python/api/types/questions",
       "status": "fetched",
       "title": "Questions"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/types/assets",
-      "sha256": "7096594f14e77d4d839851c2505e0365813a5f2eaa0a5cf91fa89a81c7ee1df5",
+      "sha256": "eb802e7fea2e45c0660031b732709f2ef6a4fcecf28f63e5165de65c963f1ee1",
       "source_id": "docs:sdk/python/api/types/assets",
       "status": "fetched",
       "title": "Assets"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/types/responses",
-      "sha256": "95cc38e26e4b85531537fbc6b71b8f6a903d92bcf9a41c7e0825f0bedd39ab81",
+      "sha256": "b1834705440e44ce4ffae1c8676ded23e61357fa4d5b5d7b613d662ef1174f7e",
       "source_id": "docs:sdk/python/api/types/responses",
       "status": "fetched",
       "title": "Answers and responses"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/retries",
-      "sha256": "6ef903204ee1bfd976e443027d6c27278898574f51df4592c4e3fdc076204305",
+      "sha256": "2a46f082aaed6a13167265d818d75a27167ca0f64a159c251ca6c1dcdd9398e2",
       "source_id": "docs:sdk/python/api/retries",
       "status": "fetched",
       "title": "Retries"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/types/common",
-      "sha256": "55e6fba34e01bcbcd708af2e290939a6b294caa91b060b5eb5be3ecaabd4198b",
+      "sha256": "b94da427d6865044a7b99978b1d14b0b87946952288300725b83f66522ac520b",
       "source_id": "docs:sdk/python/api/types/common",
       "status": "fetched",
       "title": "Common types"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/exceptions",
-      "sha256": "5f7fa99b80679b71791540d260bf6d803ae2cd72c88bcb91cccd50283a3df342",
+      "sha256": "35248aba16b917ed6a5bfeb8ba82f2e5b9c02f1b44b32cf2250564533ad75ce2",
       "source_id": "docs:sdk/python/api/exceptions",
       "status": "fetched",
       "title": "Exceptions"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/python/api/constants",
-      "sha256": "a589efc998840cae4c78d60d2ca452dae64d1285dd63e100017b0ef9363aabba",
+      "sha256": "8c579508dc6872a9eafac116101d97492bef7c944250fc8516998ebca7d10ffe",
       "source_id": "docs:sdk/python/api/constants",
       "status": "fetched",
       "title": "Constants"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript",
-      "sha256": "9d4220755e9130756fc3fde84d0464703a74418a628ab7fcf4524f7583ab469d",
+      "sha256": "5ac86033d5b6a14a72cf560f30c82fb714e5ebcf20c04b3dc3d7c632b9664223",
       "source_id": "docs:sdk/javascript",
       "status": "fetched",
       "title": "JavaScript SDK"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/changelog",
-      "sha256": "ad91a2445d50a5f449282d508abe64ea5194feb0ba2daedb9f4615383efe1835",
+      "sha256": "e09c1a1489704ba23d2960fd7fcd3b3b376edd29ec8c85d3d31985b84f365991",
       "source_id": "docs:sdk/javascript/changelog",
       "status": "fetched",
       "title": "Changelog"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api",
-      "sha256": "fab1929f7a52214bcbac9c016654252ff06368658ad4dbd0fad508d3050ea1a0",
+      "sha256": "e5546c074eb5a85b0b1476e946a71f3a34746757e28d4a8c396f1f183e00c00e",
       "source_id": "docs:sdk/javascript/api",
       "status": "fetched",
       "title": "API reference"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIConnectionError",
-      "sha256": "8612ee0dd0f71409e944cdd39b477b0c0ac5c8bbf1dc61c62491258414b0aead",
+      "sha256": "147de332473e4633cfcd0c839025a106a7d6bf6f6c6e93ebcbc201f8fc42ede4",
       "source_id": "docs:sdk/javascript/api/classes/APIConnectionError",
       "status": "fetched",
       "title": "Class: APIConnectionError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIError",
-      "sha256": "b548fa2da68f257b24379541229ba40fcd9fde687f2f262d1318dc6fa82f6144",
+      "sha256": "49029aec5a952c991211743ea2f2d244bc0e5e4a830a707d536ce1bf9097ed7a",
       "source_id": "docs:sdk/javascript/api/classes/APIError",
       "status": "fetched",
       "title": "Class: APIError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIPromise",
-      "sha256": "f05b5606c7f4f1272f1fbb47169e953c6c28c4ad84824469fcab91ad14b1261b",
+      "sha256": "48ed0200a4e8c386f62b0fd4eb72b7c2e0b3d1c1f840b87123430c051c30872b",
       "source_id": "docs:sdk/javascript/api/classes/APIPromise",
       "status": "fetched",
       "title": "Class: APIPromise<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APITimeoutError",
-      "sha256": "c9cee34b5e36dccefe8af77c806e45d2865e491fd22a9b92b6f04dc06764c3c8",
+      "sha256": "5980f0e274945aa5ec46fa4b34a281bb2bac1bafc05aff49f30e37872cb38d8e",
       "source_id": "docs:sdk/javascript/api/classes/APITimeoutError",
       "status": "fetched",
       "title": "Class: APITimeoutError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIUserAbortError",
-      "sha256": "5a1c20d36ddab96a3a45848caa5dd275bdea3c90c2ab3ca9505175fa166ebf19",
+      "sha256": "0552a1205f4551c215255454b9e9fc669db1452fbc07520dceef09ef80d8a8fe",
       "source_id": "docs:sdk/javascript/api/classes/APIUserAbortError",
       "status": "fetched",
       "title": "Class: APIUserAbortError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/AuthenticationError",
-      "sha256": "59695b1e5a86816d9308b665113772b7da949fb8501ee2415e784b7a53408c6e",
+      "sha256": "ca4992a5227e30cf0078b636e8c58cea86972a4e5323ee52df45724f6622676c",
       "source_id": "docs:sdk/javascript/api/classes/AuthenticationError",
       "status": "fetched",
       "title": "Class: AuthenticationError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/BadRequestError",
-      "sha256": "e4b57c0076978e052d964a1e1e827ff785b09ecc0310a4f249ed1667da496b75",
+      "sha256": "8ff7c18c040bf6ca135aafe0b9b5172ef09ad2f23328a77846457cde54e7f129",
       "source_id": "docs:sdk/javascript/api/classes/BadRequestError",
       "status": "fetched",
       "title": "Class: BadRequestError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/Image",
-      "sha256": "5fc16be4f5f01c171befb614e79a17509961deb10b78ed1ecffa1a2d01963e6f",
+      "sha256": "fb0897bcb0c101b29917a32e52f17ff7e83b3cf47180f1a53ead34ed8a463894",
       "source_id": "docs:sdk/javascript/api/classes/Image",
       "status": "fetched",
       "title": "Class: Image"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/InternalServerError",
-      "sha256": "50965ede3a5c0b7d982f1ad13caa90fd6d62b01cc2d0481e05703273c30e7a21",
+      "sha256": "3870c446248dfdd3712e039246a21146de6a92ad1860540824e57322c891ae3f",
       "source_id": "docs:sdk/javascript/api/classes/InternalServerError",
       "status": "fetched",
       "title": "Class: InternalServerError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/NotFoundError",
-      "sha256": "dece8f70664cb9c66717bff8f7ccd6342ff062b28967fbde2f13ac659ab482e1",
+      "sha256": "9439a3eb84408395df8ffd477988a7b77dadccb3b0b58b5c69ee9418cae30a47",
       "source_id": "docs:sdk/javascript/api/classes/NotFoundError",
       "status": "fetched",
       "title": "Class: NotFoundError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/PermissionDeniedError",
-      "sha256": "dce39d44a732ed6d3464b6e4777a4410db926a80e7dd0940552af8c1c127ac14",
+      "sha256": "608849919700628f685e3e74ecce0ef8abdd88ea563183b17eb35ad28cc2f1b9",
       "source_id": "docs:sdk/javascript/api/classes/PermissionDeniedError",
       "status": "fetched",
       "title": "Class: PermissionDeniedError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/RateLimitError",
-      "sha256": "70c0975a84e4199a00642414ec341c87f83cf368466e1deb258042b075682233",
+      "sha256": "190368d4520dc631731bd7ffdd4324a738ae314cf383e277e9876e28e881d111",
       "source_id": "docs:sdk/javascript/api/classes/RateLimitError",
       "status": "fetched",
       "title": "Class: RateLimitError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/TypeSafeClient",
-      "sha256": "bd7b2ba0fd1cd1974f1a6938ff8a87126c874d8a981afb7da64c2ae0d9fd26ab",
+      "sha256": "24ca8f3d8f36348254d82cc8b88fb6281fed7739989501f2783a83d2c08074fc",
       "source_id": "docs:sdk/javascript/api/classes/TypeSafeClient",
       "status": "fetched",
       "title": "Class: TypeSafeClient"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/TypeSafeError",
-      "sha256": "bd5e606a7deb8bb42ca1466843415875b92126571a92cffc00d7739dcdf9e1bb",
+      "sha256": "844778c37344f9ecf6e6be24a0ea78fbd415e7be092adb453aaef97818cce949",
       "source_id": "docs:sdk/javascript/api/classes/TypeSafeError",
       "status": "fetched",
       "title": "Class: TypeSafeError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/classes/UnprocessableEntityError",
-      "sha256": "b4f00c05621f5e0f460332816c956a1a59ad465cff057551b576d91afd7664a8",
+      "sha256": "16d2845731f7e2de9a5cc07dd58a9f23e2a1132fb606495e0ab567b9a1cd29c9",
       "source_id": "docs:sdk/javascript/api/classes/UnprocessableEntityError",
       "status": "fetched",
       "title": "Class: UnprocessableEntityError"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/BoxCoordinates",
-      "sha256": "0b4f84c4681c659212c56ef4dfc68bdb0cd5c928dd9619d5a6a5415f2cec23aa",
+      "sha256": "54bf988f91d1f25ffb7f17a469df281eab18f391f4d8bbd1dfc382696176d8fc",
       "source_id": "docs:sdk/javascript/api/interfaces/BoxCoordinates",
       "status": "fetched",
       "title": "Interface: BoxCoordinates"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/BoxQuestion",
-      "sha256": "698a0ce3b7a7143fe950437be33ee315b47fea80c8d30cc7277cea322217664d",
+      "sha256": "038c9e9243fa3085f588772a1ab38c7e46717c81b2d16109e386b7a34f7ce11d",
       "source_id": "docs:sdk/javascript/api/interfaces/BoxQuestion",
       "status": "fetched",
       "title": "Interface: BoxQuestion"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/BoxResponse",
-      "sha256": "d770a3dffc086ec62931034e51fab007691bf4e37e6e84e2864ac5902f2a5769",
+      "sha256": "daa9662cb5b09591777bbdc5691e0b87872861656719defd4a0418af35f710ce",
       "source_id": "docs:sdk/javascript/api/interfaces/BoxResponse",
       "status": "fetched",
       "title": "Interface: BoxResponse"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ChoiceQuestion",
-      "sha256": "8eb6af4c47a5150775d7e249ddc8f073e9ea9cd12d8198c129758b3af26ad83e",
+      "sha256": "e304ca4526cc84503e0b5a546548b3d9a6bd1c9cbf0fb8d75f45b65f75e51ea5",
       "source_id": "docs:sdk/javascript/api/interfaces/ChoiceQuestion",
       "status": "fetched",
       "title": "Interface: ChoiceQuestion<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ChoiceResponse",
-      "sha256": "48e45ae2aba038ae58abfde5dc8100b15d608f2cdefab053c829cf656b93d48e",
+      "sha256": "8c658bc6bfdcf851008474c185a10af868663b301f3ad6a78a5817fca83f2a5a",
       "source_id": "docs:sdk/javascript/api/interfaces/ChoiceResponse",
       "status": "fetched",
       "title": "Interface: ChoiceResponse<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Logger",
-      "sha256": "558eeb22c883984bddd8ab1c2ef659e0e008afd584f857e72ff2108d2902968a",
+      "sha256": "21dd7209b1f4e8184efd1d60cea61af46fee2e55b6b3582d7bf24d2fbf35846c",
       "source_id": "docs:sdk/javascript/api/interfaces/Logger",
       "status": "fetched",
       "title": "Interface: Logger"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ModelCard",
-      "sha256": "998e445327f895b7a8d9017cd8fbc268034248ddaf7cfea85dde90e62422b3b1",
+      "sha256": "7424608866166267daf9133e10e91462d6fad89b1abf70746d35777b7ae09493",
       "source_id": "docs:sdk/javascript/api/interfaces/ModelCard",
       "status": "fetched",
       "title": "Interface: ModelCard"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Models",
-      "sha256": "36fb7bede81d708598f9ba4e766ab253014c97c5304649205a30830850cf0812",
+      "sha256": "261095b4c0f7dc4c1613411019edd78b7d771a1dbb81aac2d3fbf82b2dd399db",
       "source_id": "docs:sdk/javascript/api/interfaces/Models",
       "status": "fetched",
       "title": "Interface: Models"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/NoulQuestion",
-      "sha256": "c46885c18a34c0b48e941da22b9fa5878ffdde30a6c0be50e7b16e242dfebbd7",
+      "sha256": "5084c51ec4187bec686cb27fae08c2b11584b032207b1244f9c0ed4525b42da8",
       "source_id": "docs:sdk/javascript/api/interfaces/NoulQuestion",
       "status": "fetched",
       "title": "Interface: NoulQuestion"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/NoulResponse",
-      "sha256": "4b0cabfd6ed4b3d60279d20b036636e3bf82986adf479a87cb8a12706697dc0a",
+      "sha256": "10ad848346d120e2d57c328de48822a30c66fa17d81651c723a2711535b5bcac",
       "source_id": "docs:sdk/javascript/api/interfaces/NoulResponse",
       "status": "fetched",
       "title": "Interface: NoulResponse"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Questions",
-      "sha256": "508f221b34597ac915ae94cabfe6daa829156142fcee2b20b5c9e07c47cd0512",
+      "sha256": "0eac50e01e4ef4d5e122eef9dfd48e401cd85ca35db58c1f7164d9ff3e956de2",
       "source_id": "docs:sdk/javascript/api/interfaces/Questions",
       "status": "fetched",
       "title": "Interface: Questions"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/RequestOptions",
-      "sha256": "9aaabc0e481ecd41e43aff113c6ef9bf938a0e2534b51299f9cd0a6f8c25746a",
+      "sha256": "73f15ed7b4ee30f7bdeccd9c63bfd80d3e1593e85dc02a77cf7f5fc4bb5c12f6",
       "source_id": "docs:sdk/javascript/api/interfaces/RequestOptions",
       "status": "fetched",
       "title": "Interface: RequestOptions"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/RetryPolicy",
-      "sha256": "bdbf0755c6f5820cc2952270e1030c7c51f4f7e348c589cafdcea95fbc7efca7",
+      "sha256": "1b726454cbcb20a76b04cd76713f7a737a36a6931b0c7a659b1dce8bca0595d3",
       "source_id": "docs:sdk/javascript/api/interfaces/RetryPolicy",
       "status": "fetched",
       "title": "Interface: RetryPolicy"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ScoreQuestion",
-      "sha256": "7cc66638f033a02c5a6ca21e6ab2861fe15d6dcb6895b48d7f638038b056655e",
+      "sha256": "2ac9aa37599a8dcf41f61fb19e482f081b5ab54f90378c19acf1d6c7eff5cd35",
       "source_id": "docs:sdk/javascript/api/interfaces/ScoreQuestion",
       "status": "fetched",
       "title": "Interface: ScoreQuestion<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ScoreResponse",
-      "sha256": "a8176fcfdaf33a944a4eb3f7ac8c9da96b96310cf91dd59a0f988148c3e3e4b8",
+      "sha256": "8e9d62467b0d76209433651e0a8ab6074518b5453d966df89a47d33c99d478f5",
       "source_id": "docs:sdk/javascript/api/interfaces/ScoreResponse",
       "status": "fetched",
       "title": "Interface: ScoreResponse<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/SystemOneRequest",
-      "sha256": "04947227f5774ca39749819f840c346db48275e4e31e14c005dd2c31301775a5",
+      "sha256": "f4c773c3fd754161e1504781edf1102a1f616713cb68da03d765a13f42b298f4",
       "source_id": "docs:sdk/javascript/api/interfaces/SystemOneRequest",
       "status": "fetched",
       "title": "Interface: SystemOneRequest<Q>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/SystemOneResult",
-      "sha256": "45e5e6126c0ca41a09d50403976bb1ec8990e084f6fd8c00e0cd3fdcc0f9a63a",
+      "sha256": "6015b7a6a587763fbc1b283b5635f01f0f95f159e4b8acb1c9a177257f576d9a",
       "source_id": "docs:sdk/javascript/api/interfaces/SystemOneResult",
       "status": "fetched",
       "title": "Interface: SystemOneResult<Q>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/TextWithAssets",
-      "sha256": "65f373e3e8e831571b7d346fabcbfa0dab476d6e88a054bec57e33aaf642668e",
+      "sha256": "d5e92faa59bcf9ff7f1aea5b3d7503454b50b892e095be1936d854a564d7c468",
       "source_id": "docs:sdk/javascript/api/interfaces/TextWithAssets",
       "status": "fetched",
       "title": "Interface: TextWithAssets"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/TypeSafeClientConfig",
-      "sha256": "b7c95829c8b9747861b1249b5aeea7600e8fff728cd01b4a962750f67028586f",
+      "sha256": "359ce446ef941de47e48a0a2166c10a53b06dff223c1a264081ea8df146f60f3",
       "source_id": "docs:sdk/javascript/api/interfaces/TypeSafeClientConfig",
       "status": "fetched",
       "title": "Interface: TypeSafeClientConfig"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Usage",
-      "sha256": "75116c3852ec2e4ecfba817813b4e70a44cdaea78dd591e581b6fc0ca7de996e",
+      "sha256": "f0d2880356ac4349a9018b5177eeb00745cac1c541708a5b83871d54ad7f9a03",
       "source_id": "docs:sdk/javascript/api/interfaces/Usage",
       "status": "fetched",
       "title": "Interface: Usage"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/WithResponse",
-      "sha256": "5888d3dc1c9c875775e5640f59c67845bc38341d5bf6c03fa431be2d44dd89d3",
+      "sha256": "8f3e14beabeb579acb3c5eebdf18da47de6fcf63e65777ae3f7523bee8fcd9de",
       "source_id": "docs:sdk/javascript/api/interfaces/WithResponse",
       "status": "fetched",
       "title": "Interface: WithResponse<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Asset",
-      "sha256": "766723d162531aa3679ee754dfb6de89752e92bae551dd36b036573bb6177e10",
+      "sha256": "16d0db44e830cde0bae30bb2fc96e878bcf5842ec103b455ffe9d50b22f51319",
       "source_id": "docs:sdk/javascript/api/type-aliases/Asset",
       "status": "fetched",
       "title": "Type Alias: Asset"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ChoiceCriteria",
-      "sha256": "a511eba6b5666eee2323e476bb126e868d498d0d486c743a06143c3642dae74d",
+      "sha256": "c6b8be6b095c9cd277c78f33698a8cb1695777a34fb41ef013564e02a66c3f8a",
       "source_id": "docs:sdk/javascript/api/type-aliases/ChoiceCriteria",
       "status": "fetched",
       "title": "Type Alias: ChoiceCriteria"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Compression",
-      "sha256": "73bf0ef0266ed4b23c242ef0b5cbf805bfa3a94e7dcae5186ccce1d37510e325",
+      "sha256": "f402ebfe88649c4eb65e43ff69fb70d28b9d1ad4d42c1830e6ebb14227b92fa4",
       "source_id": "docs:sdk/javascript/api/type-aliases/Compression",
       "status": "fetched",
       "title": "Type Alias: Compression"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ContentValue",
-      "sha256": "4a817169dbeaff7b495fe22d7dc43f4b51c7185345348e2ee54ee491dba23ce3",
+      "sha256": "c2bfcae90a730a6677c68db95b889a274903d36b7e0f598b7cc4607c275145c0",
       "source_id": "docs:sdk/javascript/api/type-aliases/ContentValue",
       "status": "fetched",
       "title": "Type Alias: ContentValue"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Description",
-      "sha256": "92052bd2c7a1bdcd0e837c5942f506800d4e7ebc61c798a3f6199eab7e9d4910",
+      "sha256": "90d4df373d200dd1b597528e0a46d28e0014150b6393281d770faff3e7a5f49b",
       "source_id": "docs:sdk/javascript/api/type-aliases/Description",
       "status": "fetched",
       "title": "Type Alias: Description"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/EntryType",
-      "sha256": "2dea7fa515d8234f93d8b2e5a64c618c9ab969d93b8acdd9a204fa8e3b09e7c0",
+      "sha256": "8f0013579386ab2a38f226b68f5dd41bf4c00369cf4ef020369f51c52bdfea31",
       "source_id": "docs:sdk/javascript/api/type-aliases/EntryType",
       "status": "fetched",
       "title": "Type Alias: EntryType"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/EnvVar",
-      "sha256": "2c979f608bbbd3223980fe5e705dd154515caf5de40cfc66956503de4a0787fb",
+      "sha256": "542324a68cf81b4a7ffbab12465f697f4adab5e508dd9ae0fc856193c2aadec5",
       "source_id": "docs:sdk/javascript/api/type-aliases/EnvVar",
       "status": "fetched",
       "title": "Type Alias: EnvVar"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Fetch",
-      "sha256": "fa9814843bb1c0515d536cb494f866fff7621a5c4713335bd3c0291e0e374ac8",
+      "sha256": "4e89257280b9e5898a5a8574c0fb960a4410baa4cb0ca9fa7d11655a6b9ee29c",
       "source_id": "docs:sdk/javascript/api/type-aliases/Fetch",
       "status": "fetched",
       "title": "Type Alias: Fetch"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/JsonValue",
-      "sha256": "d8c50dd0f6e64e149ef77c4f6ec84f646e705175a4a8fa7636b5d36c375b0d66",
+      "sha256": "13ad6de6fa693da700c4884cd299f0b855e3d4fdd532042cd3741c0a9f922d73",
       "source_id": "docs:sdk/javascript/api/type-aliases/JsonValue",
       "status": "fetched",
       "title": "Type Alias: JsonValue"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/LogLevel",
-      "sha256": "df1424fcfc1ce91f694150312ff6b2935ca8ab7a81ffe9571a0aa179e3b2b227",
+      "sha256": "d872c0038dcdb39a6b1219f5db2db3f07bbcf4f230d55afc3a8f4f0bcbbd27af",
       "source_id": "docs:sdk/javascript/api/type-aliases/LogLevel",
       "status": "fetched",
       "title": "Type Alias: LogLevel"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Question",
-      "sha256": "e0f6967b59a8a6cedd774edbb7d8033a9a17c3a6cc07488cbfa79511c24efba2",
+      "sha256": "125fac90fe2fef300ebdc2c55bbbc35c981dad7269af0802fb66f0cfb524e0b0",
       "source_id": "docs:sdk/javascript/api/type-aliases/Question",
       "status": "fetched",
       "title": "Type Alias: Question"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ResultFor",
-      "sha256": "1770ece11716756e85083b753f17631bb0f97d3a4af334ffe958227f639d905b",
+      "sha256": "51648fe0c0f2d721655f9c0d33360cfc35b1ca326725ac8b5906b6b7df958374",
       "source_id": "docs:sdk/javascript/api/type-aliases/ResultFor",
       "status": "fetched",
       "title": "Type Alias: ResultFor<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ScoreCriteria",
-      "sha256": "3599c4a136502d17c03f817cdd886cb72fa4475696b43b88abe94c6ddab5504c",
+      "sha256": "657caa3814a61a0fa05027afa74d622ddf4e1ba4f76a503cf19371718a8cd564",
       "source_id": "docs:sdk/javascript/api/type-aliases/ScoreCriteria",
       "status": "fetched",
       "title": "Type Alias: ScoreCriteria"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ScoreLegend",
-      "sha256": "87d696ef153ac804eb64f74969dd1c3943654329451f48b1d69b63d07fcc10e4",
+      "sha256": "bd53dfbf3d1c47b27784f6bff40b97e4f3578e0c8ea7ddab8ce666115142ba8b",
       "source_id": "docs:sdk/javascript/api/type-aliases/ScoreLegend",
       "status": "fetched",
       "title": "Type Alias: ScoreLegend<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ScoreOf",
-      "sha256": "4d48845ef08022c23ac175619380b6d151386bf0376f94993805f0547a945301",
+      "sha256": "188360a44f0dbb618a989178304171e73525f1fb2055a2efc1f23827fd1cb78b",
       "source_id": "docs:sdk/javascript/api/type-aliases/ScoreOf",
       "status": "fetched",
       "title": "Type Alias: ScoreOf<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/SentContent",
-      "sha256": "22f902c37ab3df1befc8b35fb1c52f8e2483f6b18b78c0057369dd678a8ac668",
+      "sha256": "99936e68faa8e2bac1554eedc2115aad21af17701d7b4258d3a4dccfda3b1f98",
       "source_id": "docs:sdk/javascript/api/type-aliases/SentContent",
       "status": "fetched",
       "title": "Type Alias: SentContent<T>"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/variables/ENV",
-      "sha256": "91efdb5191eaa019d4bc2f778df33863ebe195cdda5b08c66d560f38d1fcfcac",
+      "sha256": "95c09223deef406e5939ae11cb0c7e019bf9e16e528ee2871c3890826d5d01a5",
       "source_id": "docs:sdk/javascript/api/variables/ENV",
       "status": "fetched",
       "title": "Variable: ENV"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/variables/LOG_LEVELS",
-      "sha256": "8625f9eae048383a30915bc0585a494605d706d43a6bfd8574c737311b0540f2",
+      "sha256": "1d37b5c95ed95ba0fd2afba318000120a525b70d96b3ac7a884b28371b9b4fb1",
       "source_id": "docs:sdk/javascript/api/variables/LOG_LEVELS",
       "status": "fetched",
       "title": "Variable: LOG_LEVELS"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/variables/noul",
-      "sha256": "92d59b910d19e694f0c79e68a9d8d3c9732ee27c0863556f63fe4ba8dc2b460f",
+      "sha256": "d43dcc60abba59f3f41d790917620ea59b8e80c8c6de77bceac2893343e43cfe",
       "source_id": "docs:sdk/javascript/api/variables/noul",
       "status": "fetched",
       "title": "Variable: noul"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/variables/score",
-      "sha256": "64c357591c3c8de5f1ff1bf37f88992daf9011985cf4db526165322f4e3cc028",
+      "sha256": "603f60ab0fc45652868cc055a019b361baf60df4c13270e484c6b52cd0d1d17d",
       "source_id": "docs:sdk/javascript/api/variables/score",
       "status": "fetched",
       "title": "Variable: score"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/variables/VERSION",
-      "sha256": "7ae45d20ede9189a99c57ec22a49b692797f29af4c3a0c50058f57308823571f",
+      "sha256": "70de67ad59a02c058376b005cd58f0997a27340c059d40038df460a5d56659f1",
       "source_id": "docs:sdk/javascript/api/variables/VERSION",
       "status": "fetched",
       "title": "Variable: VERSION"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/variables/withAssets",
-      "sha256": "24fbc04777344f79d5cdd501da93a112a9e49f0a512176496d74c85699c1e528",
+      "sha256": "62765b2c3445681e555c68f28c4204a7801430696d9c2e3872ef08fb6fa0e070",
       "source_id": "docs:sdk/javascript/api/variables/withAssets",
       "status": "fetched",
       "title": "Variable: withAssets"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/functions/box",
-      "sha256": "0057a2ae14d2a4eaa6d5e7062c3c83a93ddab7f90ac9da36e5159ba648013f3a",
+      "sha256": "8f69eb6529b93bf6bbae422258106cedf15005de93a7aa7608a251c3c5b7d287",
       "source_id": "docs:sdk/javascript/api/functions/box",
       "status": "fetched",
       "title": "Function: box()"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/functions/choice",
-      "sha256": "392a54b35ed1e32ceb5037312ec44f00a8ab8680778f266fcd82ec0c79f6144d",
+      "sha256": "7c38ad29d4f5c40fe3984422ce856dc3da23e027bbca1dfea8b3e1665f966fa6",
       "source_id": "docs:sdk/javascript/api/functions/choice",
       "status": "fetched",
       "title": "Function: choice()"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/sdk/javascript/api/functions/image",
-      "sha256": "959bf509e5197808554807d066b2cc05cebc49b2f8ddfb2a34877671b512333e",
+      "sha256": "28f19a0351fbe21d009cbfeb86920501ec64f8f2a400ed6f87b008a720d4ce8c",
       "source_id": "docs:sdk/javascript/api/functions/image",
       "status": "fetched",
       "title": "Function: image()"
     }
   ],
   "removal_safe": true,
-  "retained_count": 149,
+  "retained_count": 151,
   "schema_version": 2
 }

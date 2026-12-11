@@ -1,5 +1,5 @@
 {
-  "fingerprint": "ce3c46cb537432c7cd2eb8d94aefb3bd993f4752e6ab98dbb5f6ce3190fba52e",
+  "fingerprint": "33653e1eee3f96b968222bc46f77eb288622e70b6c5d8f629561ceee9753bb23",
   "items": [
     {
       "complete_section_sha256": "438b17d8cf4be2e8fbe8cb37783ae3ef66f36781d2b2a3528a72c6b51ff07aed",
@@ -268,7 +268,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#adversarial-content"
         }
@@ -288,7 +288,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#choice-option-order"
         }
@@ -308,7 +308,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#contradictory-instructions-and-criteria"
         }
@@ -328,7 +328,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#counting"
         }
@@ -348,7 +348,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#date-and-time-comparison"
         }
@@ -368,7 +368,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#generation"
         }
@@ -388,7 +388,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#indirection"
         }
@@ -408,7 +408,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#large-state-full-of-irrelevant-detail"
         }
@@ -428,7 +428,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#literal-reading"
         }
@@ -448,7 +448,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#math-and-numbers"
         }
@@ -468,7 +468,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#math-using-score"
         }
@@ -488,7 +488,7 @@
       "model": "unversioned",
       "provenance": [
         {
-          "sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
           "source_id": "docs:model-jaggedness",
           "url": "https://docs.typesafe.ai/model-jaggedness.md#numeric-representations"
         }
@@ -501,7 +501,7 @@
       "title": "Numeric representations"
     }
   ],
-  "observed_at": "2026-12-05T06:32:15.317660Z",
+  "observed_at": "2026-12-11T05:53:30.783174Z",
   "schema_version": 1,
   "scope": "Upstream-documented limitations, scoped to the model version their page states, or `unversioned` when it states none; absence does not establish a fix."
 }

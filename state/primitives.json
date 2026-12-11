@@ -1,12 +1,12 @@
 {
-  "fingerprint": "69df26250f99251be95d066bb95d995ae74cc1a0ec2240af1961ec807cd8254d",
+  "fingerprint": "60da047d421f159a45750fb33ab3446d3f96c4934977efb90b11420adf48d692",
   "items": [
     {
       "id": "choice",
       "name": "Choice",
       "observed_title": "Choice",
       "source": {
-        "sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+        "sha256": "56653f48f264d7e1353ce4c86b9fcd66ec7e96a206aa1d466df161eb80f517d0",
         "source_id": "docs:primitives/choice",
         "url": "https://docs.typesafe.ai/primitives/choice"
       },
@@ -17,7 +17,7 @@
       "name": "Noul",
       "observed_title": "Noul",
       "source": {
-        "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+        "sha256": "3608e6c6c001f559880c134888b334e48747f9c4aa27029a7afe06067bebf038",
         "source_id": "docs:primitives/noul",
         "url": "https://docs.typesafe.ai/primitives/noul"
       },
@@ -28,13 +28,13 @@
       "name": "Score",
       "observed_title": "Score",
       "source": {
-        "sha256": "1ebc5e4763bd9a65da60467cac0b8d62ee00f0cbd8e858f8f541230e002a2e97",
+        "sha256": "a3bbb36c3d22c8dee8687d3e14e1d376ff3c342adab4630b5cc49b6dfcc0686c",
         "source_id": "docs:primitives/score",
         "url": "https://docs.typesafe.ai/primitives/score"
       },
       "summary": "Rate content against ordered, descriptive levels."
     }
   ],
-  "observed_at": "2026-11-23T23:55:08.363071Z",
+  "observed_at": "2026-12-11T05:53:30.539120Z",
   "schema_version": 1
 }

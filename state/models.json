@@ -1,5 +1,5 @@
 {
-  "fingerprint": "241eadbaeffaad53b24e1c25ab0d1b1d5ee0a51139787dd39a8fca1ba5022fb8",
+  "fingerprint": "2222a3a79d0ad37597635b51eea64eb30fce45730157056b5266115112d8ff48",
   "models": [
     {
       "id": "jev-latest",
@@ -22,10 +22,10 @@
       "label": "Jev 1.14"
     }
   ],
-  "observed_at": "2026-12-03T06:13:44.740196Z",
+  "observed_at": "2026-12-11T05:53:30.629111Z",
   "provenance": [
     {
-      "sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
+      "sha256": "a0b71b4d9069c6f2dd54589611b53f1c75378608ea573ecb6bde4ba6700398e5",
       "source_id": "docs:models",
       "url": "https://docs.typesafe.ai/models.md"
     }

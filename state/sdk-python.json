@@ -151,10 +151,10 @@
     }
   ],
   "discrepancies": [],
-  "fingerprint": "6b2e2a8b2bbe63a93508addde84bce68f4c3b7a4f77459b4850a91ed52fbe1bb",
+  "fingerprint": "735bb90f78d78f2662f783b6e7b6ccdc9590e1d7fdc79c778df05b84a5920131",
   "main_commit": "023fdc925d740a6ab4a7a31488b75c90e6bd289e",
   "malformed_release_metadata": [],
-  "observed_at": "2026-11-25T21:43:21.150799Z",
+  "observed_at": "2026-12-11T05:53:29.331747Z",
   "package": "typesafe-sdk",
   "provenance": [
     {
@@ -190,7 +190,7 @@
       "documented_changes": [],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -214,7 +214,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -235,7 +235,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -255,7 +255,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -275,7 +275,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -297,7 +297,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -316,7 +316,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -341,7 +341,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }
@@ -360,7 +360,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
           "source_id": "docs:sdk/python/changelog",
           "url": "https://docs.typesafe.ai/sdk/python/changelog.md"
         }

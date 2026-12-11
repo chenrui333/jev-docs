@@ -6,10 +6,10 @@
   ],
   "capabilities": [],
   "discrepancies": [],
-  "fingerprint": "f735c4fb18bac99dbb0ad51b4493fdbdfd9013aa935b6f28dc6960e2e8872163",
+  "fingerprint": "fcb5cb3feb6eac7daac7aedd5b09ac61599a504dbaf33c441d5669a10a069974",
   "main_commit": "23cd91bcba32af875e31be5a6e41bdfd586d33ea",
   "malformed_release_metadata": [],
-  "observed_at": "2026-12-10T03:04:31.237513Z",
+  "observed_at": "2026-12-11T05:53:30.538948Z",
   "package": "@typesafe-ai/sdk",
   "provenance": [
     {
@@ -44,7 +44,7 @@
       "documented_changes": [],
       "documented_changes_provenance": [
         {
-          "sha256": "ad91a2445d50a5f449282d508abe64ea5194feb0ba2daedb9f4615383efe1835",
+          "sha256": "e09c1a1489704ba23d2960fd7fcd3b3b376edd29ec8c85d3d31985b84f365991",
           "source_id": "docs:sdk/javascript/changelog",
           "url": "https://docs.typesafe.ai/sdk/javascript/changelog.md"
         }
@@ -63,7 +63,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "ad91a2445d50a5f449282d508abe64ea5194feb0ba2daedb9f4615383efe1835",
+          "sha256": "e09c1a1489704ba23d2960fd7fcd3b3b376edd29ec8c85d3d31985b84f365991",
           "source_id": "docs:sdk/javascript/changelog",
           "url": "https://docs.typesafe.ai/sdk/javascript/changelog.md"
         }
@@ -91,7 +91,7 @@
       ],
       "documented_changes_provenance": [
         {
-          "sha256": "ad91a2445d50a5f449282d508abe64ea5194feb0ba2daedb9f4615383efe1835",
+          "sha256": "e09c1a1489704ba23d2960fd7fcd3b3b376edd29ec8c85d3d31985b84f365991",
           "source_id": "docs:sdk/javascript/changelog",
           "url": "https://docs.typesafe.ai/sdk/javascript/changelog.md"
         }

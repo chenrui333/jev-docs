@@ -1,5 +1,5 @@
 {
-  "fingerprint": "8752c2ebfa985f6efef0a0e78289a37e1d3744294707830ce8a337b7eaa8b309",
+  "fingerprint": "4407cf1cad92022ac528410edbdcad8e605c500e331e19fe3338c145935420aa",
   "items": [
     {
       "category": "extraction",
@@ -9,12 +9,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "9166c238478b7dbded42165d7b50310d9f4154b5a08d5a7e880534dc86e31c81",
+          "sha256": "b494909fea1b1383a52108ef4e7c7efd7e5ae732fd331f6d47238521e32c455d",
           "source_id": "docs:cookbooks/autoformat",
           "url": "https://docs.typesafe.ai/cookbooks/autoformat.md"
         }
@@ -31,12 +31,12 @@
       "level": "Advanced",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "13a859507c58f6518747ad426ad716005d6cf17ef02ba89e282192c273f21c3e",
+          "sha256": "13d6815d3f7bbc5632b513ba15df9c559666672908e6617f81bc2af6c96f2906",
           "source_id": "docs:cookbooks/autoresearch_feature_discovery",
           "url": "https://docs.typesafe.ai/cookbooks/autoresearch_feature_discovery.md"
         }
@@ -53,12 +53,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "a3bd204becf7be37db1fa2279213170977414a98807b01475aae017e81929a17",
+          "sha256": "e367f8d5851e2913d4ea1940f715685ce98cd8b1e30c5424c399f4dc1dcc2ce0",
           "source_id": "docs:cookbooks/basic_memory",
           "url": "https://docs.typesafe.ai/cookbooks/basic_memory.md"
         }
@@ -75,12 +75,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "5e89d559302bc8319f0551e038b064dfea9ef44eba8174db4cfb09319747efe6",
+          "sha256": "d0b0f3f33e8fc9993bb1648026373fd68fe009a1e37703afd570cada9b56cb76",
           "source_id": "docs:cookbooks/cart_from_primitives",
           "url": "https://docs.typesafe.ai/cookbooks/cart_from_primitives.md"
         }
@@ -97,12 +97,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "3b779e16085b9a78bc447909bb24dab7ce8a2568d852e99d747e5a35d92d7d70",
+          "sha256": "277db93c0efe4b8711ba27c1131820c1ba13a2057a2a013aa896a29989de514a",
           "source_id": "docs:cookbooks/citation_check",
           "url": "https://docs.typesafe.ai/cookbooks/citation_check.md"
         }
@@ -119,12 +119,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "40e2d955cfff72b369859e04d55efdd3db7c02c910e94db974341a24bcc66e73",
+          "sha256": "7fe0456f8511a872266303b577537d947ae432b57d7db1a34cc5227504ad3218",
           "source_id": "docs:cookbooks/classification_using_confidence",
           "url": "https://docs.typesafe.ai/cookbooks/classification_using_confidence.md"
         }
@@ -141,12 +141,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "c8ca790cf2a31ba98845373a83bdbbe4ad3df32347def1cfcb18ebc96d78a1df",
+          "sha256": "e08971f369c9df6ed87db16ec7020823770ce36e4886bed7dc8f660818409887",
           "source_id": "docs:cookbooks/classifying_rag_passages",
           "url": "https://docs.typesafe.ai/cookbooks/classifying_rag_passages.md"
         }
@@ -163,12 +163,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "c8f6bc2167034d1d5c2b4762f6df5c5dbb72bcef0199c0116daa2887dfc84994",
+          "sha256": "12a53be71c4dd4007ce0a751e2efe5fe6a5dc5c40e9a961194a6e65c6e4ab9db",
           "source_id": "docs:cookbooks/consistency_choice_cookbook",
           "url": "https://docs.typesafe.ai/cookbooks/consistency_choice_cookbook.md"
         }
@@ -185,12 +185,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "7191512f0cd34f4c6d8443a347f8d6e68611954d0a1d73f72387f3bb83783c27",
+          "sha256": "bb328e35e9e14ae9e57a10618294b79753378b25e96f03595d1a44d2172c50b2",
           "source_id": "docs:cookbooks/consistency_noul_cookbook",
           "url": "https://docs.typesafe.ai/cookbooks/consistency_noul_cookbook.md"
         }
@@ -207,12 +207,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "a3395bfec3dbb361be23e6eb000585391bd0d177005c0818f1b303213ccd492e",
+          "sha256": "4bce259348fac7b90a8a508f71777a27963e8ee20353be5b39c97c85b37f5cf3",
           "source_id": "docs:cookbooks/date_extraction_cookbook",
           "url": "https://docs.typesafe.ai/cookbooks/date_extraction_cookbook.md"
         }
@@ -229,7 +229,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "7b97983e1e80c44adb37a669037989b9262593e82191ac14cf5888b589543562",
+          "sha256": "38ee39bc228a04f2ee304c54523fc474c8bf4743fb6690709f6829c0b0cb3585",
           "source_id": "docs:cookbooks/dspy_quickstart",
           "url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart.md"
         }
@@ -246,12 +246,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "3d319b8f77dc6a1df1a1a71ecfac2ceb01eb487040209c3f1f534b841743d833",
+          "sha256": "53d60ae52b9f71273a2b361470c0d8b1ff1d627350b3bf5f4a3adfc9323dcb3e",
           "source_id": "docs:cookbooks/entity_alignment",
           "url": "https://docs.typesafe.ai/cookbooks/entity_alignment.md"
         }
@@ -268,12 +268,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "43630d3e286306c03c3cd9dc459a1ebc6b4388e16a39f00cb488cff4554bc339",
+          "sha256": "ebd925f8517501a139b200aaa1ecee868ffe357435a06ce2c98f78a6fd483391",
           "source_id": "docs:cookbooks/feeder_watch",
           "url": "https://docs.typesafe.ai/cookbooks/feeder_watch.md"
         }
@@ -290,12 +290,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "cf7789a9946574221fb37e7b40c078b82a61ea39501433ad94197b23d7713d53",
+          "sha256": "052be712b21b47e0a02fd764834a66ddb05007e321a83bfa1181a9cc16b7bb55",
           "source_id": "docs:cookbooks/function_calling",
           "url": "https://docs.typesafe.ai/cookbooks/function_calling.md"
         }
@@ -312,12 +312,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "a7b78eb910619952531201a12cacbfc095f58d242d45a00a1bcf8fb87ba53edd",
+          "sha256": "2899b95d724b0abd4d231295837af286ee4d02537b57a765cfc936d7a09c7336",
           "source_id": "docs:cookbooks/hierarchical_classification",
           "url": "https://docs.typesafe.ai/cookbooks/hierarchical_classification.md"
         }
@@ -334,12 +334,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "3234fb964a7633989823a36c1b5c5e904d77d95fc3a77bd2bd85774a16274119",
+          "sha256": "a9c008065404f861b1619653332b428c449a0f1fa66648e6dc069ee8ad8dd5ad",
           "source_id": "docs:cookbooks/infinite_cardinality_choice",
           "url": "https://docs.typesafe.ai/cookbooks/infinite_cardinality_choice.md"
         }
@@ -356,12 +356,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "7eceeb1f05c0e7c2f5b94e45ffd88f3a62bb63a3b95896d8044e4b1a2137a595",
+          "sha256": "8404a178e869edf2175fde57fad41e97e759d4f6c35a5e4a2aa23da1d39a5db2",
           "source_id": "docs:cookbooks/intelliprompter",
           "url": "https://docs.typesafe.ai/cookbooks/intelliprompter.md"
         }
@@ -378,7 +378,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "083a7537de8e2daa1fe21e940d740cb5e43325dd3d2a10a89cef203e2b81c76a",
+          "sha256": "8b08ef8c83cd9ba8ee025bdc3fc2aa96539a45d66e9aa16cf49964fb09195ebf",
           "source_id": "docs:cookbooks/langchain_quickstart",
           "url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart.md"
         }
@@ -395,7 +395,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "2d3da71704a6b006bf2f7d9bf7a83136799e5926d2cc58016c7cd8c9bfc3d599",
+          "sha256": "3047f6c301ca65749202f0c08febf4be34ed0cba5fe203ff328563a49f0879d6",
           "source_id": "docs:cookbooks/langchain_safety_gate",
           "url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate.md"
         }
@@ -412,12 +412,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "ba917d9bd4d85e84df86b3b02688ff41fd48cc23c4b8600ffde4a9eca53452d7",
+          "sha256": "3c7bcad69cb9acb8969b12d4b4ce56e85e4bc6a12e77966be4013114d63f39f9",
           "source_id": "docs:cookbooks/llm_guardrails",
           "url": "https://docs.typesafe.ai/cookbooks/llm_guardrails.md"
         }
@@ -427,6 +427,40 @@
       "url": "https://docs.typesafe.ai/cookbooks/llm_guardrails"
     },
     {
+      "category": null,
+      "discovered": true,
+      "id": "cookbooks/n8n_quickstart",
+      "indexed": false,
+      "level": null,
+      "provenance": [
+        {
+          "sha256": "42177561a0c184daa731aeea918a0bb31ca948d64d4b6d90d99f0b495ea62a82",
+          "source_id": "docs:cookbooks/n8n_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/n8n_quickstart.md"
+        }
+      ],
+      "summary": "Ask Jev questions from an n8n workflow and send each message to a team based on the answers.",
+      "title": "n8n quickstart",
+      "url": "https://docs.typesafe.ai/cookbooks/n8n_quickstart"
+    },
+    {
+      "category": null,
+      "discovered": true,
+      "id": "cookbooks/n8n_support_triage",
+      "indexed": false,
+      "level": null,
+      "provenance": [
+        {
+          "sha256": "7546ad5f9bfa7183b85cfb0612c8ce715dd9323756be99afc3149e1e02928b9e",
+          "source_id": "docs:cookbooks/n8n_support_triage",
+          "url": "https://docs.typesafe.ai/cookbooks/n8n_support_triage.md"
+        }
+      ],
+      "summary": "Send support messages to five teams with the TypeSafe AI node's Route operation, hold the ones Jev isn't confident about for a person, and choose the confidence threshold from 50 labeled messages.",
+      "title": "Support inbox triage",
+      "url": "https://docs.typesafe.ai/cookbooks/n8n_support_triage"
+    },
+    {
       "category": "image-processing",
       "discovered": true,
       "id": "cookbooks/ocr_confidence_bounding_boxes",
@@ -434,12 +468,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "f9ae79c148d07fe558a64ecbee3dc2f929a23ec9c5e466d1f5c4418952d3dc22",
+          "sha256": "7b7fc70c1174c96b03335ea81ecebdde52c52ba36fb10622108655f202c861b2",
           "source_id": "docs:cookbooks/ocr_confidence_bounding_boxes",
           "url": "https://docs.typesafe.ai/cookbooks/ocr_confidence_bounding_boxes.md"
         }
@@ -456,12 +490,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "baac9ba19b11ea5c7844cfd4ec3862fb45f58609349cc85a0440ff51036afb29",
+          "sha256": "3f26a92fa0c87f774570d5f56337a41ff2694010aaa6fa517c3367cf49dc2308",
           "source_id": "docs:cookbooks/parallel_questions",
           "url": "https://docs.typesafe.ai/cookbooks/parallel_questions.md"
         }
@@ -478,12 +512,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "8f27f8a424ae54dafc782a8105190d81cb50cb8ae1ea111860bf593284493903",
+          "sha256": "08f982b9fd93a6b7071bf15b821f0c6efdf636c196832c649c6cd59a1208867b",
           "source_id": "docs:cookbooks/pre_parsed_value_extraction_cookbook",
           "url": "https://docs.typesafe.ai/cookbooks/pre_parsed_value_extraction_cookbook.md"
         }
@@ -500,7 +534,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "486e0b20ec16ba9ab3910b489f45602cc0318af466a2d6456a895a920fde0266",
+          "sha256": "df0a3ef2d6ae20de3b59f6c7ea87f068e30f15f22566e32bc4f5747c4c2a740e",
           "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
           "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant.md"
         }
@@ -517,7 +551,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "fa5a4f6ecdccf40563d4e8662b1ebea3279e1fa91a1f98e1d73580766aed4d0c",
+          "sha256": "abb6b56152b3c07cd343fadfcf93d3343e3b96f6500c57590b56ffb781332213",
           "source_id": "docs:cookbooks/pydantic_ai_quickstart",
           "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart.md"
         }
@@ -534,7 +568,7 @@
       "level": null,
       "provenance": [
         {
-          "sha256": "f2e4ded299122405a4574dc943d48bca3d3435fe6fd412bd33b9f0b2ef232746",
+          "sha256": "7476d62cfed9c780ae69da20eaebcda02553e84992504dec215e2c1960b7c5bf",
           "source_id": "docs:cookbooks/question_tuning",
           "url": "https://docs.typesafe.ai/cookbooks/question_tuning.md"
         }
@@ -551,12 +585,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "6e2378e1b2c840cf70dbff2a3a7d9576d6d2a96529dbe00549ab086aec818886",
+          "sha256": "1e21d8ac5c4d56c315fb6035f6bfc551a75ee0f6401db7a24eade4f7baff584c",
           "source_id": "docs:cookbooks/reading_scanned_documents",
           "url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents.md"
         }
@@ -573,12 +607,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "72ca9cd2b0519df40b0cd20b546b2246fe9166bb7e71f02bd64160078b03a6ef",
+          "sha256": "382b84ef164e044281d2df02b22385976ea4c5bd7a811e936ef9c1a3feea925f",
           "source_id": "docs:cookbooks/rerank_typesafe",
           "url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe.md"
         }
@@ -595,12 +629,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "ab959379d5c3dbec42b60b6ec29609d317531fae9f23eebc815d1328e2ef9cbd",
+          "sha256": "eee3cceac2a89853072e1ad8595399a04dbfa71ed7cbc06a8fe26da5bb3047fd",
           "source_id": "docs:cookbooks/sde_cascade",
           "url": "https://docs.typesafe.ai/cookbooks/sde_cascade.md"
         }
@@ -617,12 +651,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "7da3651b7e15b46e36f56e2e88c12337f999a977f17e5d99ceb592bad6a14980",
+          "sha256": "7dd4952309ea9c29a3bba072b81ec377213aa26354dfb1c34a26eeaa7fd79133",
           "source_id": "docs:cookbooks/semantic_find",
           "url": "https://docs.typesafe.ai/cookbooks/semantic_find.md"
         }
@@ -639,12 +673,12 @@
       "level": "Intermediate",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "973478110a9715c44d5d93c4351a1def35695628340a101a9236c48da19add96",
+          "sha256": "172625c257feab8c7031de84353565155aa82ab8c2231fabc014234662d2df86",
           "source_id": "docs:cookbooks/skill_suggestion",
           "url": "https://docs.typesafe.ai/cookbooks/skill_suggestion.md"
         }
@@ -661,12 +695,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "43aef317a4e6356816ef667d45bdda087595dac9a1b3dc99669cc1f681bba033",
+          "sha256": "290e9e8ecc54962bfe4ecac0b670db236ab8911b00c00af1a8aabd59b4835306",
           "source_id": "docs:cookbooks/twitch_chat_filter",
           "url": "https://docs.typesafe.ai/cookbooks/twitch_chat_filter.md"
         }
@@ -683,12 +717,12 @@
       "level": "Beginner",
       "provenance": [
         {
-          "sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
           "source_id": "docs:cookbooks",
           "url": "https://docs.typesafe.ai/cookbooks.md"
         },
         {
-          "sha256": "c712a305a0ab9d389674bbd82a5a6e354cb9941fd16b0847658e515a5cd08043",
+          "sha256": "e09c72d7a3b9552b93ff5d6dab308bbd6bb1a111f4993a719406d148f1b1a8d1",
           "source_id": "docs:cookbooks/verify_llm_outputs",
           "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs.md"
         }
@@ -698,7 +732,7 @@
       "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs"
     }
   ],
-  "observed_at": "2026-12-08T23:35:00.319311Z",
+  "observed_at": "2026-12-11T05:53:30.785331Z",
   "schema_version": 1,
   "scope": "Official cookbook navigation; index membership and canonical discovery are independent. Descriptions are upstream claims, not independently verified benchmarks."
 }

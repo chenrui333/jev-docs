@@ -1,6 +1,6 @@
 {
   "endpoint": "POST https://api.typesafe.ai/v1/systemone",
-  "fingerprint": "8ecebdf3cb2a2830195ff4340fa2465140788b8f365fc0f0d7cd563463f5a6f2",
+  "fingerprint": "fcc52fee683c3d56ff5036ca6d6eb5159420cc978f0b3e42a2ebf40f6639eae5",
   "interpretation": "Explicit OpenAPI schema declarations are extracted; response_shape is a repository interpretation gated by a reviewed schema hash. Examples never establish fields, defaults, or requiredness.",
   "missing_sources": [
     {
@@ -11,19 +11,19 @@
   ],
   "model_default": null,
   "model_required": true,
-  "observed_at": "2026-11-17T07:56:43.410507Z",
+  "observed_at": "2026-12-11T05:53:30.628869Z",
   "properties": {
     "endpoint": {
       "evidence": [
         {
           "excerpt": "- url: https://api.typesafe.ai",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "/v1/systemone:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         }
@@ -54,13 +54,13 @@
       "evidence": [
         {
           "excerpt": "model:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "- model",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         }
@@ -73,25 +73,25 @@
       "evidence": [
         {
           "excerpt": "noul: '#/components/schemas/NoulQuestion'",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "choice: '#/components/schemas/ChoiceQuestion'",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "score: '#/components/schemas/ScoreQuestion'",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "box: '#/components/schemas/BoxQuestion'",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         }
@@ -109,31 +109,31 @@
       "evidence": [
         {
           "excerpt": "SystemOneRequest:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "model:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "state:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "questions:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "assets:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         }
@@ -151,25 +151,25 @@
       "evidence": [
         {
           "excerpt": "SystemOneRequest:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "- model",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "- state",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "- questions",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         }
@@ -186,19 +186,19 @@
       "evidence": [
         {
           "excerpt": "SystemOneResponse:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "answers:",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         },
         {
           "excerpt": "Answers keyed by the question names supplied in the request. Each",
-          "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
           "source_id": "docs:api/system-one",
           "url": "https://docs.typesafe.ai/api/system-one.md"
         }
@@ -213,7 +213,7 @@
   },
   "provenance": [
     {
-      "sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+      "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
       "source_id": "docs:api/system-one",
       "url": "https://docs.typesafe.ai/api/system-one.md"
     }

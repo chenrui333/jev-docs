@@ -1,0 +1,3347 @@
+{
+  "date": "2026-12-11",
+  "events": [
+    {
+      "after_sha256": "1e21d8ac5c4d56c315fb6035f6bfc551a75ee0f6401db7a24eade4f7baff584c",
+      "before_sha256": "6e2378e1b2c840cf70dbff2a3a7d9576d6d2a96529dbe00549ab086aec818886",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/reading_scanned_documents",
+      "id": "01535045f9261a4c34ddc7f3",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "69f5e5013ac1e2cfdf30f1fa",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "1e21d8ac5c4d56c315fb6035f6bfc551a75ee0f6401db7a24eade4f7baff584c",
+          "source_id": "docs:cookbooks/reading_scanned_documents",
+          "url": "https://docs.typesafe.ai/cookbooks/reading_scanned_documents"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/reading_scanned_documents modified in successful discovery."
+    },
+    {
+      "after_sha256": "95c09223deef406e5939ae11cb0c7e019bf9e16e528ee2871c3890826d5d01a5",
+      "before_sha256": "91efdb5191eaa019d4bc2f778df33863ebe195cdda5b08c66d560f38d1fcfcac",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/variables/ENV",
+      "id": "033894c3a505e0b2cec272df",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "7da49498bc11e25a5305b9d1",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "95c09223deef406e5939ae11cb0c7e019bf9e16e528ee2871c3890826d5d01a5",
+          "source_id": "docs:sdk/javascript/api/variables/ENV",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/variables/ENV"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/variables/ENV modified in successful discovery."
+    },
+    {
+      "after_sha256": "eee3cceac2a89853072e1ad8595399a04dbfa71ed7cbc06a8fe26da5bb3047fd",
+      "before_sha256": "ab959379d5c3dbec42b60b6ec29609d317531fae9f23eebc815d1328e2ef9cbd",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/sde_cascade",
+      "id": "033a7abd4432419838f9af0d",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "af45dcb3bb1e526dd4c65c6c",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "eee3cceac2a89853072e1ad8595399a04dbfa71ed7cbc06a8fe26da5bb3047fd",
+          "source_id": "docs:cookbooks/sde_cascade",
+          "url": "https://docs.typesafe.ai/cookbooks/sde_cascade"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/sde_cascade modified in successful discovery."
+    },
+    {
+      "after_sha256": "42c9b99b033e891ed8d303fd03c130e8bef39d470697010ed945875d37d6d6b7",
+      "before_sha256": "3459503c180b3bb063a2b67ad6215eee7f661870471313d1393286bd9184df32",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:integrations",
+      "id": "034255d4d2eae2045962806f",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "db7a038c172e17dc83b49c6a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "42c9b99b033e891ed8d303fd03c130e8bef39d470697010ed945875d37d6d6b7",
+          "source_id": "docs:integrations",
+          "url": "https://docs.typesafe.ai/integrations"
+        }
+      ],
+      "summary": "Documentation page docs:integrations modified in successful discovery."
+    },
+    {
+      "after_sha256": "b1834705440e44ce4ffae1c8676ded23e61357fa4d5b5d7b613d662ef1174f7e",
+      "before_sha256": "95cc38e26e4b85531537fbc6b71b8f6a903d92bcf9a41c7e0825f0bedd39ab81",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/types/responses",
+      "id": "070c140dbc684e5ce2794507",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "41ba8ee615089106f7e130c7",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "b1834705440e44ce4ffae1c8676ded23e61357fa4d5b5d7b613d662ef1174f7e",
+          "source_id": "docs:sdk/python/api/types/responses",
+          "url": "https://docs.typesafe.ai/sdk/python/api/types/responses"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/types/responses modified in successful discovery."
+    },
+    {
+      "after_sha256": "8e9d62467b0d76209433651e0a8ab6074518b5453d966df89a47d33c99d478f5",
+      "before_sha256": "a8176fcfdaf33a944a4eb3f7ac8c9da96b96310cf91dd59a0f988148c3e3e4b8",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/ScoreResponse",
+      "id": "07d8bee9324badb934612cf1",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f79cc7e9a2bbbe2c89244093",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8e9d62467b0d76209433651e0a8ab6074518b5453d966df89a47d33c99d478f5",
+          "source_id": "docs:sdk/javascript/api/interfaces/ScoreResponse",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ScoreResponse"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/ScoreResponse modified in successful discovery."
+    },
+    {
+      "after_sha256": "eb802e7fea2e45c0660031b732709f2ef6a4fcecf28f63e5165de65c963f1ee1",
+      "before_sha256": "7096594f14e77d4d839851c2505e0365813a5f2eaa0a5cf91fa89a81c7ee1df5",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/types/assets",
+      "id": "07dcd12cf9756e331c69a90c",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "6f4f0475a9375f84a561f744",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "eb802e7fea2e45c0660031b732709f2ef6a4fcecf28f63e5165de65c963f1ee1",
+          "source_id": "docs:sdk/python/api/types/assets",
+          "url": "https://docs.typesafe.ai/sdk/python/api/types/assets"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/types/assets modified in successful discovery."
+    },
+    {
+      "after_sha256": "358cf3f07a3f03ce57b33333e34c30b5ccfa1663613379989aa8da8f0718d6b4",
+      "before_sha256": "a0da49938266c156cab4c0cb56a933ce40bf8cbe36f373594bee4a723978a2bf",
+      "category": "practice",
+      "change": "modified",
+      "entity": "state-only-relevant-context",
+      "id": "084fb36cc798c4b9f3c8dca7",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "bf456f2b27db99aac6a4b4f0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "b5a8ab367387e2c0f1d8417ccad41e043538a11d9af661f116fdaf747d184bd9",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "excerpt": "Do not rely on knowledge stored in model weights when current information can come from your own knowledge base.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        }
+      ],
+      "summary": "Practice state-only-relevant-context evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
+      "before_sha256": "a5c68bb00afd2c75504b5a9a07a497253f2b03380953b56934ddd80767f63c3d",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:api/system-one",
+      "id": "09e1d0342d0b659a3b43f214",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "22de294f76e868df73664b4d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "966a4990ee38e08727b1c2ae2135a1905c690ac1e3bb084919ff82b3cab0c532",
+          "source_id": "docs:api/system-one",
+          "url": "https://docs.typesafe.ai/api/system-one"
+        }
+      ],
+      "summary": "Documentation page docs:api/system-one modified in successful discovery."
+    },
+    {
+      "after_sha256": "7b7fc70c1174c96b03335ea81ecebdde52c52ba36fb10622108655f202c861b2",
+      "before_sha256": "f9ae79c148d07fe558a64ecbee3dc2f929a23ec9c5e466d1f5c4418952d3dc22",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/ocr_confidence_bounding_boxes",
+      "id": "0aefecc1d582d72860b361d4",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "8ba9b05b20f4ab2f80917621",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7b7fc70c1174c96b03335ea81ecebdde52c52ba36fb10622108655f202c861b2",
+          "source_id": "docs:cookbooks/ocr_confidence_bounding_boxes",
+          "url": "https://docs.typesafe.ai/cookbooks/ocr_confidence_bounding_boxes"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/ocr_confidence_bounding_boxes modified in successful discovery."
+    },
+    {
+      "after_sha256": "45fcd2bd91d62a55490f67d960e8ab5df0722faab908b3813d7687218f801f4a",
+      "before_sha256": "c62b1f421906fdf11028f49f424ae14bd567dcaabe1a35cb37f0e32e15d4383c",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:demos/airbnb-listing-search",
+      "id": "0b026aafbf8cc9020331f873",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "97498e54bf58b90b5b790bac",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "45fcd2bd91d62a55490f67d960e8ab5df0722faab908b3813d7687218f801f4a",
+          "source_id": "docs:demos/airbnb-listing-search",
+          "url": "https://docs.typesafe.ai/demos/airbnb-listing-search"
+        }
+      ],
+      "summary": "Documentation page docs:demos/airbnb-listing-search modified in successful discovery."
+    },
+    {
+      "after_sha256": "e304ca4526cc84503e0b5a546548b3d9a6bd1c9cbf0fb8d75f45b65f75e51ea5",
+      "before_sha256": "8eb6af4c47a5150775d7e249ddc8f073e9ea9cd12d8198c129758b3af26ad83e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/ChoiceQuestion",
+      "id": "0b40caf80255d34f63d3e45b",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "dd4ec2f55101722cdf9a2aa7",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "e304ca4526cc84503e0b5a546548b3d9a6bd1c9cbf0fb8d75f45b65f75e51ea5",
+          "source_id": "docs:sdk/javascript/api/interfaces/ChoiceQuestion",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ChoiceQuestion"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/ChoiceQuestion modified in successful discovery."
+    },
+    {
+      "after_sha256": "8c579508dc6872a9eafac116101d97492bef7c944250fc8516998ebca7d10ffe",
+      "before_sha256": "a589efc998840cae4c78d60d2ca452dae64d1285dd63e100017b0ef9363aabba",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/constants",
+      "id": "0bfbfcc550753a61f2812f16",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "0e2b195c6b06c861076f8d2d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8c579508dc6872a9eafac116101d97492bef7c944250fc8516998ebca7d10ffe",
+          "source_id": "docs:sdk/python/api/constants",
+          "url": "https://docs.typesafe.ai/sdk/python/api/constants"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/constants modified in successful discovery."
+    },
+    {
+      "after_sha256": "e09c72d7a3b9552b93ff5d6dab308bbd6bb1a111f4993a719406d148f1b1a8d1",
+      "before_sha256": "c712a305a0ab9d389674bbd82a5a6e354cb9941fd16b0847658e515a5cd08043",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/verify_llm_outputs",
+      "id": "0f409875d1dd943dd8e95927",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "edf2615245e3596ae39c8ea6",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "e09c72d7a3b9552b93ff5d6dab308bbd6bb1a111f4993a719406d148f1b1a8d1",
+          "source_id": "docs:cookbooks/verify_llm_outputs",
+          "url": "https://docs.typesafe.ai/cookbooks/verify_llm_outputs"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/verify_llm_outputs modified in successful discovery."
+    },
+    {
+      "after_sha256": "57d8d2f69922612a656826805aec9474304bc999200d094c248bf1409eaea519",
+      "before_sha256": null,
+      "category": "cookbook",
+      "change": "added",
+      "entity": "cookbooks/n8n_quickstart",
+      "id": "0fd73534f88a0e30400b8ab5",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "42177561a0c184daa731aeea918a0bb31ca948d64d4b6d90d99f0b495ea62a82",
+          "source_id": "docs:cookbooks/n8n_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/n8n_quickstart.md"
+        }
+      ],
+      "summary": "Ask Jev questions from an n8n workflow and send each message to a team based on the answers."
+    },
+    {
+      "after_sha256": "13ad6de6fa693da700c4884cd299f0b855e3d4fdd532042cd3741c0a9f922d73",
+      "before_sha256": "d8c50dd0f6e64e149ef77c4f6ec84f646e705175a4a8fa7636b5d36c375b0d66",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/JsonValue",
+      "id": "100ddd3a80c8407fd2b4b113",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2e5b8327abd4b1c944e6a2e5",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "13ad6de6fa693da700c4884cd299f0b855e3d4fdd532042cd3741c0a9f922d73",
+          "source_id": "docs:sdk/javascript/api/type-aliases/JsonValue",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/JsonValue"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/JsonValue modified in successful discovery."
+    },
+    {
+      "after_sha256": "5e19ffeac40b27413a7c020f8a2e7a28efd9bf9b796400fd0091d943e7a9b5af",
+      "before_sha256": "ee8115aa11d41ae06dfd427c9e1dc0fb454edd9a4fabe75f5dbd2f7b97daf5fd",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:demos",
+      "id": "141b51de9b791086aad9ed66",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "9d4671c636788e8e0e75991f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5e19ffeac40b27413a7c020f8a2e7a28efd9bf9b796400fd0091d943e7a9b5af",
+          "source_id": "docs:demos",
+          "url": "https://docs.typesafe.ai/demos"
+        }
+      ],
+      "summary": "Documentation page docs:demos modified in successful discovery."
+    },
+    {
+      "after_sha256": "6015b7a6a587763fbc1b283b5635f01f0f95f159e4b8acb1c9a177257f576d9a",
+      "before_sha256": "45e5e6126c0ca41a09d50403976bb1ec8990e084f6fd8c00e0cd3fdcc0f9a63a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/SystemOneResult",
+      "id": "1744512185a3a8116054cb3d",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "6a155006be5d0cd34ac6ff2e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "6015b7a6a587763fbc1b283b5635f01f0f95f159e4b8acb1c9a177257f576d9a",
+          "source_id": "docs:sdk/javascript/api/interfaces/SystemOneResult",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/SystemOneResult"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/SystemOneResult modified in successful discovery."
+    },
+    {
+      "after_sha256": "5207e67af57b365141f3c7f20587ee2422f5e320fc574134b5be29b9a5b41d32",
+      "before_sha256": "2a0d5e56f8cc7f1520e88f5b3266a2d23a7672882292d78f58964969d7f3c0ff",
+      "category": "practice",
+      "change": "modified",
+      "entity": "jev-complements-generative-agents",
+      "id": "18b792155a67f6b3d54e44a4",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "350d25a617e07b12c50cd646",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "7d9d97c158011c9e77ffa61c5fa533c686be741a71be6003af82f161d7511324",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "412c9a972278f82aac2510ae5b23f347894ca87c2c0642ce9cecf5efd1ea6c9e",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        },
+        {
+          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
+          "excerpt": "Use Jev inside an app or agent you're building — for routing, classification, scoring, guardrails, or any structured decision",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        }
+      ],
+      "summary": "Practice jev-complements-generative-agents evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
+      "before_sha256": "818e944094658293ddf4741015e4be7854b266a013ea2ff0f687f1ee46a22753",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/changelog",
+      "id": "18bff48c97aef2861cb4ed77",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3169622e60286c5af82e5e7d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "26226f767934e2392c44e8cd9d2e1354d3102bc427aa2d999b6c3ba7586343d4",
+          "source_id": "docs:sdk/python/changelog",
+          "url": "https://docs.typesafe.ai/sdk/python/changelog"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/changelog modified in successful discovery."
+    },
+    {
+      "after_sha256": "290e9e8ecc54962bfe4ecac0b670db236ab8911b00c00af1a8aabd59b4835306",
+      "before_sha256": "43aef317a4e6356816ef667d45bdda087595dac9a1b3dc99669cc1f681bba033",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/twitch_chat_filter",
+      "id": "19116c542387b444d8100cf3",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "51f4a1845ee84a3b31c1f547",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "290e9e8ecc54962bfe4ecac0b670db236ab8911b00c00af1a8aabd59b4835306",
+          "source_id": "docs:cookbooks/twitch_chat_filter",
+          "url": "https://docs.typesafe.ai/cookbooks/twitch_chat_filter"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/twitch_chat_filter modified in successful discovery."
+    },
+    {
+      "after_sha256": "73f15ed7b4ee30f7bdeccd9c63bfd80d3e1593e85dc02a77cf7f5fc4bb5c12f6",
+      "before_sha256": "9aaabc0e481ecd41e43aff113c6ef9bf938a0e2534b51299f9cd0a6f8c25746a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/RequestOptions",
+      "id": "198c7fb55199dabee97ec36a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "810229fb5aca7e000d23c1d6",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "73f15ed7b4ee30f7bdeccd9c63bfd80d3e1593e85dc02a77cf7f5fc4bb5c12f6",
+          "source_id": "docs:sdk/javascript/api/interfaces/RequestOptions",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/RequestOptions"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/RequestOptions modified in successful discovery."
+    },
+    {
+      "after_sha256": "9019a00632267c41047807320e71691408f064d7085f28d71b674e3dc7409361",
+      "before_sha256": "2a3cb4a25b3c9dbd16dd7b7e6c00ccef1a9bec10ab515816a669fa75db198c2a",
+      "category": "practice",
+      "change": "modified",
+      "entity": "typed-output-is-not-truth",
+      "id": "1a80975170f5c66df520fef2",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f035c97c37035591243126d1",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "8e1649a014ad783ecc034ee2eaf961cd1f82e424a3b3ad7427e498275aa24fe3",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "3da12211cd7970c4e460c3ebcf57d4092e38eecfc09d7b247fa43d3e9002648b",
+          "source_id": "docs:concepts/system-one",
+          "url": "https://docs.typesafe.ai/concepts/system-one.md"
+        },
+        {
+          "context_sha256": "ebc8d887c556ef62f6ca4afe5fbf5614f6e2bd3f7f2f5f18a4028d69391509bc",
+          "excerpt": "Because System One models return typed, constrained outputs rather than free-form text, your code can inspect and combine its answers into predictable workflows.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
+          "source_id": "docs:concepts/system-one",
+          "url": "https://docs.typesafe.ai/concepts/system-one.md"
+        }
+      ],
+      "summary": "Practice typed-output-is-not-truth evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "b94da427d6865044a7b99978b1d14b0b87946952288300725b83f66522ac520b",
+      "before_sha256": "55e6fba34e01bcbcd708af2e290939a6b294caa91b060b5eb5be3ecaabd4198b",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/types/common",
+      "id": "1ae6941c788c7295afa45712",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2c1c9ebc591d59d535db5a5f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "b94da427d6865044a7b99978b1d14b0b87946952288300725b83f66522ac520b",
+          "source_id": "docs:sdk/python/api/types/common",
+          "url": "https://docs.typesafe.ai/sdk/python/api/types/common"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/types/common modified in successful discovery."
+    },
+    {
+      "after_sha256": "038c9e9243fa3085f588772a1ab38c7e46717c81b2d16109e386b7a34f7ce11d",
+      "before_sha256": "698a0ce3b7a7143fe950437be33ee315b47fea80c8d30cc7277cea322217664d",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/BoxQuestion",
+      "id": "1af3bbf4858835f49a14506e",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2d89fba8475ab548e1937e8e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "038c9e9243fa3085f588772a1ab38c7e46717c81b2d16109e386b7a34f7ce11d",
+          "source_id": "docs:sdk/javascript/api/interfaces/BoxQuestion",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/BoxQuestion"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/BoxQuestion modified in successful discovery."
+    },
+    {
+      "after_sha256": "2a46f082aaed6a13167265d818d75a27167ca0f64a159c251ca6c1dcdd9398e2",
+      "before_sha256": "6ef903204ee1bfd976e443027d6c27278898574f51df4592c4e3fdc076204305",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/retries",
+      "id": "1bdbafbca40ce1a75fbebe93",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "90107864d07ad8ab9bafb855",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "2a46f082aaed6a13167265d818d75a27167ca0f64a159c251ca6c1dcdd9398e2",
+          "source_id": "docs:sdk/python/api/retries",
+          "url": "https://docs.typesafe.ai/sdk/python/api/retries"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/retries modified in successful discovery."
+    },
+    {
+      "after_sha256": "d5e92faa59bcf9ff7f1aea5b3d7503454b50b892e095be1936d854a564d7c468",
+      "before_sha256": "65f373e3e8e831571b7d346fabcbfa0dab476d6e88a054bec57e33aaf642668e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/TextWithAssets",
+      "id": "1d6b1ced76c7c5437af1ee7f",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "018052ac54a8b5afa37fec41",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d5e92faa59bcf9ff7f1aea5b3d7503454b50b892e095be1936d854a564d7c468",
+          "source_id": "docs:sdk/javascript/api/interfaces/TextWithAssets",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/TextWithAssets"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/TextWithAssets modified in successful discovery."
+    },
+    {
+      "after_sha256": "a08c454b7f2d359b029ce647fb0832f1c6622d9a2e315bc753dcef21b9686856",
+      "before_sha256": "53b248a5d01f99acbc189837757eb59ed9cc144f4c71c892a84bd5dcc02a48ee",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:patterns",
+      "id": "1dd9bbf43e31b069fb4f61ae",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "828252ccb9429979bcaf09fe",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a08c454b7f2d359b029ce647fb0832f1c6622d9a2e315bc753dcef21b9686856",
+          "source_id": "docs:patterns",
+          "url": "https://docs.typesafe.ai/patterns"
+        }
+      ],
+      "summary": "Documentation page docs:patterns modified in successful discovery."
+    },
+    {
+      "after_sha256": "657caa3814a61a0fa05027afa74d622ddf4e1ba4f76a503cf19371718a8cd564",
+      "before_sha256": "3599c4a136502d17c03f817cdd886cb72fa4475696b43b88abe94c6ddab5504c",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/ScoreCriteria",
+      "id": "2281acd48a8facca53bc463d",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f62703ea9377f6bbdaf2bc04",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "657caa3814a61a0fa05027afa74d622ddf4e1ba4f76a503cf19371718a8cd564",
+          "source_id": "docs:sdk/javascript/api/type-aliases/ScoreCriteria",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ScoreCriteria"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/ScoreCriteria modified in successful discovery."
+    },
+    {
+      "after_sha256": "48ed0200a4e8c386f62b0fd4eb72b7c2e0b3d1c1f840b87123430c051c30872b",
+      "before_sha256": "f05b5606c7f4f1272f1fbb47169e953c6c28c4ad84824469fcab91ad14b1261b",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/APIPromise",
+      "id": "25d61f5bbab6ef1cc14bcdb2",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "b3da553be508c305d3b823aa",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "48ed0200a4e8c386f62b0fd4eb72b7c2e0b3d1c1f840b87123430c051c30872b",
+          "source_id": "docs:sdk/javascript/api/classes/APIPromise",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIPromise"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/APIPromise modified in successful discovery."
+    },
+    {
+      "after_sha256": "16d2845731f7e2de9a5cc07dd58a9f23e2a1132fb606495e0ab567b9a1cd29c9",
+      "before_sha256": "b4f00c05621f5e0f460332816c956a1a59ad465cff057551b576d91afd7664a8",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/UnprocessableEntityError",
+      "id": "27392cbba368a8014b0be076",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "6edf7df5c369cc55a2d9208e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "16d2845731f7e2de9a5cc07dd58a9f23e2a1132fb606495e0ab567b9a1cd29c9",
+          "source_id": "docs:sdk/javascript/api/classes/UnprocessableEntityError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/UnprocessableEntityError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/UnprocessableEntityError modified in successful discovery."
+    },
+    {
+      "after_sha256": "4bce259348fac7b90a8a508f71777a27963e8ee20353be5b39c97c85b37f5cf3",
+      "before_sha256": "a3395bfec3dbb361be23e6eb000585391bd0d177005c0818f1b303213ccd492e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/date_extraction_cookbook",
+      "id": "27524b14f8a0891fdbec9a6a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "73c632eeba372685c78773fd",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "4bce259348fac7b90a8a508f71777a27963e8ee20353be5b39c97c85b37f5cf3",
+          "source_id": "docs:cookbooks/date_extraction_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/date_extraction_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/date_extraction_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "052be712b21b47e0a02fd764834a66ddb05007e321a83bfa1181a9cc16b7bb55",
+      "before_sha256": "cf7789a9946574221fb37e7b40c078b82a61ea39501433ad94197b23d7713d53",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/function_calling",
+      "id": "2aa84fb82ba7f162338e43f7",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "7e77a8c88a7d496b413764e4",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "052be712b21b47e0a02fd764834a66ddb05007e321a83bfa1181a9cc16b7bb55",
+          "source_id": "docs:cookbooks/function_calling",
+          "url": "https://docs.typesafe.ai/cookbooks/function_calling"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/function_calling modified in successful discovery."
+    },
+    {
+      "after_sha256": "3608e6c6c001f559880c134888b334e48747f9c4aa27029a7afe06067bebf038",
+      "before_sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:primitives/noul",
+      "id": "2c611108e9bbe84e030061a0",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "7741443c2115ddec5612e405",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3608e6c6c001f559880c134888b334e48747f9c4aa27029a7afe06067bebf038",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul"
+        }
+      ],
+      "summary": "Documentation page docs:primitives/noul modified in successful discovery."
+    },
+    {
+      "after_sha256": "18f30456b1a8f4dfe3eee105066ef16a78787f2ca58f497c00463c848e0d93b6",
+      "before_sha256": "0904b7824ec37ddb4064d8d6c063d998257e60730c2dad58e5f0ee81ca83c337",
+      "category": "practice",
+      "change": "modified",
+      "entity": "domain-calibrated-thresholds",
+      "id": "32e9fdbe222d65aa5480caeb",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "1dd860cbc10605e569808714",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "6ec9f3407b8a7f66c2659786206b3bed0f82fea805e500693d905153d413ea5a",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "Different actions within the same system should use different thresholds depending on the consequences of getting it wrong.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        }
+      ],
+      "summary": "Practice domain-calibrated-thresholds evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "3047f6c301ca65749202f0c08febf4be34ed0cba5fe203ff328563a49f0879d6",
+      "before_sha256": "2d3da71704a6b006bf2f7d9bf7a83136799e5926d2cc58016c7cd8c9bfc3d599",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/langchain_safety_gate",
+      "id": "34af71dc52e3be72d4a588cc",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "306fcf32d157bcde03e94193",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3047f6c301ca65749202f0c08febf4be34ed0cba5fe203ff328563a49f0879d6",
+          "source_id": "docs:cookbooks/langchain_safety_gate",
+          "url": "https://docs.typesafe.ai/cookbooks/langchain_safety_gate"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/langchain_safety_gate modified in successful discovery."
+    },
+    {
+      "after_sha256": "fb0897bcb0c101b29917a32e52f17ff7e83b3cf47180f1a53ead34ed8a463894",
+      "before_sha256": "5fc16be4f5f01c171befb614e79a17509961deb10b78ed1ecffa1a2d01963e6f",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/Image",
+      "id": "34bd5b461fb5a272a8a33ba3",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "05a6d0069eb26ef2892c35bf",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "fb0897bcb0c101b29917a32e52f17ff7e83b3cf47180f1a53ead34ed8a463894",
+          "source_id": "docs:sdk/javascript/api/classes/Image",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/Image"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/Image modified in successful discovery."
+    },
+    {
+      "after_sha256": "f91f397d70103853bb40656abcf7be30e1e914538f5e5981563ddc1e4f4e180b",
+      "before_sha256": "54dcc4ac9e561414df0d7fa5c037e0dc73073133d85054940701a7dddecc9ebb",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/clients/sync",
+      "id": "34db67739a2adf5d193896fd",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "53d493708b813df1c82973a7",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "f91f397d70103853bb40656abcf7be30e1e914538f5e5981563ddc1e4f4e180b",
+          "source_id": "docs:sdk/python/api/clients/sync",
+          "url": "https://docs.typesafe.ai/sdk/python/api/clients/sync"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/clients/sync modified in successful discovery."
+    },
+    {
+      "after_sha256": "a9c008065404f861b1619653332b428c449a0f1fa66648e6dc069ee8ad8dd5ad",
+      "before_sha256": "3234fb964a7633989823a36c1b5c5e904d77d95fc3a77bd2bd85774a16274119",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/infinite_cardinality_choice",
+      "id": "360fa446d19d0c449705ed60",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3c60b47d0de2dea4c387e2c2",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a9c008065404f861b1619653332b428c449a0f1fa66648e6dc069ee8ad8dd5ad",
+          "source_id": "docs:cookbooks/infinite_cardinality_choice",
+          "url": "https://docs.typesafe.ai/cookbooks/infinite_cardinality_choice"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/infinite_cardinality_choice modified in successful discovery."
+    },
+    {
+      "after_sha256": "e09c1a1489704ba23d2960fd7fcd3b3b376edd29ec8c85d3d31985b84f365991",
+      "before_sha256": "ad91a2445d50a5f449282d508abe64ea5194feb0ba2daedb9f4615383efe1835",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/changelog",
+      "id": "3618ab6d606cc241992dcccf",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "16c85e45bc099034e67d3667",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "e09c1a1489704ba23d2960fd7fcd3b3b376edd29ec8c85d3d31985b84f365991",
+          "source_id": "docs:sdk/javascript/changelog",
+          "url": "https://docs.typesafe.ai/sdk/javascript/changelog"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/changelog modified in successful discovery."
+    },
+    {
+      "after_sha256": "8ff7c18c040bf6ca135aafe0b9b5172ef09ad2f23328a77846457cde54e7f129",
+      "before_sha256": "e4b57c0076978e052d964a1e1e827ff785b09ecc0310a4f249ed1667da496b75",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/BadRequestError",
+      "id": "38c32965723c46b24c1cd5fb",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "c506a72b0ad236c7a4c7e40c",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8ff7c18c040bf6ca135aafe0b9b5172ef09ad2f23328a77846457cde54e7f129",
+          "source_id": "docs:sdk/javascript/api/classes/BadRequestError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/BadRequestError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/BadRequestError modified in successful discovery."
+    },
+    {
+      "after_sha256": "1d37b5c95ed95ba0fd2afba318000120a525b70d96b3ac7a884b28371b9b4fb1",
+      "before_sha256": "8625f9eae048383a30915bc0585a494605d706d43a6bfd8574c737311b0540f2",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/variables/LOG_LEVELS",
+      "id": "3f832e5079b36b4e466fa127",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "7ae06a1e387b657f17f7a573",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "1d37b5c95ed95ba0fd2afba318000120a525b70d96b3ac7a884b28371b9b4fb1",
+          "source_id": "docs:sdk/javascript/api/variables/LOG_LEVELS",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/variables/LOG_LEVELS"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/variables/LOG_LEVELS modified in successful discovery."
+    },
+    {
+      "after_sha256": "190368d4520dc631731bd7ffdd4324a738ae314cf383e277e9876e28e881d111",
+      "before_sha256": "70c0975a84e4199a00642414ec341c87f83cf368466e1deb258042b075682233",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/RateLimitError",
+      "id": "40a81fef756c793400b767fd",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "e9feefaf1e8a0970976b317b",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "190368d4520dc631731bd7ffdd4324a738ae314cf383e277e9876e28e881d111",
+          "source_id": "docs:sdk/javascript/api/classes/RateLimitError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/RateLimitError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/RateLimitError modified in successful discovery."
+    },
+    {
+      "after_sha256": "56653f48f264d7e1353ce4c86b9fcd66ec7e96a206aa1d466df161eb80f517d0",
+      "before_sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:primitives/choice",
+      "id": "4169a8d1c47d152dfb512e62",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "9cb2eda9c04d4bf5fdae7fbb",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "56653f48f264d7e1353ce4c86b9fcd66ec7e96a206aa1d466df161eb80f517d0",
+          "source_id": "docs:primitives/choice",
+          "url": "https://docs.typesafe.ai/primitives/choice"
+        }
+      ],
+      "summary": "Documentation page docs:primitives/choice modified in successful discovery."
+    },
+    {
+      "after_sha256": "0ffa016749076b4111322023ba836cce8782d2f0bf34827c603071791b13ff50",
+      "before_sha256": "4d34d20732b496c54011e5a58cd2ae768190ac30e13a6fe877a2c7105dcdaf50",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:changelog",
+      "id": "46529588af5b7c47d642dc76",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "e58f93444341fbe045a4b100",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "0ffa016749076b4111322023ba836cce8782d2f0bf34827c603071791b13ff50",
+          "source_id": "docs:changelog",
+          "url": "https://docs.typesafe.ai/changelog"
+        }
+      ],
+      "summary": "Documentation page docs:changelog modified in successful discovery."
+    },
+    {
+      "after_sha256": "261095b4c0f7dc4c1613411019edd78b7d771a1dbb81aac2d3fbf82b2dd399db",
+      "before_sha256": "36fb7bede81d708598f9ba4e766ab253014c97c5304649205a30830850cf0812",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/Models",
+      "id": "4a115d56ce2228384a2f85bd",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "0a1d1c8879fb7b1afba11b49",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "261095b4c0f7dc4c1613411019edd78b7d771a1dbb81aac2d3fbf82b2dd399db",
+          "source_id": "docs:sdk/javascript/api/interfaces/Models",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Models"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/Models modified in successful discovery."
+    },
+    {
+      "after_sha256": "21dd7209b1f4e8184efd1d60cea61af46fee2e55b6b3582d7bf24d2fbf35846c",
+      "before_sha256": "558eeb22c883984bddd8ab1c2ef659e0e008afd584f857e72ff2108d2902968a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/Logger",
+      "id": "4a6185fe87285404383d299c",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "138d645e4559695e769af6e0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "21dd7209b1f4e8184efd1d60cea61af46fee2e55b6b3582d7bf24d2fbf35846c",
+          "source_id": "docs:sdk/javascript/api/interfaces/Logger",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Logger"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/Logger modified in successful discovery."
+    },
+    {
+      "after_sha256": "412c9a972278f82aac2510ae5b23f347894ca87c2c0642ce9cecf5efd1ea6c9e",
+      "before_sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:introduction/coding-agents",
+      "id": "4c0f9842829ddff3d7fe7b1e",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3f18873b89b5e4ce24563e4d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "412c9a972278f82aac2510ae5b23f347894ca87c2c0642ce9cecf5efd1ea6c9e",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents"
+        }
+      ],
+      "summary": "Documentation page docs:introduction/coding-agents modified in successful discovery."
+    },
+    {
+      "after_sha256": "08f982b9fd93a6b7071bf15b821f0c6efdf636c196832c649c6cd59a1208867b",
+      "before_sha256": "8f27f8a424ae54dafc782a8105190d81cb50cb8ae1ea111860bf593284493903",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pre_parsed_value_extraction_cookbook",
+      "id": "4d47b2444bf81efdb2ad4981",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "efa0eb20163514ac42a49b6f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "08f982b9fd93a6b7071bf15b821f0c6efdf636c196832c649c6cd59a1208867b",
+          "source_id": "docs:cookbooks/pre_parsed_value_extraction_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/pre_parsed_value_extraction_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pre_parsed_value_extraction_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "a102c53d645cd56d9d06df0e1c574d3a255832e62dd04f682de4acf76ea48815",
+      "before_sha256": "a216c6c1f45a52b4dcfd0c1dbc56603f7c927660d88813d59e8536f06c7df09d",
+      "category": "practice",
+      "change": "modified",
+      "entity": "candidate-must-be-present",
+      "id": "4d75a83b0761107e8155c8a0",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "a764410e329cc422adbdaafb",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "0271f10ac79e8f85d3764275221c87646d7f566e3de21bd216e87e2c7bfb03dd",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "56653f48f264d7e1353ce4c86b9fcd66ec7e96a206aa1d466df161eb80f517d0",
+          "source_id": "docs:primitives/choice",
+          "url": "https://docs.typesafe.ai/primitives/choice.md"
+        },
+        {
+          "context_sha256": "80624304a97bdac2632ad892cf1db58c0ab47aaaaf0928cb55f271444bdb5367",
+          "excerpt": "The model also returns a probability for every option in probabilities, and a confidence value for the selected option.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "bf6a70e89c2ff8e335fa51fa2a26b1fd9ba901da6a126b7933bfaeee19616ab7",
+          "source_id": "docs:primitives/choice",
+          "url": "https://docs.typesafe.ai/primitives/choice.md"
+        }
+      ],
+      "summary": "Practice candidate-must-be-present evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "a90139d0e527051555338a25e115721b357b04fd5638a6cc019118476cddb1af",
+      "before_sha256": "2aec412055b96fcdc6a6dd04ac72833618aa96f35cbe42f7a706732aca8a2835",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api",
+      "id": "50b08812b8b1c23a40c3d4e6",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "83f4f0a43ba987a375de1437",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a90139d0e527051555338a25e115721b357b04fd5638a6cc019118476cddb1af",
+          "source_id": "docs:sdk/python/api",
+          "url": "https://docs.typesafe.ai/sdk/python/api"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api modified in successful discovery."
+    },
+    {
+      "after_sha256": "f0db28c2809a5fd4f373ea01d76bd6ae47c25c05d3eb704ac60078a30a1ab6e7",
+      "before_sha256": "cb79c491a0390f307c4f0320aafbdf6397e3ad299617f93d8ec02de3dae188fc",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:patterns/composite-scoring",
+      "id": "539f73c6efb1383f68de6fcd",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ec4467e4d7d5d67eb5f1c517",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "f0db28c2809a5fd4f373ea01d76bd6ae47c25c05d3eb704ac60078a30a1ab6e7",
+          "source_id": "docs:patterns/composite-scoring",
+          "url": "https://docs.typesafe.ai/patterns/composite-scoring"
+        }
+      ],
+      "summary": "Documentation page docs:patterns/composite-scoring modified in successful discovery."
+    },
+    {
+      "after_sha256": "68959a013155a9199090b13f3b3716df1e6e20e8c61f1d036adb646eaedc50a7",
+      "before_sha256": "db7b52a032d5da6dd9a2066b0a86762202d700d8fe5d7f6b344e374d2d5b2cb0",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:concepts/use-case-map",
+      "id": "5469822c976213c3dec06294",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "88f64f9ffa576b315d029349",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "68959a013155a9199090b13f3b3716df1e6e20e8c61f1d036adb646eaedc50a7",
+          "source_id": "docs:concepts/use-case-map",
+          "url": "https://docs.typesafe.ai/concepts/use-case-map"
+        }
+      ],
+      "summary": "Documentation page docs:concepts/use-case-map modified in successful discovery."
+    },
+    {
+      "after_sha256": "2899b95d724b0abd4d231295837af286ee4d02537b57a765cfc936d7a09c7336",
+      "before_sha256": "a7b78eb910619952531201a12cacbfc095f58d242d45a00a1bcf8fb87ba53edd",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/hierarchical_classification",
+      "id": "5499b0f91c05dfdb20d7880b",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "9ff345bc36e2841b7e876d4f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "2899b95d724b0abd4d231295837af286ee4d02537b57a765cfc936d7a09c7336",
+          "source_id": "docs:cookbooks/hierarchical_classification",
+          "url": "https://docs.typesafe.ai/cookbooks/hierarchical_classification"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/hierarchical_classification modified in successful discovery."
+    },
+    {
+      "after_sha256": "0eac50e01e4ef4d5e122eef9dfd48e401cd85ca35db58c1f7164d9ff3e956de2",
+      "before_sha256": "508f221b34597ac915ae94cabfe6daa829156142fcee2b20b5c9e07c47cd0512",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/Questions",
+      "id": "54e7cc4ccb11da29e48c0b6f",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "727f3442cbc92a3fd845029e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "0eac50e01e4ef4d5e122eef9dfd48e401cd85ca35db58c1f7164d9ff3e956de2",
+          "source_id": "docs:sdk/javascript/api/interfaces/Questions",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Questions"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/Questions modified in successful discovery."
+    },
+    {
+      "after_sha256": "b055fef1017ba8991f1efe380f22abfb5f0802da2e03c5d674edccc89b97c285",
+      "before_sha256": "e0465b1d78a056ea4f2cf3bff66290dadc0feee39c96e99b0ad4b78852c01632",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:api/errors",
+      "id": "56bb4a9da55183b4e9652eab",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "d5e1a6df9445b4ec4ff60846",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "b055fef1017ba8991f1efe380f22abfb5f0802da2e03c5d674edccc89b97c285",
+          "source_id": "docs:api/errors",
+          "url": "https://docs.typesafe.ai/api/errors"
+        }
+      ],
+      "summary": "Documentation page docs:api/errors modified in successful discovery."
+    },
+    {
+      "after_sha256": "38ee39bc228a04f2ee304c54523fc474c8bf4743fb6690709f6829c0b0cb3585",
+      "before_sha256": "7b97983e1e80c44adb37a669037989b9262593e82191ac14cf5888b589543562",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/dspy_quickstart",
+      "id": "56fe661f98610564db23713a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "cd219db78c5002e21632da81",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "38ee39bc228a04f2ee304c54523fc474c8bf4743fb6690709f6829c0b0cb3585",
+          "source_id": "docs:cookbooks/dspy_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/dspy_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/dspy_quickstart modified in successful discovery."
+    },
+    {
+      "after_sha256": "8f3e14beabeb579acb3c5eebdf18da47de6fcf63e65777ae3f7523bee8fcd9de",
+      "before_sha256": "5888d3dc1c9c875775e5640f59c67845bc38341d5bf6c03fa431be2d44dd89d3",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/WithResponse",
+      "id": "59120b18d995e48cefc5dc2c",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "db985ce2941c72264380a832",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8f3e14beabeb579acb3c5eebdf18da47de6fcf63e65777ae3f7523bee8fcd9de",
+          "source_id": "docs:sdk/javascript/api/interfaces/WithResponse",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/WithResponse"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/WithResponse modified in successful discovery."
+    },
+    {
+      "after_sha256": "5084c51ec4187bec686cb27fae08c2b11584b032207b1244f9c0ed4525b42da8",
+      "before_sha256": "c46885c18a34c0b48e941da22b9fa5878ffdde30a6c0be50e7b16e242dfebbd7",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/NoulQuestion",
+      "id": "5f4b767c23e3ea2ade9afdb3",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ad6c3a3e3c6a888c971cb915",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5084c51ec4187bec686cb27fae08c2b11584b032207b1244f9c0ed4525b42da8",
+          "source_id": "docs:sdk/javascript/api/interfaces/NoulQuestion",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/NoulQuestion"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/NoulQuestion modified in successful discovery."
+    },
+    {
+      "after_sha256": "42177561a0c184daa731aeea918a0bb31ca948d64d4b6d90d99f0b495ea62a82",
+      "before_sha256": null,
+      "category": "documentation",
+      "change": "added",
+      "entity": "docs:cookbooks/n8n_quickstart",
+      "id": "61158b6afc487bd4ac527829",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "42177561a0c184daa731aeea918a0bb31ca948d64d4b6d90d99f0b495ea62a82",
+          "source_id": "docs:cookbooks/n8n_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/n8n_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/n8n_quickstart added in successful discovery."
+    },
+    {
+      "after_sha256": "22225e8187ab7e740a3c7b05eec172fdf7a62d31bbe3044eae516b70c4022022",
+      "before_sha256": null,
+      "category": "cookbook",
+      "change": "added",
+      "entity": "cookbooks/n8n_support_triage",
+      "id": "61903f184076e4a16a8fee34",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7546ad5f9bfa7183b85cfb0612c8ce715dd9323756be99afc3149e1e02928b9e",
+          "source_id": "docs:cookbooks/n8n_support_triage",
+          "url": "https://docs.typesafe.ai/cookbooks/n8n_support_triage.md"
+        }
+      ],
+      "summary": "Send support messages to five teams with the TypeSafe AI node's Route operation, hold the ones Jev isn't confident about for a person, and choose the confidence threshold from 50 labeled messages."
+    },
+    {
+      "after_sha256": "c1ab53a8995340aab856d8dc853d4a87caad00e82be7c3d9bda06381c0a4f4f0",
+      "before_sha256": "2e0d0a93270c33a31c32eb6df2988709c98e8ba1da9222c972c17b4e36d16a30",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:primitives",
+      "id": "6311ebabb5f1d3b33fc8620c",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "e0a11c4aa56d897476a82bcc",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "c1ab53a8995340aab856d8dc853d4a87caad00e82be7c3d9bda06381c0a4f4f0",
+          "source_id": "docs:primitives",
+          "url": "https://docs.typesafe.ai/primitives"
+        }
+      ],
+      "summary": "Documentation page docs:primitives modified in successful discovery."
+    },
+    {
+      "after_sha256": "8f0013579386ab2a38f226b68f5dd41bf4c00369cf4ef020369f51c52bdfea31",
+      "before_sha256": "2dea7fa515d8234f93d8b2e5a64c618c9ab969d93b8acdd9a204fa8e3b09e7c0",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/EntryType",
+      "id": "65110fb0f2bc203eee18ca27",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "143bcccec081f01030076c1a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8f0013579386ab2a38f226b68f5dd41bf4c00369cf4ef020369f51c52bdfea31",
+          "source_id": "docs:sdk/javascript/api/type-aliases/EntryType",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/EntryType"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/EntryType modified in successful discovery."
+    },
+    {
+      "after_sha256": "e5546c074eb5a85b0b1476e946a71f3a34746757e28d4a8c396f1f183e00c00e",
+      "before_sha256": "fab1929f7a52214bcbac9c016654252ff06368658ad4dbd0fad508d3050ea1a0",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api",
+      "id": "66c8f97f9478f2dd014a6897",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "b6d1215ca6eb44c151c51fca",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "e5546c074eb5a85b0b1476e946a71f3a34746757e28d4a8c396f1f183e00c00e",
+          "source_id": "docs:sdk/javascript/api",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api modified in successful discovery."
+    },
+    {
+      "after_sha256": "d872c0038dcdb39a6b1219f5db2db3f07bbcf4f230d55afc3a8f4f0bcbbd27af",
+      "before_sha256": "df1424fcfc1ce91f694150312ff6b2935ca8ab7a81ffe9571a0aa179e3b2b227",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/LogLevel",
+      "id": "66ef3661a7df731ebe4795f2",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "c9b49ddb4f428904a7bad04f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d872c0038dcdb39a6b1219f5db2db3f07bbcf4f230d55afc3a8f4f0bcbbd27af",
+          "source_id": "docs:sdk/javascript/api/type-aliases/LogLevel",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/LogLevel"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/LogLevel modified in successful discovery."
+    },
+    {
+      "after_sha256": "a83bb884462c34e1832497a0535fb9bccd64f7a9e1b4b6890705bf354cb00c65",
+      "before_sha256": "652d1d39ee6c1485292e5b37fcd45667ffdfa1fa34cf2d7ed4e0e6ac33f60ec7",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:api/list-models",
+      "id": "672f7b33f822e43270a9628d",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "6e01dd4713dc9774c7a440d3",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a83bb884462c34e1832497a0535fb9bccd64f7a9e1b4b6890705bf354cb00c65",
+          "source_id": "docs:api/list-models",
+          "url": "https://docs.typesafe.ai/api/list-models"
+        }
+      ],
+      "summary": "Documentation page docs:api/list-models modified in successful discovery."
+    },
+    {
+      "after_sha256": "adcd53cf60f6bc982cccd4724ec651499825f5ba14b49309569cce01d3899ced",
+      "before_sha256": "01806e3c4ba106c613a311a5c0da198796c4727a605e984bab59a700bdfb0f1e",
+      "category": "practice",
+      "change": "modified",
+      "entity": "threshold-probability-not-confidence",
+      "id": "6762a2b597bf9a3fb8c0c07e",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "bcf1e237af95f624127521b5",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "6ec9f3407b8a7f66c2659786206b3bed0f82fea805e500693d905153d413ea5a",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "Check confidence first when your code needs to know whether a Score answer is clear enough to act on at all.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        }
+      ],
+      "summary": "Practice threshold-probability-not-confidence evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "d27dbc4cec0d421eebb8de9e5516cf7b7e9eb2dcacd66a2a040745a63c85b366",
+      "before_sha256": "b4ca402f44d72cf43eec285042112eb349be1a2f99567faddc2e7fe42ba2e41c",
+      "category": "practice",
+      "change": "modified",
+      "entity": "noul-starting-thresholds",
+      "id": "67d66d50a52e7afebef690b7",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "19885c25b283bdc5dded0f7e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "88a602917eb5432628468a68d8f07c68ceaa5a57c9f68007731ad6d2a2f57427",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "3608e6c6c001f559880c134888b334e48747f9c4aa27029a7afe06067bebf038",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul.md"
+        },
+        {
+          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
+          "excerpt": "Avoid fitting thresholds closely to a handful of test cases.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul.md"
+        }
+      ],
+      "summary": "Practice noul-starting-thresholds evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "70de67ad59a02c058376b005cd58f0997a27340c059d40038df460a5d56659f1",
+      "before_sha256": "7ae45d20ede9189a99c57ec22a49b692797f29af4c3a0c50058f57308823571f",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/variables/VERSION",
+      "id": "6b5a8ced8fb0d1f7e35d4d66",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "86078a4e26ab45d57201c3fd",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "70de67ad59a02c058376b005cd58f0997a27340c059d40038df460a5d56659f1",
+          "source_id": "docs:sdk/javascript/api/variables/VERSION",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/variables/VERSION"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/variables/VERSION modified in successful discovery."
+    },
+    {
+      "after_sha256": "188360a44f0dbb618a989178304171e73525f1fb2055a2efc1f23827fd1cb78b",
+      "before_sha256": "4d48845ef08022c23ac175619380b6d151386bf0376f94993805f0547a945301",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/ScoreOf",
+      "id": "6b8e02a7c330241f88fd83e1",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "8413f14c857a50beaac332b4",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "188360a44f0dbb618a989178304171e73525f1fb2055a2efc1f23827fd1cb78b",
+          "source_id": "docs:sdk/javascript/api/type-aliases/ScoreOf",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ScoreOf"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/ScoreOf modified in successful discovery."
+    },
+    {
+      "after_sha256": "8c658bc6bfdcf851008474c185a10af868663b301f3ad6a78a5817fca83f2a5a",
+      "before_sha256": "48e45ae2aba038ae58abfde5dc8100b15d608f2cdefab053c829cf656b93d48e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/ChoiceResponse",
+      "id": "6d74d63dd85664640cfd8826",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "fe5ca786c2659a4a113edd05",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8c658bc6bfdcf851008474c185a10af868663b301f3ad6a78a5817fca83f2a5a",
+          "source_id": "docs:sdk/javascript/api/interfaces/ChoiceResponse",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ChoiceResponse"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/ChoiceResponse modified in successful discovery."
+    },
+    {
+      "after_sha256": "f0d2880356ac4349a9018b5177eeb00745cac1c541708a5b83871d54ad7f9a03",
+      "before_sha256": "75116c3852ec2e4ecfba817813b4e70a44cdaea78dd591e581b6fc0ca7de996e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/Usage",
+      "id": "6eaf84328e0ae7c84e495b73",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ad49a5022dd15942a9d1afd9",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "f0d2880356ac4349a9018b5177eeb00745cac1c541708a5b83871d54ad7f9a03",
+          "source_id": "docs:sdk/javascript/api/interfaces/Usage",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/Usage"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/Usage modified in successful discovery."
+    },
+    {
+      "after_sha256": "1b726454cbcb20a76b04cd76713f7a737a36a6931b0c7a659b1dce8bca0595d3",
+      "before_sha256": "bdbf0755c6f5820cc2952270e1030c7c51f4f7e348c589cafdcea95fbc7efca7",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/RetryPolicy",
+      "id": "6f0fa49f8b5fae2130fb7b42",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "dbf2e05ef470b8cee75118cc",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "1b726454cbcb20a76b04cd76713f7a737a36a6931b0c7a659b1dce8bca0595d3",
+          "source_id": "docs:sdk/javascript/api/interfaces/RetryPolicy",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/RetryPolicy"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/RetryPolicy modified in successful discovery."
+    },
+    {
+      "after_sha256": "2172a564c32af1b0574d5dbb15467834c69bc87a176c09220d6c2e1171bfbae9",
+      "before_sha256": "5bdfe4f69bc13c6cf24aca5e754a72b24e18bbf093b1638c41f2942551255432",
+      "category": "practice",
+      "change": "modified",
+      "entity": "narrow-coherent-questions",
+      "id": "72bbfc092062a91b3641582e",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2ec309b474a5772ee87fb84a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "b5a8ab367387e2c0f1d8417ccad41e043538a11d9af661f116fdaf747d184bd9",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "excerpt": "Break down complex or ill-defined questions into separate questions that each evaluate one property.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        }
+      ],
+      "summary": "Practice narrow-coherent-questions evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "c0cdb992562e20dddd795cefd8436766b180eb8230e9e50656ceceaa82d417e7",
+      "before_sha256": "51851a1d89444f60568348cf696c729047b972be3e853c272414c327c9d222e3",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:patterns/probability-routing",
+      "id": "7334acb4c834ae328bd808d7",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2ea4fb465211fbf254969328",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "c0cdb992562e20dddd795cefd8436766b180eb8230e9e50656ceceaa82d417e7",
+          "source_id": "docs:patterns/probability-routing",
+          "url": "https://docs.typesafe.ai/patterns/probability-routing"
+        }
+      ],
+      "summary": "Documentation page docs:patterns/probability-routing modified in successful discovery."
+    },
+    {
+      "after_sha256": "51648fe0c0f2d721655f9c0d33360cfc35b1ca326725ac8b5906b6b7df958374",
+      "before_sha256": "1770ece11716756e85083b753f17631bb0f97d3a4af334ffe958227f639d905b",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/ResultFor",
+      "id": "73353527db94bbc69d2245fe",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "491ffcab8af7f4cbda5ee582",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "51648fe0c0f2d721655f9c0d33360cfc35b1ca326725ac8b5906b6b7df958374",
+          "source_id": "docs:sdk/javascript/api/type-aliases/ResultFor",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ResultFor"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/ResultFor modified in successful discovery."
+    },
+    {
+      "after_sha256": "0a33742778e0878a5fa6c0f29930d9fdb6e0a0d182c8d5f6cf8a04a74488fcc3",
+      "before_sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:patterns/fan-out",
+      "id": "734b1c9b525b914f06a70733",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "d97941d193d7f6e744737914",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "0a33742778e0878a5fa6c0f29930d9fdb6e0a0d182c8d5f6cf8a04a74488fcc3",
+          "source_id": "docs:patterns/fan-out",
+          "url": "https://docs.typesafe.ai/patterns/fan-out"
+        }
+      ],
+      "summary": "Documentation page docs:patterns/fan-out modified in successful discovery."
+    },
+    {
+      "after_sha256": "53d60ae52b9f71273a2b361470c0d8b1ff1d627350b3bf5f4a3adfc9323dcb3e",
+      "before_sha256": "3d319b8f77dc6a1df1a1a71ecfac2ceb01eb487040209c3f1f534b841743d833",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/entity_alignment",
+      "id": "73555b12dfc64de0055802c3",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "855f7cb58309cecb16b0cf5b",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "53d60ae52b9f71273a2b361470c0d8b1ff1d627350b3bf5f4a3adfc9323dcb3e",
+          "source_id": "docs:cookbooks/entity_alignment",
+          "url": "https://docs.typesafe.ai/cookbooks/entity_alignment"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/entity_alignment modified in successful discovery."
+    },
+    {
+      "after_sha256": "125fac90fe2fef300ebdc2c55bbbc35c981dad7269af0802fb66f0cfb524e0b0",
+      "before_sha256": "e0f6967b59a8a6cedd774edbb7d8033a9a17c3a6cc07488cbfa79511c24efba2",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/Question",
+      "id": "7c0015059938ad0e00deb876",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "631bdeb2bb2ea71ad2172655",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "125fac90fe2fef300ebdc2c55bbbc35c981dad7269af0802fb66f0cfb524e0b0",
+          "source_id": "docs:sdk/javascript/api/type-aliases/Question",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Question"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/Question modified in successful discovery."
+    },
+    {
+      "after_sha256": "daa9662cb5b09591777bbdc5691e0b87872861656719defd4a0418af35f710ce",
+      "before_sha256": "d770a3dffc086ec62931034e51fab007691bf4e37e6e84e2864ac5902f2a5769",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/BoxResponse",
+      "id": "7c0da9fc1d189b12e1ba9784",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "1bdffad14bbbafb233faa036",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "daa9662cb5b09591777bbdc5691e0b87872861656719defd4a0418af35f710ce",
+          "source_id": "docs:sdk/javascript/api/interfaces/BoxResponse",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/BoxResponse"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/BoxResponse modified in successful discovery."
+    },
+    {
+      "after_sha256": "7424608866166267daf9133e10e91462d6fad89b1abf70746d35777b7ae09493",
+      "before_sha256": "998e445327f895b7a8d9017cd8fbc268034248ddaf7cfea85dde90e62422b3b1",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/ModelCard",
+      "id": "7c2504b5e6916a64bb22cc59",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "6b5d6a5196674a98166dfcb3",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7424608866166267daf9133e10e91462d6fad89b1abf70746d35777b7ae09493",
+          "source_id": "docs:sdk/javascript/api/interfaces/ModelCard",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ModelCard"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/ModelCard modified in successful discovery."
+    },
+    {
+      "after_sha256": "8f69eb6529b93bf6bbae422258106cedf15005de93a7aa7608a251c3c5b7d287",
+      "before_sha256": "0057a2ae14d2a4eaa6d5e7062c3c83a93ddab7f90ac9da36e5159ba648013f3a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/functions/box",
+      "id": "809a95debee95319be9138ae",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f3032bbbda47a014b74ea1a4",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8f69eb6529b93bf6bbae422258106cedf15005de93a7aa7608a251c3c5b7d287",
+          "source_id": "docs:sdk/javascript/api/functions/box",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/functions/box"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/functions/box modified in successful discovery."
+    },
+    {
+      "after_sha256": "3b8017ab2b4ac0fdd75bf209f745ec426424a7ca052ef56cb12e6e401e9efd64",
+      "before_sha256": "cc596a1526b7a779172264449418b245f16b155823c1af4cd9299c641b218b33",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/usage/advanced",
+      "id": "80ec9a54b9320737be35545d",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "c021500b0ba3a6c1b9d4e813",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3b8017ab2b4ac0fdd75bf209f745ec426424a7ca052ef56cb12e6e401e9efd64",
+          "source_id": "docs:sdk/python/usage/advanced",
+          "url": "https://docs.typesafe.ai/sdk/python/usage/advanced"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/usage/advanced modified in successful discovery."
+    },
+    {
+      "after_sha256": "7dd4952309ea9c29a3bba072b81ec377213aa26354dfb1c34a26eeaa7fd79133",
+      "before_sha256": "7da3651b7e15b46e36f56e2e88c12337f999a977f17e5d99ceb592bad6a14980",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/semantic_find",
+      "id": "829d7b679ad9aaf7dd9c10f5",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "a1fa707e0988d29daf354149",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7dd4952309ea9c29a3bba072b81ec377213aa26354dfb1c34a26eeaa7fd79133",
+          "source_id": "docs:cookbooks/semantic_find",
+          "url": "https://docs.typesafe.ai/cookbooks/semantic_find"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/semantic_find modified in successful discovery."
+    },
+    {
+      "after_sha256": "5980f0e274945aa5ec46fa4b34a281bb2bac1bafc05aff49f30e37872cb38d8e",
+      "before_sha256": "c9cee34b5e36dccefe8af77c806e45d2865e491fd22a9b92b6f04dc06764c3c8",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/APITimeoutError",
+      "id": "82df19ce8fb68e941426c788",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ab52e64283166cb2e3d76db4",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5980f0e274945aa5ec46fa4b34a281bb2bac1bafc05aff49f30e37872cb38d8e",
+          "source_id": "docs:sdk/javascript/api/classes/APITimeoutError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APITimeoutError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/APITimeoutError modified in successful discovery."
+    },
+    {
+      "after_sha256": "7fe0456f8511a872266303b577537d947ae432b57d7db1a34cc5227504ad3218",
+      "before_sha256": "40e2d955cfff72b369859e04d55efdd3db7c02c910e94db974341a24bcc66e73",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/classification_using_confidence",
+      "id": "8312c70d0adcbfe5bc6d2173",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ed1a21e61d5fd7d5f20537b8",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7fe0456f8511a872266303b577537d947ae432b57d7db1a34cc5227504ad3218",
+          "source_id": "docs:cookbooks/classification_using_confidence",
+          "url": "https://docs.typesafe.ai/cookbooks/classification_using_confidence"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/classification_using_confidence modified in successful discovery."
+    },
+    {
+      "after_sha256": "bd53dfbf3d1c47b27784f6bff40b97e4f3578e0c8ea7ddab8ce666115142ba8b",
+      "before_sha256": "87d696ef153ac804eb64f74969dd1c3943654329451f48b1d69b63d07fcc10e4",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/ScoreLegend",
+      "id": "895478724f1ff57b2a6e1f20",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "5c6ba716443f3dab5550dd41",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "bd53dfbf3d1c47b27784f6bff40b97e4f3578e0c8ea7ddab8ce666115142ba8b",
+          "source_id": "docs:sdk/javascript/api/type-aliases/ScoreLegend",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ScoreLegend"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/ScoreLegend modified in successful discovery."
+    },
+    {
+      "after_sha256": "38e1e00d1d700deea4967a3b9a2282df7d24ab5215bafd3558ad90066a7373b0",
+      "before_sha256": "b8300f33fc499558950fbb3719095e6f88777b6fdd5318dac105c66efa58214b",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:patterns/companion-noul",
+      "id": "8d17ba38a779abe791bf5f0d",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "03e1b4bf3151acde8b04cdc6",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "38e1e00d1d700deea4967a3b9a2282df7d24ab5215bafd3558ad90066a7373b0",
+          "source_id": "docs:patterns/companion-noul",
+          "url": "https://docs.typesafe.ai/patterns/companion-noul"
+        }
+      ],
+      "summary": "Documentation page docs:patterns/companion-noul modified in successful discovery."
+    },
+    {
+      "after_sha256": "40801fbe65125d87cc9f2b975601f63f8a2cab6122208dd7f0e4854447784631",
+      "before_sha256": "306f9aa152ee7db6f729b033d7a4b1d301efcd12f0e53c51a0f876723fb4b430",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:patterns/confidence-routing",
+      "id": "8d3ee7bbceecbd532082a949",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "824cc7741341b636ddc5f658",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "40801fbe65125d87cc9f2b975601f63f8a2cab6122208dd7f0e4854447784631",
+          "source_id": "docs:patterns/confidence-routing",
+          "url": "https://docs.typesafe.ai/patterns/confidence-routing"
+        }
+      ],
+      "summary": "Documentation page docs:patterns/confidence-routing modified in successful discovery."
+    },
+    {
+      "after_sha256": "075e7189a27974ac3c56da21389892276f7ee2edb58daeb0bca7459711c0a3c8",
+      "before_sha256": "b8f50d3c85ed1719d970ba416315346efc09474d0b46f129d06753ef978adac9",
+      "category": "practice",
+      "change": "modified",
+      "entity": "noul-is-yes-probability",
+      "id": "8da53983af0b3cb5c9e33e7e",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "60d351c87352ea8cca487292",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "88a602917eb5432628468a68d8f07c68ceaa5a57c9f68007731ad6d2a2f57427",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "3608e6c6c001f559880c134888b334e48747f9c4aa27029a7afe06067bebf038",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul.md"
+        },
+        {
+          "context_sha256": "983a207f8d58f0aeccf55a4463f37fd00df48de7e7d7d0e9753b07e5b1aaa78c",
+          "excerpt": "A value near 0.5 means the model gives yes and no similar probability.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "c413f26e14bf1a01452e58b793c3665a4853c64f0734581eb8973f487cd1960f",
+          "source_id": "docs:primitives/noul",
+          "url": "https://docs.typesafe.ai/primitives/noul.md"
+        }
+      ],
+      "summary": "Practice noul-is-yes-probability evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "c3358d7f2d9ad2169ffd65fccc6b55c23279d5477a033025ac7905e5d4c3b02a",
+      "before_sha256": "84b3760a3b8e88e8a250e4245546dd76db7218f50738a872cb0e9e0aecd4d145",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/types/questions",
+      "id": "9143301500e9d499eda0952f",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "7d71f9e8ef46985d127e2292",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "c3358d7f2d9ad2169ffd65fccc6b55c23279d5477a033025ac7905e5d4c3b02a",
+          "source_id": "docs:sdk/python/api/types/questions",
+          "url": "https://docs.typesafe.ai/sdk/python/api/types/questions"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/types/questions modified in successful discovery."
+    },
+    {
+      "after_sha256": "3870c446248dfdd3712e039246a21146de6a92ad1860540824e57322c891ae3f",
+      "before_sha256": "50965ede3a5c0b7d982f1ad13caa90fd6d62b01cc2d0481e05703273c30e7a21",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/InternalServerError",
+      "id": "91c07b97ec5f761a7212dcc5",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "54113bb22e500011b2cafe82",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3870c446248dfdd3712e039246a21146de6a92ad1860540824e57322c891ae3f",
+          "source_id": "docs:sdk/javascript/api/classes/InternalServerError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/InternalServerError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/InternalServerError modified in successful discovery."
+    },
+    {
+      "after_sha256": "28f19a0351fbe21d009cbfeb86920501ec64f8f2a400ed6f87b008a720d4ce8c",
+      "before_sha256": "959bf509e5197808554807d066b2cc05cebc49b2f8ddfb2a34877671b512333e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/functions/image",
+      "id": "91c0d82b07d87f2ec08fec11",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "c26ca94b4a46cb173f91fa18",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "28f19a0351fbe21d009cbfeb86920501ec64f8f2a400ed6f87b008a720d4ce8c",
+          "source_id": "docs:sdk/javascript/api/functions/image",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/functions/image"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/functions/image modified in successful discovery."
+    },
+    {
+      "after_sha256": "99936e68faa8e2bac1554eedc2115aad21af17701d7b4258d3a4dccfda3b1f98",
+      "before_sha256": "22f902c37ab3df1befc8b35fb1c52f8e2483f6b18b78c0057369dd678a8ac668",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/SentContent",
+      "id": "9510dae3e3e86a7eb69ce810",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "31cdb96079f20af5e5ef3cd7",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "99936e68faa8e2bac1554eedc2115aad21af17701d7b4258d3a4dccfda3b1f98",
+          "source_id": "docs:sdk/javascript/api/type-aliases/SentContent",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/SentContent"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/SentContent modified in successful discovery."
+    },
+    {
+      "after_sha256": "0552a1205f4551c215255454b9e9fc669db1452fbc07520dceef09ef80d8a8fe",
+      "before_sha256": "5a1c20d36ddab96a3a45848caa5dd275bdea3c90c2ab3ca9505175fa166ebf19",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/APIUserAbortError",
+      "id": "96bc5d7c822911772fab0892",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f7162e83b3d75df8f67e2bb4",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "0552a1205f4551c215255454b9e9fc669db1452fbc07520dceef09ef80d8a8fe",
+          "source_id": "docs:sdk/javascript/api/classes/APIUserAbortError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIUserAbortError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/APIUserAbortError modified in successful discovery."
+    },
+    {
+      "after_sha256": "35248aba16b917ed6a5bfeb8ba82f2e5b9c02f1b44b32cf2250564533ad75ce2",
+      "before_sha256": "5f7fa99b80679b71791540d260bf6d803ae2cd72c88bcb91cccd50283a3df342",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/exceptions",
+      "id": "9896aa3e1ea3b2a7754fb0a3",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3a19fa5ac66b241f35fcfced",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "35248aba16b917ed6a5bfeb8ba82f2e5b9c02f1b44b32cf2250564533ad75ce2",
+          "source_id": "docs:sdk/python/api/exceptions",
+          "url": "https://docs.typesafe.ai/sdk/python/api/exceptions"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/exceptions modified in successful discovery."
+    },
+    {
+      "after_sha256": "3f26a92fa0c87f774570d5f56337a41ff2694010aaa6fa517c3367cf49dc2308",
+      "before_sha256": "baac9ba19b11ea5c7844cfd4ec3862fb45f58609349cc85a0440ff51036afb29",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/parallel_questions",
+      "id": "9a5cd86ac297d3c23916e49b",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f931229074500da3eed89118",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3f26a92fa0c87f774570d5f56337a41ff2694010aaa6fa517c3367cf49dc2308",
+          "source_id": "docs:cookbooks/parallel_questions",
+          "url": "https://docs.typesafe.ai/cookbooks/parallel_questions"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/parallel_questions modified in successful discovery."
+    },
+    {
+      "after_sha256": "6c3ba2fbdfea28f72c54a3d9e083a4b5a05fd70923d1aa9d3df38641279c3480",
+      "before_sha256": "cd53b693dd68bc3c1f487e9ca3781e32b4e7c184e14bc83272401cddaed4c9cb",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:concepts/state",
+      "id": "9beddf00ae49895c435137bb",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "20027e6446ef6793cc9b3948",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "6c3ba2fbdfea28f72c54a3d9e083a4b5a05fd70923d1aa9d3df38641279c3480",
+          "source_id": "docs:concepts/state",
+          "url": "https://docs.typesafe.ai/concepts/state"
+        }
+      ],
+      "summary": "Documentation page docs:concepts/state modified in successful discovery."
+    },
+    {
+      "after_sha256": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
+      "before_sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:confidence",
+      "id": "9c1e463b0f9bbef154bfdc63",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "716dfd71ddaa787a0420ddac",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence"
+        }
+      ],
+      "summary": "Documentation page docs:confidence modified in successful discovery."
+    },
+    {
+      "after_sha256": "a0b71b4d9069c6f2dd54589611b53f1c75378608ea573ecb6bde4ba6700398e5",
+      "before_sha256": "fc7d72bc5dd2572db3d3eef7e3684f03ccae210c935def80df909f5de10a07bd",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:models",
+      "id": "9d3541df9033c42d4f4d9393",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "4b4abe046002fe03eb184ada",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a0b71b4d9069c6f2dd54589611b53f1c75378608ea573ecb6bde4ba6700398e5",
+          "source_id": "docs:models",
+          "url": "https://docs.typesafe.ai/models"
+        }
+      ],
+      "summary": "Documentation page docs:models modified in successful discovery."
+    },
+    {
+      "after_sha256": "62765b2c3445681e555c68f28c4204a7801430696d9c2e3872ef08fb6fa0e070",
+      "before_sha256": "24fbc04777344f79d5cdd501da93a112a9e49f0a512176496d74c85699c1e528",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/variables/withAssets",
+      "id": "a111eb6986bc6511478b3c40",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "6735da00ee82ff80b38b0cfa",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "62765b2c3445681e555c68f28c4204a7801430696d9c2e3872ef08fb6fa0e070",
+          "source_id": "docs:sdk/javascript/api/variables/withAssets",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/variables/withAssets"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/variables/withAssets modified in successful discovery."
+    },
+    {
+      "after_sha256": "c6b8be6b095c9cd277c78f33698a8cb1695777a34fb41ef013564e02a66c3f8a",
+      "before_sha256": "a511eba6b5666eee2323e476bb126e868d498d0d486c743a06143c3642dae74d",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/ChoiceCriteria",
+      "id": "a139450aa7d4a3d190f04b52",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "0b84d94f7da01ab9a18141b5",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "c6b8be6b095c9cd277c78f33698a8cb1695777a34fb41ef013564e02a66c3f8a",
+          "source_id": "docs:sdk/javascript/api/type-aliases/ChoiceCriteria",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ChoiceCriteria"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/ChoiceCriteria modified in successful discovery."
+    },
+    {
+      "after_sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
+      "before_sha256": "45815f295dd89152e57673405ac21f4abfa3d3cd7f7a613f94eda2ecafd41aaf",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks",
+      "id": "a281272c9ce59779f3f5af09",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "a052668a93f2e82fcf4160c4",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "88129c5154454da81d0e9099b273f33c5f02758d02da7af63599a6fb1162b1bb",
+          "source_id": "docs:cookbooks",
+          "url": "https://docs.typesafe.ai/cookbooks"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks modified in successful discovery."
+    },
+    {
+      "after_sha256": "b650998f48f5a5471cee5c6c795133c3ef30c487d6a6b0e3c07c53ef6daef9ea",
+      "before_sha256": "60aa56ce1f1b3a097f6615d95ffdba7ff6fa00b554b8821a5b9f0ee9cb1a1d1e",
+      "category": "practice",
+      "change": "modified",
+      "entity": "batch-independent-questions",
+      "id": "a2b6950292f879f926803927",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ec1ae650eb08f4bed1f95935",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "0be7909078475eda80c2229c45e35bb8c85f2ecf0e3d2d0d7227924a130477cc",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "0a33742778e0878a5fa6c0f29930d9fdb6e0a0d182c8d5f6cf8a04a74488fcc3",
+          "source_id": "docs:patterns/fan-out",
+          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
+        },
+        {
+          "context_sha256": "372c164115f8f9ef148c177b94204e64abda8f4ebfe395baf6eeb1e056ce8139",
+          "excerpt": "All questions are evaluated in parallel, so adding more questions usually has little effect on response time.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "9113aae0c8a1322cc40f279c8ebf5e4f8b11f589b8ab7dcfb8a73ed5341385da",
+          "source_id": "docs:patterns/fan-out",
+          "url": "https://docs.typesafe.ai/patterns/fan-out.md"
+        }
+      ],
+      "summary": "Practice batch-independent-questions evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "16d0db44e830cde0bae30bb2fc96e878bcf5842ec103b455ffe9d50b22f51319",
+      "before_sha256": "766723d162531aa3679ee754dfb6de89752e92bae551dd36b036573bb6177e10",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/Asset",
+      "id": "a2c0431b0491a67047bae645",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f6660e975e0d96112805db66",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "16d0db44e830cde0bae30bb2fc96e878bcf5842ec103b455ffe9d50b22f51319",
+          "source_id": "docs:sdk/javascript/api/type-aliases/Asset",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Asset"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/Asset modified in successful discovery."
+    },
+    {
+      "after_sha256": "359ce446ef941de47e48a0a2166c10a53b06dff223c1a264081ea8df146f60f3",
+      "before_sha256": "b7c95829c8b9747861b1249b5aeea7600e8fff728cd01b4a962750f67028586f",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/TypeSafeClientConfig",
+      "id": "a3cdf6b5f4e416d80e1b91ab",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "6782b6dfade14df8eb050dd9",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "359ce446ef941de47e48a0a2166c10a53b06dff223c1a264081ea8df146f60f3",
+          "source_id": "docs:sdk/javascript/api/interfaces/TypeSafeClientConfig",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/TypeSafeClientConfig"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/TypeSafeClientConfig modified in successful discovery."
+    },
+    {
+      "after_sha256": "aba01a375d44d4de303cf8ae9f78cb8dd7151813eceaae67c319799ad0736458",
+      "before_sha256": "35ac22f310f3b2d917eaa330afce38818d6858557705efce530e95ebc24169c6",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:demos/smart-home",
+      "id": "a42966cb656b9d8cf5ed8632",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "c646acdaf96834dd4dda68a9",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "aba01a375d44d4de303cf8ae9f78cb8dd7151813eceaae67c319799ad0736458",
+          "source_id": "docs:demos/smart-home",
+          "url": "https://docs.typesafe.ai/demos/smart-home"
+        }
+      ],
+      "summary": "Documentation page docs:demos/smart-home modified in successful discovery."
+    },
+    {
+      "after_sha256": "d43dcc60abba59f3f41d790917620ea59b8e80c8c6de77bceac2893343e43cfe",
+      "before_sha256": "92d59b910d19e694f0c79e68a9d8d3c9732ee27c0863556f63fe4ba8dc2b460f",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/variables/noul",
+      "id": "a48e24e32f272cb4d425909c",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "f71cdefd97326dbbdd95155e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d43dcc60abba59f3f41d790917620ea59b8e80c8c6de77bceac2893343e43cfe",
+          "source_id": "docs:sdk/javascript/api/variables/noul",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/variables/noul"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/variables/noul modified in successful discovery."
+    },
+    {
+      "after_sha256": "abb6b56152b3c07cd343fadfcf93d3343e3b96f6500c57590b56ffb781332213",
+      "before_sha256": "fa5a4f6ecdccf40563d4e8662b1ebea3279e1fa91a1f98e1d73580766aed4d0c",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pydantic_ai_quickstart",
+      "id": "a71c67199847e63b9cda5d36",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "7ea5d9cb78fb85eeab3b5a13",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "abb6b56152b3c07cd343fadfcf93d3343e3b96f6500c57590b56ffb781332213",
+          "source_id": "docs:cookbooks/pydantic_ai_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_quickstart modified in successful discovery."
+    },
+    {
+      "after_sha256": "a47815c7387e2aabd6c691deebbd496078454b6529e02720be39139d1c44c184",
+      "before_sha256": "85c5b16d3bb085f50e95028d3029435bf9bdd82511edc636bd84d6cf816c6122",
+      "category": "practice",
+      "change": "modified",
+      "entity": "choice-confidence-concentration",
+      "id": "a7efa117673543f05605adf8",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "11ce7bc4f97dfcb75bdf16cf",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "6ec9f3407b8a7f66c2659786206b3bed0f82fea805e500693d905153d413ea5a",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "For a Choice question with a fixed number of options, confidence is a transformation of the top probability, so checking both adds no independent evidence.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        }
+      ],
+      "summary": "Practice choice-confidence-concentration evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "382b84ef164e044281d2df02b22385976ea4c5bd7a811e936ef9c1a3feea925f",
+      "before_sha256": "72ca9cd2b0519df40b0cd20b546b2246fe9166bb7e71f02bd64160078b03a6ef",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/rerank_typesafe",
+      "id": "a8e359fd87c0219e5e978f4f",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "594de6818da300895361a77e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "382b84ef164e044281d2df02b22385976ea4c5bd7a811e936ef9c1a3feea925f",
+          "source_id": "docs:cookbooks/rerank_typesafe",
+          "url": "https://docs.typesafe.ai/cookbooks/rerank_typesafe"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/rerank_typesafe modified in successful discovery."
+    },
+    {
+      "after_sha256": "49029aec5a952c991211743ea2f2d244bc0e5e4a830a707d536ce1bf9097ed7a",
+      "before_sha256": "b548fa2da68f257b24379541229ba40fcd9fde687f2f262d1318dc6fa82f6144",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/APIError",
+      "id": "ae1ea75827eba72d8405e490",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "56b42311340256f6051fce6d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "49029aec5a952c991211743ea2f2d244bc0e5e4a830a707d536ce1bf9097ed7a",
+          "source_id": "docs:sdk/javascript/api/classes/APIError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/APIError modified in successful discovery."
+    },
+    {
+      "after_sha256": "ebd925f8517501a139b200aaa1ecee868ffe357435a06ce2c98f78a6fd483391",
+      "before_sha256": "43630d3e286306c03c3cd9dc459a1ebc6b4388e16a39f00cb488cff4554bc339",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/feeder_watch",
+      "id": "ae8d0fc71883ce08fb47718a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "bdeaacbb16949adfa77a9d85",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "ebd925f8517501a139b200aaa1ecee868ffe357435a06ce2c98f78a6fd483391",
+          "source_id": "docs:cookbooks/feeder_watch",
+          "url": "https://docs.typesafe.ai/cookbooks/feeder_watch"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/feeder_watch modified in successful discovery."
+    },
+    {
+      "after_sha256": "4e89257280b9e5898a5a8574c0fb960a4410baa4cb0ca9fa7d11655a6b9ee29c",
+      "before_sha256": "fa9814843bb1c0515d536cb494f866fff7621a5c4713335bd3c0291e0e374ac8",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/Fetch",
+      "id": "af0e03c5e7ee9e3953a1751a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "eee8d640ef9dfefab3a8e9c1",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "4e89257280b9e5898a5a8574c0fb960a4410baa4cb0ca9fa7d11655a6b9ee29c",
+          "source_id": "docs:sdk/javascript/api/type-aliases/Fetch",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Fetch"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/Fetch modified in successful discovery."
+    },
+    {
+      "after_sha256": "608849919700628f685e3e74ecce0ef8abdd88ea563183b17eb35ad28cc2f1b9",
+      "before_sha256": "dce39d44a732ed6d3464b6e4777a4410db926a80e7dd0940552af8c1c127ac14",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/PermissionDeniedError",
+      "id": "b070a68b95aac25c4c0a76c6",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "331225a762534b35d79d0907",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "608849919700628f685e3e74ecce0ef8abdd88ea563183b17eb35ad28cc2f1b9",
+          "source_id": "docs:sdk/javascript/api/classes/PermissionDeniedError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/PermissionDeniedError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/PermissionDeniedError modified in successful discovery."
+    },
+    {
+      "after_sha256": "5ac86033d5b6a14a72cf560f30c82fb714e5ebcf20c04b3dc3d7c632b9664223",
+      "before_sha256": "9d4220755e9130756fc3fde84d0464703a74418a628ab7fcf4524f7583ab469d",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript",
+      "id": "b1d63fb8d734ea9912697756",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "069559b06fe4c2ca71cd7b80",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5ac86033d5b6a14a72cf560f30c82fb714e5ebcf20c04b3dc3d7c632b9664223",
+          "source_id": "docs:sdk/javascript",
+          "url": "https://docs.typesafe.ai/sdk/javascript"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript modified in successful discovery."
+    },
+    {
+      "after_sha256": "a6383680f5a1d9a0db6305a44816bb78882224d3150fde46e3d56c551f2fa536",
+      "before_sha256": "bfd4f8aa9f7af7548fffc1b8868b8ee54eb3ed23c9711e02595df624d663b6c1",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:images",
+      "id": "b512980232469668ffa3bdba",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "04448d675788ebff462d689f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a6383680f5a1d9a0db6305a44816bb78882224d3150fde46e3d56c551f2fa536",
+          "source_id": "docs:images",
+          "url": "https://docs.typesafe.ai/images"
+        }
+      ],
+      "summary": "Documentation page docs:images modified in successful discovery."
+    },
+    {
+      "after_sha256": "a3bbb36c3d22c8dee8687d3e14e1d376ff3c342adab4630b5cc49b6dfcc0686c",
+      "before_sha256": "1ebc5e4763bd9a65da60467cac0b8d62ee00f0cbd8e858f8f541230e002a2e97",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:primitives/score",
+      "id": "b569a7e3502ee747b4e0d9f5",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "8f79106c76a6baaece0e141a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "a3bbb36c3d22c8dee8687d3e14e1d376ff3c342adab4630b5cc49b6dfcc0686c",
+          "source_id": "docs:primitives/score",
+          "url": "https://docs.typesafe.ai/primitives/score"
+        }
+      ],
+      "summary": "Documentation page docs:primitives/score modified in successful discovery."
+    },
+    {
+      "after_sha256": "542324a68cf81b4a7ffbab12465f697f4adab5e508dd9ae0fc856193c2aadec5",
+      "before_sha256": "2c979f608bbbd3223980fe5e705dd154515caf5de40cfc66956503de4a0787fb",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/EnvVar",
+      "id": "b858b6995ff4dd25d5fec5ee",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3f3d14863e0e551eeb529d6b",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "542324a68cf81b4a7ffbab12465f697f4adab5e508dd9ae0fc856193c2aadec5",
+          "source_id": "docs:sdk/javascript/api/type-aliases/EnvVar",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/EnvVar"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/EnvVar modified in successful discovery."
+    },
+    {
+      "after_sha256": "78081cdc83393516403e98c5ae9608bece2f45873e57c75352c71326f0016a4c",
+      "before_sha256": "940ad66c7f7048d07070a0b891883b2ab8be7ddcb8192658e133206d074f8f0d",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/usage/basic",
+      "id": "b9aae95b49c1b885db8d3300",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "9d6a3247a6ca650f1e403667",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "78081cdc83393516403e98c5ae9608bece2f45873e57c75352c71326f0016a4c",
+          "source_id": "docs:sdk/python/usage/basic",
+          "url": "https://docs.typesafe.ai/sdk/python/usage/basic"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/usage/basic modified in successful discovery."
+    },
+    {
+      "after_sha256": "6f28cf89a1fb764caac9b89599360bf80c92fc0c53ae62d573e7599e62ef63b7",
+      "before_sha256": "3d6809d5534661db18fee7a653a29d946c5768937e88f02b7d5c27da53e95387",
+      "category": "practice",
+      "change": "modified",
+      "entity": "confidence-is-not-permission",
+      "id": "bacae385997ed49e328d4bb5",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "7e18c7a01715ad8d293595f0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "6ec9f3407b8a7f66c2659786206b3bed0f82fea805e500693d905153d413ea5a",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        },
+        {
+          "context_sha256": "134c9cb0b7fda3b43487784a85bef9ed0a1c887cede19050ae9ff0f1c2ef66a5",
+          "excerpt": "Route to a human, request clarification, or fall back to a different system.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "ec579d5a7d573be9c292155204388f3ac3553d80f8dccd0b8a0ab5aef58a9065",
+          "source_id": "docs:confidence",
+          "url": "https://docs.typesafe.ai/confidence.md"
+        }
+      ],
+      "summary": "Practice confidence-is-not-permission evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "172625c257feab8c7031de84353565155aa82ab8c2231fabc014234662d2df86",
+      "before_sha256": "973478110a9715c44d5d93c4351a1def35695628340a101a9236c48da19add96",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/skill_suggestion",
+      "id": "bddc4b7608e811840a5d7cd0",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "bac5561255051f97942b60a6",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "172625c257feab8c7031de84353565155aa82ab8c2231fabc014234662d2df86",
+          "source_id": "docs:cookbooks/skill_suggestion",
+          "url": "https://docs.typesafe.ai/cookbooks/skill_suggestion"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/skill_suggestion modified in successful discovery."
+    },
+    {
+      "after_sha256": "3c7bcad69cb9acb8969b12d4b4ce56e85e4bc6a12e77966be4013114d63f39f9",
+      "before_sha256": "ba917d9bd4d85e84df86b3b02688ff41fd48cc23c4b8600ffde4a9eca53452d7",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/llm_guardrails",
+      "id": "bebbe121b5d2ec04e2d2a769",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "cb2d1c5b5ff4f0d79d0dffad",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3c7bcad69cb9acb8969b12d4b4ce56e85e4bc6a12e77966be4013114d63f39f9",
+          "source_id": "docs:cookbooks/llm_guardrails",
+          "url": "https://docs.typesafe.ai/cookbooks/llm_guardrails"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/llm_guardrails modified in successful discovery."
+    },
+    {
+      "after_sha256": "e08971f369c9df6ed87db16ec7020823770ce36e4886bed7dc8f660818409887",
+      "before_sha256": "c8ca790cf2a31ba98845373a83bdbbe4ad3df32347def1cfcb18ebc96d78a1df",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/classifying_rag_passages",
+      "id": "bfb9226c3f2378ff0466306f",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "409def9a026f2e2b58818199",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "e08971f369c9df6ed87db16ec7020823770ce36e4886bed7dc8f660818409887",
+          "source_id": "docs:cookbooks/classifying_rag_passages",
+          "url": "https://docs.typesafe.ai/cookbooks/classifying_rag_passages"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/classifying_rag_passages modified in successful discovery."
+    },
+    {
+      "after_sha256": "f402ebfe88649c4eb65e43ff69fb70d28b9d1ad4d42c1830e6ebb14227b92fa4",
+      "before_sha256": "73bf0ef0266ed4b23c242ef0b5cbf805bfa3a94e7dcae5186ccce1d37510e325",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/Compression",
+      "id": "c0f2c0ef08cc75699802deea",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "30bc2d4c1b4e58fa5e73d7c0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "f402ebfe88649c4eb65e43ff69fb70d28b9d1ad4d42c1830e6ebb14227b92fa4",
+          "source_id": "docs:sdk/javascript/api/type-aliases/Compression",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Compression"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/Compression modified in successful discovery."
+    },
+    {
+      "after_sha256": "10ad848346d120e2d57c328de48822a30c66fa17d81651c723a2711535b5bcac",
+      "before_sha256": "4b0cabfd6ed4b3d60279d20b036636e3bf82986adf479a87cb8a12706697dc0a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/NoulResponse",
+      "id": "c18cfd59c900472fc9e57ab1",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "346e264eda9264c59a0a0faa",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "10ad848346d120e2d57c328de48822a30c66fa17d81651c723a2711535b5bcac",
+          "source_id": "docs:sdk/javascript/api/interfaces/NoulResponse",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/NoulResponse"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/NoulResponse modified in successful discovery."
+    },
+    {
+      "after_sha256": "b494909fea1b1383a52108ef4e7c7efd7e5ae732fd331f6d47238521e32c455d",
+      "before_sha256": "9166c238478b7dbded42165d7b50310d9f4154b5a08d5a7e880534dc86e31c81",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/autoformat",
+      "id": "c1959a214c7f03ef2a17f171",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "dced49bb1608b829ec534e14",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "b494909fea1b1383a52108ef4e7c7efd7e5ae732fd331f6d47238521e32c455d",
+          "source_id": "docs:cookbooks/autoformat",
+          "url": "https://docs.typesafe.ai/cookbooks/autoformat"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/autoformat modified in successful discovery."
+    },
+    {
+      "after_sha256": "844778c37344f9ecf6e6be24a0ea78fbd415e7be092adb453aaef97818cce949",
+      "before_sha256": "bd5e606a7deb8bb42ca1466843415875b92126571a92cffc00d7739dcdf9e1bb",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/TypeSafeError",
+      "id": "c43b789a6680d1125e9aecfa",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "191dd07a89271890875535e2",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "844778c37344f9ecf6e6be24a0ea78fbd415e7be092adb453aaef97818cce949",
+          "source_id": "docs:sdk/javascript/api/classes/TypeSafeError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/TypeSafeError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/TypeSafeError modified in successful discovery."
+    },
+    {
+      "after_sha256": "603f60ab0fc45652868cc055a019b361baf60df4c13270e484c6b52cd0d1d17d",
+      "before_sha256": "64c357591c3c8de5f1ff1bf37f88992daf9011985cf4db526165322f4e3cc028",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/variables/score",
+      "id": "c4f74aaffd8fc269d80459fa",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "1688dabfad0d443ed86209ab",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "603f60ab0fc45652868cc055a019b361baf60df4c13270e484c6b52cd0d1d17d",
+          "source_id": "docs:sdk/javascript/api/variables/score",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/variables/score"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/variables/score modified in successful discovery."
+    },
+    {
+      "after_sha256": "81c2d556cf2ff8040430ef0e4551bf2031da418d24890e4e286b2febccc3cd0e",
+      "before_sha256": "38d262c55224e348d35f0be722720a04d83db9adc668d30b1a4b83490f2c2154",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:demos/content-audit",
+      "id": "c5211ce982955b6e9885c8fd",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "76e40872170d53bc30cda4b5",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "81c2d556cf2ff8040430ef0e4551bf2031da418d24890e4e286b2febccc3cd0e",
+          "source_id": "docs:demos/content-audit",
+          "url": "https://docs.typesafe.ai/demos/content-audit"
+        }
+      ],
+      "summary": "Documentation page docs:demos/content-audit modified in successful discovery."
+    },
+    {
+      "after_sha256": "7c38ad29d4f5c40fe3984422ce856dc3da23e027bbca1dfea8b3e1665f966fa6",
+      "before_sha256": "392a54b35ed1e32ceb5037312ec44f00a8ab8680778f266fcd82ec0c79f6144d",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/functions/choice",
+      "id": "c75e2ccd3a701952b121b66e",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "cc07dd7d9d51ac1962f123be",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7c38ad29d4f5c40fe3984422ce856dc3da23e027bbca1dfea8b3e1665f966fa6",
+          "source_id": "docs:sdk/javascript/api/functions/choice",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/functions/choice"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/functions/choice modified in successful discovery."
+    },
+    {
+      "after_sha256": "e7485ff6f3cc408b3a41f441de046d2cae0f446f380d070adbb4f5ddc9c2df18",
+      "before_sha256": "1e7205e4c0a5fdac0d6aee67cce5b849448c55a8a5a17bf4a4ad14c4a1653fe6",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:primitives/box",
+      "id": "ca8e6626cf2d4068b0b8ec7b",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3dbc038b0bde1a32084790b1",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "e7485ff6f3cc408b3a41f441de046d2cae0f446f380d070adbb4f5ddc9c2df18",
+          "source_id": "docs:primitives/box",
+          "url": "https://docs.typesafe.ai/primitives/box"
+        }
+      ],
+      "summary": "Documentation page docs:primitives/box modified in successful discovery."
+    },
+    {
+      "after_sha256": "9439a3eb84408395df8ffd477988a7b77dadccb3b0b58b5c69ee9418cae30a47",
+      "before_sha256": "dece8f70664cb9c66717bff8f7ccd6342ff062b28967fbde2f13ac659ab482e1",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/NotFoundError",
+      "id": "cf7763fe943a283356b8747a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "322e1f37b744bad5b6c83ea8",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "9439a3eb84408395df8ffd477988a7b77dadccb3b0b58b5c69ee9418cae30a47",
+          "source_id": "docs:sdk/javascript/api/classes/NotFoundError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/NotFoundError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/NotFoundError modified in successful discovery."
+    },
+    {
+      "after_sha256": "bb328e35e9e14ae9e57a10618294b79753378b25e96f03595d1a44d2172c50b2",
+      "before_sha256": "7191512f0cd34f4c6d8443a347f8d6e68611954d0a1d73f72387f3bb83783c27",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/consistency_noul_cookbook",
+      "id": "cf77f9557f771b0df0350138",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2ab24e699d9e417a6fc6061d",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "bb328e35e9e14ae9e57a10618294b79753378b25e96f03595d1a44d2172c50b2",
+          "source_id": "docs:cookbooks/consistency_noul_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/consistency_noul_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/consistency_noul_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "3da12211cd7970c4e460c3ebcf57d4092e38eecfc09d7b247fa43d3e9002648b",
+      "before_sha256": "cae38c81a084ac697c07e07f420585de312b3c8b6408cdcac9648ffa56f50681",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:concepts/system-one",
+      "id": "d001037057024b47c0a8377a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ee649ab46deb694def358158",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3da12211cd7970c4e460c3ebcf57d4092e38eecfc09d7b247fa43d3e9002648b",
+          "source_id": "docs:concepts/system-one",
+          "url": "https://docs.typesafe.ai/concepts/system-one"
+        }
+      ],
+      "summary": "Documentation page docs:concepts/system-one modified in successful discovery."
+    },
+    {
+      "after_sha256": "12a53be71c4dd4007ce0a751e2efe5fe6a5dc5c40e9a961194a6e65c6e4ab9db",
+      "before_sha256": "c8f6bc2167034d1d5c2b4762f6df5c5dbb72bcef0199c0116daa2887dfc84994",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/consistency_choice_cookbook",
+      "id": "d161a264bbd4831a1b98140b",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "00d8285cdf07cae158bd288c",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "12a53be71c4dd4007ce0a751e2efe5fe6a5dc5c40e9a961194a6e65c6e4ab9db",
+          "source_id": "docs:cookbooks/consistency_choice_cookbook",
+          "url": "https://docs.typesafe.ai/cookbooks/consistency_choice_cookbook"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/consistency_choice_cookbook modified in successful discovery."
+    },
+    {
+      "after_sha256": "277db93c0efe4b8711ba27c1131820c1ba13a2057a2a013aa896a29989de514a",
+      "before_sha256": "3b779e16085b9a78bc447909bb24dab7ce8a2568d852e99d747e5a35d92d7d70",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/citation_check",
+      "id": "d2b7a7160df81198aa1ae9e2",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "0b5f5f4481447593cf81819f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "277db93c0efe4b8711ba27c1131820c1ba13a2057a2a013aa896a29989de514a",
+          "source_id": "docs:cookbooks/citation_check",
+          "url": "https://docs.typesafe.ai/cookbooks/citation_check"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/citation_check modified in successful discovery."
+    },
+    {
+      "after_sha256": "5fb5336933fe6f6320d536f815d85f2c68ff539adfa66d6f404f96aa383e2cf8",
+      "before_sha256": "de04dc0886a6cc939720efc0266b15fc574c286909d2883a08eab065e0486055",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk",
+      "id": "d8f6c8fa05831cd062780a08",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "ab9c020ba527ab368924c9af",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5fb5336933fe6f6320d536f815d85f2c68ff539adfa66d6f404f96aa383e2cf8",
+          "source_id": "docs:sdk",
+          "url": "https://docs.typesafe.ai/sdk"
+        }
+      ],
+      "summary": "Documentation page docs:sdk modified in successful discovery."
+    },
+    {
+      "after_sha256": "24ca8f3d8f36348254d82cc8b88fb6281fed7739989501f2783a83d2c08074fc",
+      "before_sha256": "bd7b2ba0fd1cd1974f1a6938ff8a87126c874d8a981afb7da64c2ae0d9fd26ab",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/TypeSafeClient",
+      "id": "daac6b99241c02d30ee359af",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "043229cb9649c1da8ba3d9f0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "24ca8f3d8f36348254d82cc8b88fb6281fed7739989501f2783a83d2c08074fc",
+          "source_id": "docs:sdk/javascript/api/classes/TypeSafeClient",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/TypeSafeClient"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/TypeSafeClient modified in successful discovery."
+    },
+    {
+      "after_sha256": "df0a3ef2d6ae20de3b59f6c7ea87f068e30f15f22566e32bc4f5747c4c2a740e",
+      "before_sha256": "486e0b20ec16ba9ab3910b489f45602cc0318af466a2d6456a895a920fde0266",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/pydantic_ai_banking_assistant",
+      "id": "dcb35548f8aac11159561b83",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "48394641df46d7e79760643a",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "df0a3ef2d6ae20de3b59f6c7ea87f068e30f15f22566e32bc4f5747c4c2a740e",
+          "source_id": "docs:cookbooks/pydantic_ai_banking_assistant",
+          "url": "https://docs.typesafe.ai/cookbooks/pydantic_ai_banking_assistant"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/pydantic_ai_banking_assistant modified in successful discovery."
+    },
+    {
+      "after_sha256": "0c126a7e5a0314d518554c32344338442177ed67a3b0633b0114206762082a3c",
+      "before_sha256": "062643b66b1145bce944f30ba8737013950562db174b944c6ac1f51e0a762d49",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python",
+      "id": "dcc7aed223c59f637291d5c8",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "196656538530f9563d779699",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "0c126a7e5a0314d518554c32344338442177ed67a3b0633b0114206762082a3c",
+          "source_id": "docs:sdk/python",
+          "url": "https://docs.typesafe.ai/sdk/python"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python modified in successful discovery."
+    },
+    {
+      "after_sha256": "147de332473e4633cfcd0c839025a106a7d6bf6f6c6e93ebcbc201f8fc42ede4",
+      "before_sha256": "8612ee0dd0f71409e944cdd39b477b0c0ac5c8bbf1dc61c62491258414b0aead",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/APIConnectionError",
+      "id": "dd234d031f69c697636258bb",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2ad154b78f1a7d66031fb97f",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "147de332473e4633cfcd0c839025a106a7d6bf6f6c6e93ebcbc201f8fc42ede4",
+          "source_id": "docs:sdk/javascript/api/classes/APIConnectionError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/APIConnectionError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/APIConnectionError modified in successful discovery."
+    },
+    {
+      "after_sha256": "90d4df373d200dd1b597528e0a46d28e0014150b6393281d770faff3e7a5f49b",
+      "before_sha256": "92052bd2c7a1bdcd0e837c5942f506800d4e7ebc61c798a3f6199eab7e9d4910",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/Description",
+      "id": "dd5b341dc289548079c067a4",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "126911d56eecf39d24dd49fc",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "90d4df373d200dd1b597528e0a46d28e0014150b6393281d770faff3e7a5f49b",
+          "source_id": "docs:sdk/javascript/api/type-aliases/Description",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/Description"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/Description modified in successful discovery."
+    },
+    {
+      "after_sha256": "8b08ef8c83cd9ba8ee025bdc3fc2aa96539a45d66e9aa16cf49964fb09195ebf",
+      "before_sha256": "083a7537de8e2daa1fe21e940d740cb5e43325dd3d2a10a89cef203e2b81c76a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/langchain_quickstart",
+      "id": "e0e1eafcce6df31671853a11",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "85c2ad9df8cd0102ac8ef0b0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8b08ef8c83cd9ba8ee025bdc3fc2aa96539a45d66e9aa16cf49964fb09195ebf",
+          "source_id": "docs:cookbooks/langchain_quickstart",
+          "url": "https://docs.typesafe.ai/cookbooks/langchain_quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/langchain_quickstart modified in successful discovery."
+    },
+    {
+      "after_sha256": "3cdfd4bfccfe89cc25374d4a9c4bfd7f37d48cd5b116c7c0cfedfd76732b9efa",
+      "before_sha256": "f64dfe403cafaf47e6366a071fc36f5f2a8a57d95d20f1d772fa16aeee639bbb",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/python/api/clients/async",
+      "id": "e15ff23d91a681433274788c",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2976da06a2aff38ec5dc8f37",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3cdfd4bfccfe89cc25374d4a9c4bfd7f37d48cd5b116c7c0cfedfd76732b9efa",
+          "source_id": "docs:sdk/python/api/clients/async",
+          "url": "https://docs.typesafe.ai/sdk/python/api/clients/async"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/python/api/clients/async modified in successful discovery."
+    },
+    {
+      "after_sha256": "084fb20f15dcca10ce365c31bbcc2abe89f26ccdd07827ea38e1e9ff094a3b56",
+      "before_sha256": "be68e3dc6edc940aeae1f154c55eaa12d9f495814e6f7f33a5df790b41f29f4e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:introduction/machine-learning-primer",
+      "id": "e17cd642f57376088a21d94a",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "dc90796c331d15fee0c4a79e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "084fb20f15dcca10ce365c31bbcc2abe89f26ccdd07827ea38e1e9ff094a3b56",
+          "source_id": "docs:introduction/machine-learning-primer",
+          "url": "https://docs.typesafe.ai/introduction/machine-learning-primer"
+        }
+      ],
+      "summary": "Documentation page docs:introduction/machine-learning-primer modified in successful discovery."
+    },
+    {
+      "after_sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
+      "before_sha256": "346df70d89d593fa0a0bb65c35410d70cc8f163059e9f127267209fd95ad39ed",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:model-jaggedness",
+      "id": "e17d1076a4be42ab99d7b4d7",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "458262a47dc0e7c595786df9",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "02e010174394ddd59a2ce0dde42daadb23ed46e1ca5a87b51e786485102393ae",
+          "source_id": "docs:model-jaggedness",
+          "url": "https://docs.typesafe.ai/model-jaggedness"
+        }
+      ],
+      "summary": "Documentation page docs:model-jaggedness modified in successful discovery."
+    },
+    {
+      "after_sha256": "5d815c1f16d101f6ece76c2c738e3a35b63435afb70f11f2b0123e7ed2c1f498",
+      "before_sha256": "9739f71a669ccf2b8966a436db65dd1be04221ab3ec9e308c7ef25da6bcdbff2",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:introduction/quickstart",
+      "id": "e2ecb7822c36bc3c3a9fb162",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2ccfd7b4317b8e0c2f7d86c3",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5d815c1f16d101f6ece76c2c738e3a35b63435afb70f11f2b0123e7ed2c1f498",
+          "source_id": "docs:introduction/quickstart",
+          "url": "https://docs.typesafe.ai/introduction/quickstart"
+        }
+      ],
+      "summary": "Documentation page docs:introduction/quickstart modified in successful discovery."
+    },
+    {
+      "after_sha256": "8404a178e869edf2175fde57fad41e97e759d4f6c35a5e4a2aa23da1d39a5db2",
+      "before_sha256": "7eceeb1f05c0e7c2f5b94e45ffd88f3a62bb63a3b95896d8044e4b1a2137a595",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/intelliprompter",
+      "id": "e6992a25a3f87cc4a4151934",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "a3614437ce2583549a50bda6",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "8404a178e869edf2175fde57fad41e97e759d4f6c35a5e4a2aa23da1d39a5db2",
+          "source_id": "docs:cookbooks/intelliprompter",
+          "url": "https://docs.typesafe.ai/cookbooks/intelliprompter"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/intelliprompter modified in successful discovery."
+    },
+    {
+      "after_sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+      "before_sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:concepts/how-to-build-with-system-one",
+      "id": "e71e79b0456961a53343968f",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "dd04bb79e020c10dba6ae780",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one"
+        }
+      ],
+      "summary": "Documentation page docs:concepts/how-to-build-with-system-one modified in successful discovery."
+    },
+    {
+      "after_sha256": "e367f8d5851e2913d4ea1940f715685ce98cd8b1e30c5424c399f4dc1dcc2ce0",
+      "before_sha256": "a3bd204becf7be37db1fa2279213170977414a98807b01475aae017e81929a17",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/basic_memory",
+      "id": "e8e209a54e7566300c2014ea",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "a0921a0a950bb2ae87fcff52",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "e367f8d5851e2913d4ea1940f715685ce98cd8b1e30c5424c399f4dc1dcc2ce0",
+          "source_id": "docs:cookbooks/basic_memory",
+          "url": "https://docs.typesafe.ai/cookbooks/basic_memory"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/basic_memory modified in successful discovery."
+    },
+    {
+      "after_sha256": "2500030d11e7a8198e3b8a624be151088c5ca47b2d6e4a68f83c43a1ca88a730",
+      "before_sha256": "78638aeb6ef3b13133a3f9a6436c2c85eba8c0a2144fa01c5d2ba8775d20c214",
+      "category": "practice",
+      "change": "modified",
+      "entity": "prefer-typed-decisions-over-prompt-parsing",
+      "id": "e911f0196baee6d9f8802855",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "69e42df6a2aad9561e6d9b33",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "7d9d97c158011c9e77ffa61c5fa533c686be741a71be6003af82f161d7511324",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "412c9a972278f82aac2510ae5b23f347894ca87c2c0642ce9cecf5efd1ea6c9e",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        },
+        {
+          "context_sha256": "169f3634a4596e0379336c53000bf917a01363a6bbca7382dc2bb5d3e4c64206",
+          "excerpt": "If any of that matches what you're building, the fastest path in is the Quick start, then the primitives reference for the question types.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "3b01cfdbf37fcb288bea2757dcf39581fbc3e03101476d8cb90af06f44f6c3e5",
+          "source_id": "docs:introduction/coding-agents",
+          "url": "https://docs.typesafe.ai/introduction/coding-agents.md"
+        }
+      ],
+      "summary": "Practice prefer-typed-decisions-over-prompt-parsing evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "13210cf872e5dc43be34a6938406345a04b3b666f212168cde82ef6a1fc0681b",
+      "before_sha256": "cd7a2362af56a71501574cb0a1fbc56835923696ab19fe0fff581bfec4d3e9f8",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:primitives/advanced",
+      "id": "ead67ae8a24173f28b0d057b",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "31b8b58988a57e05246b7860",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "13210cf872e5dc43be34a6938406345a04b3b666f212168cde82ef6a1fc0681b",
+          "source_id": "docs:primitives/advanced",
+          "url": "https://docs.typesafe.ai/primitives/advanced"
+        }
+      ],
+      "summary": "Documentation page docs:primitives/advanced modified in successful discovery."
+    },
+    {
+      "after_sha256": "7476d62cfed9c780ae69da20eaebcda02553e84992504dec215e2c1960b7c5bf",
+      "before_sha256": "f2e4ded299122405a4574dc943d48bca3d3435fe6fd412bd33b9f0b2ef232746",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/question_tuning",
+      "id": "ec695c1118eb5a9a7302b91c",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "018f107ee31d64e2f3c662b5",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7476d62cfed9c780ae69da20eaebcda02553e84992504dec215e2c1960b7c5bf",
+          "source_id": "docs:cookbooks/question_tuning",
+          "url": "https://docs.typesafe.ai/cookbooks/question_tuning"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/question_tuning modified in successful discovery."
+    },
+    {
+      "after_sha256": "13d6815d3f7bbc5632b513ba15df9c559666672908e6617f81bc2af6c96f2906",
+      "before_sha256": "13a859507c58f6518747ad426ad716005d6cf17ef02ba89e282192c273f21c3e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/autoresearch_feature_discovery",
+      "id": "eef2ad7c3d6a8ec8c27cd3b7",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3d4016e42bdb2a82e65a5235",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "13d6815d3f7bbc5632b513ba15df9c559666672908e6617f81bc2af6c96f2906",
+          "source_id": "docs:cookbooks/autoresearch_feature_discovery",
+          "url": "https://docs.typesafe.ai/cookbooks/autoresearch_feature_discovery"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/autoresearch_feature_discovery modified in successful discovery."
+    },
+    {
+      "after_sha256": "2ac9aa37599a8dcf41f61fb19e482f081b5ab54f90378c19acf1d6c7eff5cd35",
+      "before_sha256": "7cc66638f033a02c5a6ca21e6ab2861fe15d6dcb6895b48d7f638038b056655e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/ScoreQuestion",
+      "id": "ef34a20da4ed0aa98dce747e",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3c218b803fc8eb5f3a59a164",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "2ac9aa37599a8dcf41f61fb19e482f081b5ab54f90378c19acf1d6c7eff5cd35",
+          "source_id": "docs:sdk/javascript/api/interfaces/ScoreQuestion",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/ScoreQuestion"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/ScoreQuestion modified in successful discovery."
+    },
+    {
+      "after_sha256": "7546ad5f9bfa7183b85cfb0612c8ce715dd9323756be99afc3149e1e02928b9e",
+      "before_sha256": null,
+      "category": "documentation",
+      "change": "added",
+      "entity": "docs:cookbooks/n8n_support_triage",
+      "id": "f7dc542e6d35a553a0a41f2d",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "7546ad5f9bfa7183b85cfb0612c8ce715dd9323756be99afc3149e1e02928b9e",
+          "source_id": "docs:cookbooks/n8n_support_triage",
+          "url": "https://docs.typesafe.ai/cookbooks/n8n_support_triage"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/n8n_support_triage added in successful discovery."
+    },
+    {
+      "after_sha256": "ca4992a5227e30cf0078b636e8c58cea86972a4e5323ee52df45724f6622676c",
+      "before_sha256": "59695b1e5a86816d9308b665113772b7da949fb8501ee2415e784b7a53408c6e",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/classes/AuthenticationError",
+      "id": "f984fefb0973efc4fab299e7",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "5914bb5a93627ecb35d1a320",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "ca4992a5227e30cf0078b636e8c58cea86972a4e5323ee52df45724f6622676c",
+          "source_id": "docs:sdk/javascript/api/classes/AuthenticationError",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/classes/AuthenticationError"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/classes/AuthenticationError modified in successful discovery."
+    },
+    {
+      "after_sha256": "f4c773c3fd754161e1504781edf1102a1f616713cb68da03d765a13f42b298f4",
+      "before_sha256": "04947227f5774ca39749819f840c346db48275e4e31e14c005dd2c31301775a5",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/SystemOneRequest",
+      "id": "f9ea05f38ff578a8b1d263b6",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "aaeda0da63bdce13ed65e8d0",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "f4c773c3fd754161e1504781edf1102a1f616713cb68da03d765a13f42b298f4",
+          "source_id": "docs:sdk/javascript/api/interfaces/SystemOneRequest",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/SystemOneRequest"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/SystemOneRequest modified in successful discovery."
+    },
+    {
+      "after_sha256": "17cbe17dad90dfff1b0d59ccc6afab9adf28f0eca9483f0b792701e186a5034a",
+      "before_sha256": "0dd45fba7d7f4f4baa2ec61b7b4a63ca78ad185f0de6b0937174f64e3682f215",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:introduction",
+      "id": "fadbaf206ac247f29d50f2ee",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "3a61d18641067ab845f265e2",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "17cbe17dad90dfff1b0d59ccc6afab9adf28f0eca9483f0b792701e186a5034a",
+          "source_id": "docs:introduction",
+          "url": "https://docs.typesafe.ai/introduction"
+        }
+      ],
+      "summary": "Documentation page docs:introduction modified in successful discovery."
+    },
+    {
+      "after_sha256": "c2bfcae90a730a6677c68db95b889a274903d36b7e0f598b7cc4607c275145c0",
+      "before_sha256": "4a817169dbeaff7b495fe22d7dc43f4b51c7185345348e2ee54ee491dba23ce3",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/type-aliases/ContentValue",
+      "id": "fb8a1e4a69de989ff496ecf9",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2d9613d055cb652c951ff138",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "c2bfcae90a730a6677c68db95b889a274903d36b7e0f598b7cc4607c275145c0",
+          "source_id": "docs:sdk/javascript/api/type-aliases/ContentValue",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/type-aliases/ContentValue"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/type-aliases/ContentValue modified in successful discovery."
+    },
+    {
+      "after_sha256": "54bf988f91d1f25ffb7f17a469df281eab18f391f4d8bbd1dfc382696176d8fc",
+      "before_sha256": "0b4f84c4681c659212c56ef4dfc68bdb0cd5c928dd9619d5a6a5415f2cec23aa",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:sdk/javascript/api/interfaces/BoxCoordinates",
+      "id": "fbb9ceba5a1e28536ac878a2",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "99c20cfedf06f09d641fbf06",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "54bf988f91d1f25ffb7f17a469df281eab18f391f4d8bbd1dfc382696176d8fc",
+          "source_id": "docs:sdk/javascript/api/interfaces/BoxCoordinates",
+          "url": "https://docs.typesafe.ai/sdk/javascript/api/interfaces/BoxCoordinates"
+        }
+      ],
+      "summary": "Documentation page docs:sdk/javascript/api/interfaces/BoxCoordinates modified in successful discovery."
+    },
+    {
+      "after_sha256": "64c1425152ec779a025bdc1ffe45c56124bb4326b1aaa95ebe3d684e39eb6f0c",
+      "before_sha256": "493a5838d10d47d5c67a8988efe099af7b576bbad2e1b49b18f858f3e21b8bd4",
+      "category": "practice",
+      "change": "modified",
+      "entity": "deterministic-before-jev",
+      "id": "fcd85c548885b45b49f6f2b4",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "9909bfe5a6ac6391d2d17341",
+      "schema_version": 1,
+      "sources": [
+        {
+          "context_sha256": "b5a8ab367387e2c0f1d8417ccad41e043538a11d9af661f116fdaf747d184bd9",
+          "review_verdict": "unreviewed",
+          "role": "current",
+          "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        },
+        {
+          "context_sha256": "a32b12f4f826676ba3eeeca4579f9e7b2e6348af61de2b075629137eee967f74",
+          "excerpt": "where code owns the workflow and AI handles narrow, structured decisions.",
+          "review_verdict": "supported",
+          "role": "historical",
+          "sha256": "959269398d5306e69fd98271a5370a090b255b38127f597e9405a341997a6342",
+          "source_id": "docs:concepts/how-to-build-with-system-one",
+          "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md"
+        }
+      ],
+      "summary": "Practice deterministic-before-jev evidence status changed: recommended → unknown. Current support is insufficient; absence is not removal or deprecation."
+    },
+    {
+      "after_sha256": "fd848dd9689c2c1e42515d10473486686e97ff44801f56a3f2ecf8ee251df14d",
+      "before_sha256": "63060fe526d6d0151262d59fe653b1d5972d295466c44c382495ac12f7af1cd8",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:legal",
+      "id": "fdf16e2d202f29e510b8e0da",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "da6a2bf141628ac17c27938e",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "fd848dd9689c2c1e42515d10473486686e97ff44801f56a3f2ecf8ee251df14d",
+          "source_id": "docs:legal",
+          "url": "https://docs.typesafe.ai/legal"
+        }
+      ],
+      "summary": "Documentation page docs:legal modified in successful discovery."
+    },
+    {
+      "after_sha256": "d10205feb3c97cf7b0eb679cf9b074d5fd58e4013614ce0b865264f889c32eec",
+      "before_sha256": "5858202f260f8d441e7c0ab99a97533828f3488add5cecd09d6fa8efbdd7b47a",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:agent-skill",
+      "id": "ff1425f7b30fe2e21e2cd722",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "d40cdf42e64635278e2e4c90",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d10205feb3c97cf7b0eb679cf9b074d5fd58e4013614ce0b865264f889c32eec",
+          "source_id": "docs:agent-skill",
+          "url": "https://docs.typesafe.ai/agent-skill"
+        }
+      ],
+      "summary": "Documentation page docs:agent-skill modified in successful discovery."
+    },
+    {
+      "after_sha256": "4ab6ef9b82a431213a7c79cc3c8969ef694c8b6107c78530cded5de79b013763",
+      "before_sha256": "b2e3ea24d9aeca3e5e47653666129d087e11759323b84a61726db5e936834488",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:patterns/noul-screen",
+      "id": "ff777bee23c30cd775c4e6d5",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "acf01330971e49da00bf5e7c",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "4ab6ef9b82a431213a7c79cc3c8969ef694c8b6107c78530cded5de79b013763",
+          "source_id": "docs:patterns/noul-screen",
+          "url": "https://docs.typesafe.ai/patterns/noul-screen"
+        }
+      ],
+      "summary": "Documentation page docs:patterns/noul-screen modified in successful discovery."
+    },
+    {
+      "after_sha256": "d0b0f3f33e8fc9993bb1648026373fd68fe009a1e37703afd570cada9b56cb76",
+      "before_sha256": "5e89d559302bc8319f0551e038b064dfea9ef44eba8174db4cfb09319747efe6",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:cookbooks/cart_from_primitives",
+      "id": "ffbb8d943be74af6bc989809",
+      "observed_at": "2026-12-11T05:53:31.844173Z",
+      "previous_event_id": "2ac687b38cb6340778c93837",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d0b0f3f33e8fc9993bb1648026373fd68fe009a1e37703afd570cada9b56cb76",
+          "source_id": "docs:cookbooks/cart_from_primitives",
+          "url": "https://docs.typesafe.ai/cookbooks/cart_from_primitives"
+        }
+      ],
+      "summary": "Documentation page docs:cookbooks/cart_from_primitives modified in successful discovery."
+    }
+  ],
+  "schema_version": 1
+}
