@@ -691,19 +691,19 @@
       "upstream_last_modified": "2026-12-08T03:13:34.474Z"
     },
     {
-      "bytes": 2136,
+      "bytes": 2557,
       "canonical_url": "https://docs.typesafe.ai/demos",
       "description": "Working projects built on Jev, and how each one works.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/demos.md",
-      "observed_at": "2026-12-11T05:53:31.846764Z",
-      "sha256": "5e19ffeac40b27413a7c020f8a2e7a28efd9bf9b796400fd0091d943e7a9b5af",
+      "observed_at": "2026-12-13T04:51:05.256348Z",
+      "sha256": "0d5e4270f852db7f4e0d0363896c39222fc8360b4aaa854949080c1cf5aad239",
       "source_id": "docs:demos",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Made with Jev",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-11-12T22:44:42.039Z"
+      "upstream_last_modified": "2026-12-12T17:31:58.388Z"
     },
     {
       "bytes": 9425,
@@ -734,6 +734,21 @@
       "title": "Content audits with Jev",
       "upstream_commit": null,
       "upstream_last_modified": "2026-11-12T22:44:42.039Z"
+    },
+    {
+      "bytes": 15919,
+      "canonical_url": "https://docs.typesafe.ai/demos/generative-ui",
+      "description": "Type a message into an HR portal, and the forms and information the message calls for appear as you type. Each time you stop typing, the app sends one Jev request. For each UI component, Jev gives the probability that the message needs it. For each form field, Jev picks a value from options that the…",
+      "discovered_via": "docs:llms.txt",
+      "fetch_url": "https://docs.typesafe.ai/demos/generative-ui.md",
+      "observed_at": "2026-12-13T04:51:05.256451Z",
+      "sha256": "d03fc14ff075b49187a4676bcacef282ea8cc30d34747f457eefc0aaa053932d",
+      "source_id": "docs:demos/generative-ui",
+      "source_tag": null,
+      "source_type": "documentation",
+      "title": "Generative UI with Jev",
+      "upstream_commit": null,
+      "upstream_last_modified": "2026-12-12T17:31:58.388Z"
     },
     {
       "bytes": 3616,
@@ -856,13 +871,13 @@
       "upstream_last_modified": "2026-10-27T20:53:09.643Z"
     },
     {
-      "bytes": 23918,
+      "bytes": 24299,
       "canonical_url": "https://docs.typesafe.ai/llms.txt",
       "description": "Canonical documentation discovery",
       "discovered_via": null,
       "fetch_url": "https://docs.typesafe.ai/llms.txt",
-      "observed_at": "2026-12-11T05:53:31.847073Z",
-      "sha256": "26b59e7c4fc4047e79587e24f80c3e4fe68da11acc7d0465895aded2643fc009",
+      "observed_at": "2026-12-13T04:51:05.256726Z",
+      "sha256": "96ebbb78bcb10791d08ddb19b47a456b578e2ee299cb5c5d6fb73f96a49b708c",
       "source_id": "docs:llms.txt",
       "source_tag": null,
       "source_type": "documentation-discovery",

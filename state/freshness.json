@@ -1,9 +1,9 @@
 {
   "docs": {
-    "discovered_pages": 151,
+    "discovered_pages": 152,
     "status": "up_to_date"
   },
-  "fingerprint": "f0e08c883e99a5863cb0bcfeb7b938d3cba143293b7d9eb8ea34fc03932dafe0",
+  "fingerprint": "61175b6d841f73319dd0ae7c8ea1f3a1de7c0dda28895fd53fb5f479a67e6b76",
   "grace_period_days": 3,
   "javascript": {
     "discrepancies": [],
@@ -11,8 +11,8 @@
     "tag": "v0.7.0",
     "version": "0.7.0"
   },
-  "last_changed": "2026-12-11T05:53:31.844173Z",
-  "observed_at": "2026-12-11T05:53:31.889581Z",
+  "last_changed": "2026-12-13T04:51:05.253400Z",
+  "observed_at": "2026-12-13T04:51:05.311680Z",
   "python": {
     "discrepancies": [],
     "status": "up_to_date",

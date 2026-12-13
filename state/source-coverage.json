@@ -1,15 +1,15 @@
 {
   "complete": true,
-  "discovered_count": 151,
+  "discovered_count": 152,
   "discovery": {
     "method": "llms.txt",
-    "sha256": "26b59e7c4fc4047e79587e24f80c3e4fe68da11acc7d0465895aded2643fc009",
+    "sha256": "96ebbb78bcb10791d08ddb19b47a456b578e2ee299cb5c5d6fb73f96a49b708c",
     "sitemap_warning": null,
     "source_id": "docs:llms.txt",
     "url": "https://docs.typesafe.ai/llms.txt"
   },
   "failed_count": 0,
-  "fetched_count": 151,
+  "fetched_count": 152,
   "intentionally_excluded": [
     {
       "reason": "external-host",
@@ -445,7 +445,7 @@
     },
     {
       "canonical_url": "https://docs.typesafe.ai/demos",
-      "sha256": "5e19ffeac40b27413a7c020f8a2e7a28efd9bf9b796400fd0091d943e7a9b5af",
+      "sha256": "0d5e4270f852db7f4e0d0363896c39222fc8360b4aaa854949080c1cf5aad239",
       "source_id": "docs:demos",
       "status": "fetched",
       "title": "Made with Jev"
@@ -470,6 +470,13 @@
       "source_id": "docs:demos/content-audit",
       "status": "fetched",
       "title": "Content audits with Jev"
+    },
+    {
+      "canonical_url": "https://docs.typesafe.ai/demos/generative-ui",
+      "sha256": "d03fc14ff075b49187a4676bcacef282ea8cc30d34747f457eefc0aaa053932d",
+      "source_id": "docs:demos/generative-ui",
+      "status": "fetched",
+      "title": "Generative UI with Jev"
     },
     {
       "canonical_url": "https://docs.typesafe.ai/models",
@@ -1082,6 +1089,6 @@
     }
   ],
   "removal_safe": true,
-  "retained_count": 151,
+  "retained_count": 152,
   "schema_version": 2
 }
