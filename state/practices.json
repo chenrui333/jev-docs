@@ -1,6 +1,6 @@
 {
   "evidence_policy": "reviewed-contexts-v1",
-  "fingerprint": "a96099690bafa19c2e763c436765f3bb98ca87bbbd5aefb93a8dfcf18cf8228b",
+  "fingerprint": "8234a8b0ad0c02e5fe12afa5990847411c73d26048035d5cec605ee855562096",
   "items": [
     {
       "category": "agent-integration",
@@ -196,8 +196,8 @@
       "category": "decision-boundary",
       "evidence_reviews": [
         {
-          "context_sha256": "b5a8ab367387e2c0f1d8417ccad41e043538a11d9af661f116fdaf747d184bd9",
-          "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+          "context_sha256": "4a4004e249eee470eb0cd29344a06518306edd0f264a24b583d4acb2f312f55f",
+          "sha256": "32bf3f83714ffef9b331587d3c3a7fe8a8a0030d17c44fa77b83e764a59af5ab",
           "source_id": "docs:concepts/how-to-build-with-system-one",
           "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
           "verdict": "unreviewed"
@@ -267,8 +267,8 @@
       "category": "question-design",
       "evidence_reviews": [
         {
-          "context_sha256": "b5a8ab367387e2c0f1d8417ccad41e043538a11d9af661f116fdaf747d184bd9",
-          "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+          "context_sha256": "4a4004e249eee470eb0cd29344a06518306edd0f264a24b583d4acb2f312f55f",
+          "sha256": "32bf3f83714ffef9b331587d3c3a7fe8a8a0030d17c44fa77b83e764a59af5ab",
           "source_id": "docs:concepts/how-to-build-with-system-one",
           "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
           "verdict": "unreviewed"
@@ -317,8 +317,8 @@
       "category": "batching",
       "evidence_reviews": [
         {
-          "context_sha256": "0be7909078475eda80c2229c45e35bb8c85f2ecf0e3d2d0d7227924a130477cc",
-          "sha256": "0a33742778e0878a5fa6c0f29930d9fdb6e0a0d182c8d5f6cf8a04a74488fcc3",
+          "context_sha256": "4dc2c0294193659421407c0f28807d1695102d2418037f308b96390a8ec01ae4",
+          "sha256": "e415c48b62dc4e3f4a7447ca57df6bb56c64447a2636b96ec70cacfd4d63ec77",
           "source_id": "docs:patterns/fan-out",
           "url": "https://docs.typesafe.ai/patterns/fan-out.md",
           "verdict": "unreviewed"
@@ -381,8 +381,8 @@
       "category": "batching",
       "evidence_reviews": [
         {
-          "context_sha256": "0be7909078475eda80c2229c45e35bb8c85f2ecf0e3d2d0d7227924a130477cc",
-          "sha256": "0a33742778e0878a5fa6c0f29930d9fdb6e0a0d182c8d5f6cf8a04a74488fcc3",
+          "context_sha256": "4dc2c0294193659421407c0f28807d1695102d2418037f308b96390a8ec01ae4",
+          "sha256": "e415c48b62dc4e3f4a7447ca57df6bb56c64447a2636b96ec70cacfd4d63ec77",
           "source_id": "docs:patterns/fan-out",
           "url": "https://docs.typesafe.ai/patterns/fan-out.md",
           "verdict": "unreviewed"
@@ -1116,8 +1116,8 @@
       "category": "state",
       "evidence_reviews": [
         {
-          "context_sha256": "b5a8ab367387e2c0f1d8417ccad41e043538a11d9af661f116fdaf747d184bd9",
-          "sha256": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+          "context_sha256": "4a4004e249eee470eb0cd29344a06518306edd0f264a24b583d4acb2f312f55f",
+          "sha256": "32bf3f83714ffef9b331587d3c3a7fe8a8a0030d17c44fa77b83e764a59af5ab",
           "source_id": "docs:concepts/how-to-build-with-system-one",
           "url": "https://docs.typesafe.ai/concepts/how-to-build-with-system-one.md",
           "verdict": "unreviewed"
@@ -1247,16 +1247,16 @@
       "summary": "When an answer looks wrong, check in order the payload actually sent, the state, the options and candidates, the scope of the questions, and only then the wording; surface a failed API call as an error, never as an answer."
     }
   ],
-  "observed_at": "2026-12-11T05:53:30.781441Z",
+  "observed_at": "2026-12-14T03:47:23.512788Z",
   "review_policy_sha256": "0bbe7a53ee3954afd16e35c1d3dfd9c9c482bd0a360a4744094d279405271a50",
   "schema_version": 1,
   "source_observations": {
-    "docs:concepts/how-to-build-with-system-one": "f42521bea1b92919d8d43038af9f095443f9460bf38b3436d4b16902620f75b0",
+    "docs:concepts/how-to-build-with-system-one": "32bf3f83714ffef9b331587d3c3a7fe8a8a0030d17c44fa77b83e764a59af5ab",
     "docs:concepts/state": "6c3ba2fbdfea28f72c54a3d9e083a4b5a05fd70923d1aa9d3df38641279c3480",
     "docs:concepts/system-one": "3da12211cd7970c4e460c3ebcf57d4092e38eecfc09d7b247fa43d3e9002648b",
     "docs:confidence": "af008cbbb5eff6bddef80262c511595e30e4d5448d4cfa6bdd7275aacb02307c",
     "docs:introduction/coding-agents": "412c9a972278f82aac2510ae5b23f347894ca87c2c0642ce9cecf5efd1ea6c9e",
-    "docs:patterns/fan-out": "0a33742778e0878a5fa6c0f29930d9fdb6e0a0d182c8d5f6cf8a04a74488fcc3",
+    "docs:patterns/fan-out": "e415c48b62dc4e3f4a7447ca57df6bb56c64447a2636b96ec70cacfd4d63ec77",
     "docs:primitives/choice": "56653f48f264d7e1353ce4c86b9fcd66ec7e96a206aa1d466df161eb80f517d0",
     "docs:primitives/noul": "3608e6c6c001f559880c134888b334e48747f9c4aa27029a7afe06067bebf038",
     "skill:typesafe-ai": "d1513cb2e0f72f58c11ac004ce99fd828fce8668a741b6a274247201e57db724"
