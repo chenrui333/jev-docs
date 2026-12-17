@@ -1,5 +1,5 @@
 {
-  "fingerprint": "2222a3a79d0ad37597635b51eea64eb30fce45730157056b5266115112d8ff48",
+  "fingerprint": "64d2219c8d25a92f8fc79e7a887e27cce07b744eb35ab277dfa7a12d95cfc08c",
   "models": [
     {
       "id": "jev-latest",
@@ -9,7 +9,7 @@
     {
       "id": "jev-preview",
       "kind": "alias",
-      "target": "jev-1.14.0"
+      "target": "jev-1.16.0"
     },
     {
       "id": "jev-1.13.0",
@@ -20,12 +20,17 @@
       "id": "jev-1.14.0",
       "kind": "versioned",
       "label": "Jev 1.14"
+    },
+    {
+      "id": "jev-1.16.0",
+      "kind": "versioned",
+      "label": "Jev 1.16"
     }
   ],
-  "observed_at": "2026-12-11T05:53:30.629111Z",
+  "observed_at": "2026-12-17T05:55:43.600681Z",
   "provenance": [
     {
-      "sha256": "a0b71b4d9069c6f2dd54589611b53f1c75378608ea573ecb6bde4ba6700398e5",
+      "sha256": "d9ef842d646804ae0bba38b3f1bbe6e3cbdee14a102a5183ab05e5819a4a6331",
       "source_id": "docs:models",
       "url": "https://docs.typesafe.ai/models.md"
     }

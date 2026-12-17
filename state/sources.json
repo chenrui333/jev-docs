@@ -46,6 +46,21 @@
       "upstream_last_modified": "2026-10-27T00:12:07.629Z"
     },
     {
+      "bytes": 3453,
+      "canonical_url": "https://docs.typesafe.ai/api/regional-endpoints",
+      "description": "Choose automatic routing or restrict API request processing to the United States.",
+      "discovered_via": "docs:llms.txt",
+      "fetch_url": "https://docs.typesafe.ai/api/regional-endpoints.md",
+      "observed_at": "2026-12-17T05:55:44.823620Z",
+      "sha256": "3c23d347c6bb3ac197426d3055abbac0647dbf70ec25ea3a1f8d8721cf59cd64",
+      "source_id": "docs:api/regional-endpoints",
+      "source_tag": null,
+      "source_type": "documentation",
+      "title": "Regional endpoints",
+      "upstream_commit": null,
+      "upstream_last_modified": "2026-12-16T21:17:28.427Z"
+    },
+    {
       "bytes": 30137,
       "canonical_url": "https://docs.typesafe.ai/api/system-one",
       "description": "Answer one or more questions about the content supplied in `state`.",
@@ -61,19 +76,19 @@
       "upstream_last_modified": "2026-10-27T00:12:07.620Z"
     },
     {
-      "bytes": 1596,
+      "bytes": 2588,
       "canonical_url": "https://docs.typesafe.ai/changelog",
       "description": "The principal changes in each Jev release.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/changelog.md",
-      "observed_at": "2026-12-11T05:53:31.844542Z",
-      "sha256": "0ffa016749076b4111322023ba836cce8782d2f0bf34827c603071791b13ff50",
+      "observed_at": "2026-12-17T05:55:44.823769Z",
+      "sha256": "251aa07e8c7f03e4caa5d3338cddb3335d84e526100997d9e0cf983f84f9c938",
       "source_id": "docs:changelog",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Model changelog",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-11-03T04:29:12.375Z"
+      "upstream_last_modified": "2026-12-16T21:17:28.427Z"
     },
     {
       "bytes": 20241,
@@ -796,19 +811,19 @@
       "upstream_last_modified": "2026-12-13T09:28:56.680Z"
     },
     {
-      "bytes": 21562,
+      "bytes": 21667,
       "canonical_url": "https://docs.typesafe.ai/images",
       "description": "Send images in a System One request: in the state, inside a question's instructions, and as the criteria a question is judged against.",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/images.md",
-      "observed_at": "2026-12-11T05:53:31.846878Z",
-      "sha256": "a6383680f5a1d9a0db6305a44816bb78882224d3150fde46e3d56c551f2fa536",
+      "observed_at": "2026-12-17T05:55:44.827029Z",
+      "sha256": "5d2290c35249e71e8c9af0425511f9b987a654ceee78fad9a094667147e8bc87",
       "source_id": "docs:images",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Images",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-11-12T22:44:42.039Z"
+      "upstream_last_modified": "2026-12-16T21:17:28.427Z"
     },
     {
       "bytes": 3549,
@@ -901,13 +916,13 @@
       "upstream_last_modified": "2026-10-27T20:53:09.643Z"
     },
     {
-      "bytes": 25109,
+      "bytes": 25267,
       "canonical_url": "https://docs.typesafe.ai/llms.txt",
       "description": "Canonical documentation discovery",
       "discovered_via": null,
       "fetch_url": "https://docs.typesafe.ai/llms.txt",
-      "observed_at": "2026-12-14T03:47:24.932154Z",
-      "sha256": "255f53a74ec3cd40693baafe5f41042197cff0a66e57d62adb81ac0e86516a85",
+      "observed_at": "2026-12-17T05:55:44.827277Z",
+      "sha256": "977d98355dc7176fa1e96fcad0dcc5202a374bfc02824374b31a4d4b9aa05f7f",
       "source_id": "docs:llms.txt",
       "source_tag": null,
       "source_type": "documentation-discovery",
@@ -931,19 +946,19 @@
       "upstream_last_modified": "2026-11-12T22:44:42.039Z"
     },
     {
-      "bytes": 8618,
+      "bytes": 11382,
       "canonical_url": "https://docs.typesafe.ai/models",
       "description": "",
       "discovered_via": "docs:llms.txt",
       "fetch_url": "https://docs.typesafe.ai/models.md",
-      "observed_at": "2026-12-11T05:53:31.847124Z",
-      "sha256": "a0b71b4d9069c6f2dd54589611b53f1c75378608ea573ecb6bde4ba6700398e5",
+      "observed_at": "2026-12-17T05:55:44.827351Z",
+      "sha256": "d9ef842d646804ae0bba38b3f1bbe6e3cbdee14a102a5183ab05e5819a4a6331",
       "source_id": "docs:models",
       "source_tag": null,
       "source_type": "documentation",
       "title": "Models",
       "upstream_commit": null,
-      "upstream_last_modified": "2026-12-03T00:55:56.288Z"
+      "upstream_last_modified": "2026-12-16T21:17:28.427Z"
     },
     {
       "bytes": 4015,

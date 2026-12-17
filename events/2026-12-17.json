@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-17",
+  "events": [
+    {
+      "after_sha256": "251aa07e8c7f03e4caa5d3338cddb3335d84e526100997d9e0cf983f84f9c938",
+      "before_sha256": "0ffa016749076b4111322023ba836cce8782d2f0bf34827c603071791b13ff50",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:changelog",
+      "id": "2973e6e63549caa2cfb4f5e6",
+      "observed_at": "2026-12-17T05:55:44.823079Z",
+      "previous_event_id": "46529588af5b7c47d642dc76",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "251aa07e8c7f03e4caa5d3338cddb3335d84e526100997d9e0cf983f84f9c938",
+          "source_id": "docs:changelog",
+          "url": "https://docs.typesafe.ai/changelog"
+        }
+      ],
+      "summary": "Documentation page docs:changelog modified in successful discovery."
+    },
+    {
+      "after_sha256": "3c23d347c6bb3ac197426d3055abbac0647dbf70ec25ea3a1f8d8721cf59cd64",
+      "before_sha256": null,
+      "category": "documentation",
+      "change": "added",
+      "entity": "docs:api/regional-endpoints",
+      "id": "33fc3e1ac4f653f1ba15b3df",
+      "observed_at": "2026-12-17T05:55:44.823079Z",
+      "previous_event_id": null,
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "3c23d347c6bb3ac197426d3055abbac0647dbf70ec25ea3a1f8d8721cf59cd64",
+          "source_id": "docs:api/regional-endpoints",
+          "url": "https://docs.typesafe.ai/api/regional-endpoints"
+        }
+      ],
+      "summary": "Documentation page docs:api/regional-endpoints added in successful discovery."
+    },
+    {
+      "after_sha256": "c0f6b976f9b0043fa8ea5fb4e3794123b7c0afe9cedfcfda8ced0a4de44cdd8c",
+      "before_sha256": "e526a4570d15b2ee60cfe229fe38e9a6b42a69ea8e8bb03dabddeaf58cecced2",
+      "category": "model",
+      "change": "modified",
+      "entity": "models",
+      "id": "483467c60853473b3c530e0a",
+      "observed_at": "2026-12-17T05:55:44.823079Z",
+      "previous_event_id": "45a3881e03c25df3cfb52c13",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d9ef842d646804ae0bba38b3f1bbe6e3cbdee14a102a5183ab05e5819a4a6331",
+          "source_id": "docs:models",
+          "url": "https://docs.typesafe.ai/models.md"
+        }
+      ],
+      "summary": "Documented model identities: jev-1.13.0, jev-1.14.0, jev-1.16.0; aliases: jev-latest → jev-1.14.0, jev-preview → jev-1.16.0."
+    },
+    {
+      "after_sha256": "5d2290c35249e71e8c9af0425511f9b987a654ceee78fad9a094667147e8bc87",
+      "before_sha256": "a6383680f5a1d9a0db6305a44816bb78882224d3150fde46e3d56c551f2fa536",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:images",
+      "id": "e9e3cc00c44f3fd8fb66ce12",
+      "observed_at": "2026-12-17T05:55:44.823079Z",
+      "previous_event_id": "b512980232469668ffa3bdba",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "5d2290c35249e71e8c9af0425511f9b987a654ceee78fad9a094667147e8bc87",
+          "source_id": "docs:images",
+          "url": "https://docs.typesafe.ai/images"
+        }
+      ],
+      "summary": "Documentation page docs:images modified in successful discovery."
+    },
+    {
+      "after_sha256": "d9ef842d646804ae0bba38b3f1bbe6e3cbdee14a102a5183ab05e5819a4a6331",
+      "before_sha256": "a0b71b4d9069c6f2dd54589611b53f1c75378608ea573ecb6bde4ba6700398e5",
+      "category": "documentation",
+      "change": "modified",
+      "entity": "docs:models",
+      "id": "febd291fa802a8eb450b14a4",
+      "observed_at": "2026-12-17T05:55:44.823079Z",
+      "previous_event_id": "9d3541df9033c42d4f4d9393",
+      "schema_version": 1,
+      "sources": [
+        {
+          "sha256": "d9ef842d646804ae0bba38b3f1bbe6e3cbdee14a102a5183ab05e5819a4a6331",
+          "source_id": "docs:models",
+          "url": "https://docs.typesafe.ai/models"
+        }
+      ],
+      "summary": "Documentation page docs:models modified in successful discovery."
+    }
+  ],
+  "schema_version": 1
+}
